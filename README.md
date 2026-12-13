@@ -34,7 +34,7 @@ Found something wrong, or a false alarm? [Open an issue](https://github.com/noor
 
 An automated static analysis and AI remediation engine for GitHub pull requests. It inspects Java source code with **JavaParser** Abstract Syntax Tree (AST) visitors to detect vulnerabilities deterministically, asks a local LLM (**Qwen 2.5 Coder 1.5B via Ollama**) to suggest a fix, validates that fix, and posts it as an inline review suggestion on the PR.
 
-No source code is sent to a third-party AI API. Only the flagged snippet goes to the local model.
+By default no source code is sent to a third-party AI API. Only the flagged snippet goes to the local model. You can switch the fix step to Claude instead (see [Use Claude Instead of a Local Model](#use-claude-instead-of-a-local-model)).
 
 ---
 
@@ -101,6 +101,95 @@ Almost all of the 129 removed flags were names of secrets, not secrets: config k
 This rule flags string concatenation passed to `execute`, `executeQuery` or `executeUpdate`. It does not track where the data came from, so it cannot tell user input from a constant, and it misses other query APIs. Treat its findings as "look at this line", not as confirmed bugs. Data-flow tracking is the next step.
 
 Reproduce: Actions tab, "Survey open-source repos", Run workflow.
+
+**Both rules on a labelled corpus**
+
+`eval/corpus` holds 285 small Java files written for this project. 176 of them contain 179 labelled vulnerabilities, and 109 have nothing to find (safe look-alikes and plain code). `eval/corpus/labels.json` says which rule should fire on which line. A finding only counts as caught when the rule and the line both match. The labels were written before the scanner was run on the files and were not changed afterwards.
+
+| Rule | Real vulnerabilities | Caught | Missed | False alarms | Precision | Recall |
+| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
+| SQL injection | 95 | 61 | 34 | 22 | 73.5% | 64.2% |
+| Hardcoded secret | 84 | 38 | 46 | 11 | 77.6% | 45.2% |
+| **Both** | 179 | 99 | 80 | 33 | 75.0% | 55.3% |
+
+How to read this: 66 of the files are one-off cases. The other 219 come from 73 code shapes (try-with-resources, loops, builders, helper methods, several methods per class, different kinds of secret), each written once and filled in for three different domains. The three copies of a shape are always caught or missed together, so the corpus is closer to 139 independent cases than 285, and the percentages mostly say which shapes the rules cover. The files are also much simpler than the OWASP Benchmark, so do not compare the two tables.
+
+What the rules miss: SQL built in `prepareStatement`, `prepareCall`, `addBatch` or `executeLargeUpdate`, in a helper method, a field, a lambda, `String.join`, `String.concat`, `.formatted` or `.replace`, and secrets passed straight into a call, a builder, a `Map` or an array, assigned after the declaration, kept inside a URL, split across two literals, or stored under names like `pwd`, `DB_PASS`, `passphrase` or `encryptionKey`. What they wrongly flag: constants, numbers, enum names and allowlisted column names concatenated into a query, non-SQL methods called `execute`, and a few names that only mention a secret.
+
+Reproduce: `eval/run.sh` (no model needed).
+
+**Fix quality with Claude**
+
+The same corpus measures the fix step. For each of the 99 caught vulnerabilities the model gets the file and the finding and must return the whole corrected file. A fix passes only if all of these hold, checked by code and not by a person:
+
+1. the rewritten file parses and compiles (`javac`, JDK classes only)
+2. scanning it again no longer reports the original finding
+3. the scan reports nothing new
+
+A stricter result is also recorded, because the scanner can be dodged without fixing anything. It also needs every class and method to still exist, no callable method to change its parameters, return type or thrown exceptions, the values that flowed into the query to still be used, the secret value to be gone from the file, and one dynamic SQL call fewer than before when `prepareStatement`, `addBatch` and similar calls are also checked. These rules were fixed before the runs below.
+
+Each model was run three times on all 99 findings (December 2026).
+
+| | Claude Haiku 5.5 | Claude Sonnet 5.5 | Claude Opus 5.5 | Local (`qwen2.5-coder:1.5b`) |
+| :--- | ---: | ---: | ---: | ---: |
+| Fixes passing, mean of 3 runs | 97.0% | 96.3% | 95.6% | not run yet |
+| Lowest and highest run | 97.0% to 97.0% | 96.0% to 97.0% | 94.9% to 96.0% | not run yet |
+| 95% interval | 91.5% to 99.0% | 90.5% to 98.6% | 89.6% to 98.2% | not run yet |
+| SQL injection, all runs | 174 of 183 | 173 of 183 | 173 of 183 | not run yet |
+| Hardcoded secret, all runs | 114 of 114 | 113 of 114 | 111 of 114 | not run yet |
+| Fixed in all 3 runs | 96 of 99 | 94 of 99 | 94 of 99 | not run yet |
+| Passing the stricter check, mean of 3 runs | 88.9% | 89.9% | 88.9% | not run yet |
+| Method signatures kept | 296 of 297 | 297 of 297 | 297 of 297 | not run yet |
+| Median time per fix | 2.3 s | 3.4 s | 4.5 s | not run yet |
+| Cost per fix | $0.0003 | $0.006 | $0.012 | $0 (runs locally) |
+| Cost of all 297 requests | $0.10 | $1.74 | $3.70 | $0 |
+
+The interval is a Wilson interval that counts each finding once, because three runs on the same finding are not independent. Cost is the API's reported token usage times the list price on the [pricing page](https://platform.claude.com/docs/en/about-claude/pricing) (per million input and output tokens: $0.10 and $0.50 for Haiku 5.5, $2 and $10 for Sonnet 5.5, $4 and $20 for Opus 5.5). Requests ran four at a time.
+
+Read these numbers with care:
+
+- **The three models are not distinguishable here.** They differ by one to three findings and the intervals overlap almost completely. This is not a ranking.
+- **Passing means the scanner is satisfied and the file compiles.** It does not prove the code is secure or that it behaves the same. Nothing was executed against a database.
+- **Nearly all failures are cases the scanner cannot judge**, not clearly bad fixes. When the injected value is a table or column name, a `?` placeholder cannot be used, so the models validate the name against a pattern or an allowlist and then concatenate it. The scanner still sees a concatenation and reports it. One default-password fix replaced the password with its SHA-256 hash in a constant, which the secret rule still flags.
+- **The stricter check is conservative in the same way.** The fixes it rejected that were read by hand were validated identifiers (as above), an `IN (?, ?, ?)` list built with `Collections.nCopies`, and a private helper that was no longer needed and had been removed. One Haiku fix really did change a public constructor from `Statement` to `Connection`.
+- **Only caught findings are fixed.** The 80 vulnerabilities the scanner missed never reach the fix step, so about 54% of all labelled vulnerabilities end up fixed (96 of 179 for Haiku).
+- **The prompt asks the model to keep every method signature.** In an earlier, smaller run without that sentence, Haiku changed a parameter type in 4 of 13 SQL fixes.
+
+**Fix quality on the OWASP Benchmark**
+
+The same fix step was run on the 94 OWASP Benchmark test cases where the SQL rule correctly flags a real injection (the 94 of 272 in the table further up), using the benchmark's own answer key.
+
+| | Claude Haiku 5.5 | Claude Sonnet 5.5 | Claude Opus 5.5 |
+| :--- | ---: | ---: | ---: |
+| Runs | 3 | 1 | 1 |
+| Fixes passing | 282 of 282 | 94 of 94 | 94 of 94 |
+| 95% interval | 96.1% to 100% | 96.1% to 100% | 96.1% to 100% |
+| Passing the stricter check | 282 of 282 | 94 of 94 | 94 of 94 |
+| Method signatures kept | 282 of 282 | 94 of 94 | 94 of 94 |
+| Median time per fix | 7.3 s | 8.8 s | 10.4 s |
+| Cost per fix | $0.0012 | $0.020 | $0.036 |
+
+These files are servlets that need the benchmark's own classpath, which was not available, so **the fixes were parsed but not compiled or run**. A fix that calls a method that does not exist would still pass. The four fixes read by hand were real `PreparedStatement` rewrites using helper methods that do exist in the benchmark. These 94 are also the easy third of the benchmark's SQL injections: the ones simple enough for the rule to catch.
+
+**Not measured yet**
+
+- The local model. `eval/run.sh --backend ollama --runs 3` fills in that column.
+- Behaviour. No fix was executed, so "returns the same rows for normal input and no extra rows for an injection string" is untested.
+
+**Running it**
+
+```bash
+export ANTHROPIC_API_KEY="your_key"
+eval/run.sh --backend anthropic --runs 3 --parallel 4                            # Claude Sonnet 5.5
+eval/run.sh --backend anthropic --model claude-haiku-5-5 --runs 3 --parallel 4   # another model
+eval/run.sh --backend ollama --runs 3      # local model, needs Ollama running with qwen2.5-coder:1.5b
+
+# OWASP Benchmark (clone it first, results go to a separate folder)
+git clone --depth 1 https://github.com/OWASP-Benchmark/BenchmarkJava ../BenchmarkJava
+eval/run.sh --owasp ../BenchmarkJava --out eval/results/owasp --backend anthropic --parallel 4
+```
+
+Each run writes `eval/results/fix-<backend>-<model>-run<n>.json` and rebuilds `eval/results/RESULTS.md` from every result file in that folder, so columns can be produced at different times or on different machines. The rewritten corpus files are kept in `eval/results/patches` so any result can be checked by hand. A run stops before it could spend more than $2.50 (`--max-cost`) or make more than 100 requests (`--max-requests`), so raise both for a full run: three runs of Sonnet 5.5 need about `--max-cost 3 --max-requests 300`. `eval/run.sh --backend mock` runs the whole pipeline with canned answers, for testing only.
 
 ---
 
@@ -172,7 +261,7 @@ public User findUser(String username) {
 - **Credential identification:** flags variables named like `password`, `secret`, `token` or `apikey` that are assigned plain string literals.
 - **In-memory syntax validation:** `FixValidator` extracts generated code blocks and confirms they form valid Java syntax before anything is posted to GitHub.
 - **Constant-time HMAC verification:** `HmacVerifier` validates GitHub's `X-Hub-Signature-256` header with `MessageDigest.isEqual` to avoid timing side channels.
-- **No third-party AI data transfer:** talks to a local Ollama instance on port `11434`, so code stays on your own infrastructure.
+- **No third-party AI data transfer by default:** talks to a local Ollama instance on port `11434`, so code stays on your own infrastructure. Claude is opt-in.
 
 ---
 
@@ -187,14 +276,25 @@ ast-reviewer/
 │   ├── controller/
 │   │   └── WebhookController.java       # POST /api/webhook/github handler
 │   ├── engine/
-│   │   └── FixValidator.java            # Code-block extraction and syntax parsing
+│   │   ├── AnthropicClient.java         # Claude client (Messages API), optional
+│   │   ├── FixValidator.java            # Code-block extraction and syntax parsing
+│   │   ├── LlmClient.java               # What every model backend implements
+│   │   ├── LlmClients.java              # Picks the backend from LLM_PROVIDER
+│   │   └── OllamaClient.java            # Local LLM client (qwen2.5-coder:1.5b)
+│   ├── eval/
+│   │   ├── EvalCli.java                 # Evaluation command line (eval/run.sh)
+│   │   ├── EvalRunner.java              # Detection scoring and the fix loop
+│   │   ├── EvalReport.java              # Results JSON and markdown table
+│   │   ├── FixScorer.java               # Automatic pass/fail check for a fix
+│   │   ├── MockLlmClient.java           # Canned answers for testing the pipeline
+│   │   ├── ModelPricing.java            # Published API prices used for cost
+│   │   └── StrictSqlCheck.java          # Second look at SQL calls, used to double-check fixes
 │   ├── model/
 │   │   └── Finding.java                 # Vulnerability metadata model
 │   ├── security/
 │   │   └── HmacVerifier.java            # Constant-time HMAC-SHA256 validator
 │   ├── service/
 │   │   ├── GitHubClient.java            # GitHub REST API client
-│   │   ├── OllamaClient.java            # Local LLM client (qwen2.5-coder:1.5b)
 │   │   └── ReviewService.java           # Review pipeline coordinator
 │   └── visitors/
 │       ├── HardcodedSecretVisitor.java  # Sensitive variable initializer detector
@@ -202,8 +302,15 @@ ast-reviewer/
 │       └── SqlInjectionVisitor.java     # Dynamic SQL concatenation detector
 ├── src/test/java/com/reviewer/
 │   ├── AstSecurityReviewerTest.java     # 37-case unit and regression suite
+│   ├── EvalRunnerTest.java              # Evaluation runner, caps and corpus checks
+│   ├── FixScorerTest.java               # Fix scoring
+│   ├── LlmBackendTest.java              # Claude and Ollama clients against a mock server
 │   ├── ScanCliTest.java                 # Folder scanner tests
 │   └── SecretNoiseTest.java             # False alarms found in the survey
+├── eval/
+│   ├── corpus/                          # 285 labelled Java files and labels.json
+│   ├── results/                         # Evaluation output
+│   └── run.sh                           # Runs the evaluation
 ├── survey/
 │   ├── repos.txt                        # The 31 projects surveyed
 │   └── benchmark_score.py               # Scores the SQL rule against OWASP Benchmark
@@ -246,6 +353,28 @@ Point your repository's webhook at `POST /api/webhook/github` with content type 
 
 ---
 
+## Use Claude Instead of a Local Model
+
+The fix step can call Claude through the Anthropic Messages API instead of Ollama. Detection does not change. Ollama stays the default.
+
+```bash
+export LLM_PROVIDER=anthropic
+export ANTHROPIC_API_KEY="your_key"
+export ANTHROPIC_MODEL="claude-sonnet-5-5"   # optional, this is the default
+mvn spring-boot:run
+```
+
+| Variable | Default | Meaning |
+| :--- | :--- | :--- |
+| `LLM_PROVIDER` | `ollama` | `ollama` or `anthropic` |
+| `ANTHROPIC_API_KEY` | | Required for `anthropic`. Read from the environment only, never logged or written anywhere |
+| `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | Any Claude model ID, for example `claude-haiku-5-5` or `claude-opus-5-5` |
+| `OLLAMA_MODEL` | `qwen2.5-coder:1.5b` | Local model name |
+
+With `anthropic`, each flagged snippet is sent to Anthropic's API, so the "nothing leaves your machine" property no longer holds, and each request costs money. Prices at the time of writing (December 2026, [pricing page](https://platform.claude.com/docs/en/about-claude/pricing)): Sonnet 5.5 is $2 per million input tokens and $10 per million output tokens, Haiku 5.5 is $0.10 and $0.50, Opus 5.5 is $4 and $20.
+
+---
+
 ## Testing
 
 ```bash
@@ -253,11 +382,11 @@ mvn test
 ```
 
 ```text
-Tests run: 57, Failures: 0, Errors: 0, Skipped: 0
+Tests run: 106, Failures: 0, Errors: 0, Skipped: 0
 BUILD SUCCESS
 ```
 
-The 57 tests cover:
+The 106 tests cover:
 
 - Folder scanning: finding both rules, skipping test folders, skipping files that are not valid Java
 - Dynamic SQL string concatenation detection and false-positive filtering
@@ -265,6 +394,9 @@ The 57 tests cover:
 - Secret false alarms from the survey (config keys, headers, messages, paths, regexes) and real secrets that must still be flagged
 - Code-block isolation and AST parse validation in `FixValidator`
 - Valid, invalid, malformed and bypassed HMAC-SHA256 signatures
+- The Claude and Ollama clients against a local mock HTTP server (headers, request body, token usage, errors, retry)
+- Fix scoring: good fixes, unchanged or broken answers, new findings, changed method signatures, and fixes that only dodge the scanner
+- The evaluation runner: detection counts, cost from token usage, the spend and request caps, and the corpus labels
 
 ---
 
@@ -281,5 +413,6 @@ The 57 tests cover:
 - **Language & framework:** Java 21, Spring Boot 3.3.4
 - **AST parsing:** JavaParser
 - **Local AI:** Ollama (qwen2.5-coder:1.5b)
+- **Optional hosted AI:** Claude via the Anthropic Messages API (`java.net.http`, no SDK)
 - **Security:** HMAC-SHA256 (`javax.crypto.Mac`, constant-time `MessageDigest.isEqual`)
 - **Deployment & testing:** Docker, Docker Compose, Maven, JUnit

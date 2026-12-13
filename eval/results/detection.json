@@ -1,0 +1,604 @@
+{
+  "generated" : "2026-12-12",
+  "corpus" : {
+    "files" : 285,
+    "vulnerabilities" : 179,
+    "cleanFiles" : 109
+  },
+  "matching" : "line",
+  "byRule" : {
+    "SQL_INJECTION_RISK" : {
+      "realVulnerabilities" : 95,
+      "caught" : 61,
+      "missed" : 34,
+      "falseAlarms" : 22,
+      "precision" : 0.7349397590361446,
+      "recall" : 0.6421052631578947
+    },
+    "HARDCODED_SECRET" : {
+      "realVulnerabilities" : 84,
+      "caught" : 38,
+      "missed" : 46,
+      "falseAlarms" : 11,
+      "precision" : 0.7755102040816326,
+      "recall" : 0.4523809523809524
+    }
+  },
+  "overall" : {
+    "realVulnerabilities" : 179,
+    "caught" : 99,
+    "missed" : 80,
+    "falseAlarms" : 33,
+    "precision" : 0.75,
+    "recall" : 0.553072625698324
+  },
+  "cleanFiles" : 109,
+  "cleanFilesFlagged" : 33,
+  "missed" : [ {
+    "case" : "sql-14",
+    "file" : "sql/CommentDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql-15",
+    "file" : "sql/TagDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql-16",
+    "file" : "sql/ShipmentDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql-17",
+    "file" : "sql/ReviewDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql-18",
+    "file" : "sql/BulkRoleUpdater.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql-19",
+    "file" : "sql/DirectoryDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql-20",
+    "file" : "sql/PreferenceDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "secrets-12",
+    "file" : "secrets/LegacyDb.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets-13",
+    "file" : "secrets/KeystoreLoader.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 6
+  }, {
+    "case" : "secrets-14",
+    "file" : "secrets/FtpSession.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets-15",
+    "file" : "secrets/LegacyApiClient.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 6
+  }, {
+    "case" : "secrets-16",
+    "file" : "secrets/LdapBinder.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets-17",
+    "file" : "secrets/PoolSettings.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets-18",
+    "file" : "secrets/TokenCipher.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "sql2-025",
+    "file" : "sql2/PaymentReader.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-026",
+    "file" : "sql2/ParcelReader.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-027",
+    "file" : "sql2/RecipeReader.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-028",
+    "file" : "sql2/PatientSortedReader.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-029",
+    "file" : "sql2/VehicleSortedReader.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-030",
+    "file" : "sql2/MemberSortedReader.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-031",
+    "file" : "sql2/ParcelGateway.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 15
+  }, {
+    "case" : "sql2-032",
+    "file" : "sql2/RecipeGateway.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 15
+  }, {
+    "case" : "sql2-033",
+    "file" : "sql2/PaymentGateway.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 15
+  }, {
+    "case" : "sql2-037",
+    "file" : "sql2/VehicleJoiner.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-038",
+    "file" : "sql2/MemberJoiner.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-039",
+    "file" : "sql2/PatientJoiner.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-040",
+    "file" : "sql2/RecipeTemplate.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-041",
+    "file" : "sql2/PaymentTemplate.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-042",
+    "file" : "sql2/ParcelTemplate.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-046",
+    "file" : "sql2/MemberProcedure.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql2-047",
+    "file" : "sql2/PatientProcedure.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql2-048",
+    "file" : "sql2/VehicleProcedure.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql2-049",
+    "file" : "sql2/PaymentPurge.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 6
+  }, {
+    "case" : "sql2-050",
+    "file" : "sql2/ParcelPurge.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 6
+  }, {
+    "case" : "sql2-051",
+    "file" : "sql2/RecipePurge.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 6
+  }, {
+    "case" : "sql2-058",
+    "file" : "sql2/CourseDynamic.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-059",
+    "file" : "sql2/TicketDynamic.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-060",
+    "file" : "sql2/BookingDynamic.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-070",
+    "file" : "sql2/MemberInline.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql2-071",
+    "file" : "sql2/PatientInline.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "sql2-072",
+    "file" : "sql2/VehicleInline.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 7
+  }, {
+    "case" : "secrets2-016",
+    "file" : "secrets2/BookingClient.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 32
+  }, {
+    "case" : "secrets2-017",
+    "file" : "secrets2/CourseClient.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 32
+  }, {
+    "case" : "secrets2-018",
+    "file" : "secrets2/TicketClient.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 32
+  }, {
+    "case" : "secrets2-019",
+    "file" : "secrets2/PatientDefaults.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets2-020",
+    "file" : "secrets2/VehicleDefaults.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets2-021",
+    "file" : "secrets2/MemberDefaults.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets2-022",
+    "file" : "secrets2/ParcelLogin.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-023",
+    "file" : "secrets2/RecipeLogin.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-024",
+    "file" : "secrets2/PaymentLogin.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-025",
+    "file" : "secrets2/CourseDatasource.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 6
+  }, {
+    "case" : "secrets2-026",
+    "file" : "secrets2/TicketDatasource.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 6
+  }, {
+    "case" : "secrets2-027",
+    "file" : "secrets2/BookingDatasource.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 6
+  }, {
+    "case" : "secrets2-028",
+    "file" : "secrets2/RecipeEnvironment.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-029",
+    "file" : "secrets2/PaymentEnvironment.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-030",
+    "file" : "secrets2/ParcelEnvironment.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-031",
+    "file" : "secrets2/TicketSession.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-032",
+    "file" : "secrets2/BookingSession.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-033",
+    "file" : "secrets2/CourseSession.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-034",
+    "file" : "secrets2/MemberVault.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-035",
+    "file" : "secrets2/PatientVault.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-036",
+    "file" : "secrets2/VehicleVault.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-040",
+    "file" : "secrets2/BookingCrypto.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-041",
+    "file" : "secrets2/CourseCrypto.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-042",
+    "file" : "secrets2/TicketCrypto.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-043",
+    "file" : "secrets2/PatientKeys.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-044",
+    "file" : "secrets2/VehicleKeys.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-045",
+    "file" : "secrets2/MemberKeys.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 5
+  }, {
+    "case" : "secrets2-046",
+    "file" : "secrets2/ParcelBootstrap.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 4
+  }, {
+    "case" : "secrets2-047",
+    "file" : "secrets2/RecipeBootstrap.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 4
+  }, {
+    "case" : "secrets2-048",
+    "file" : "secrets2/PaymentBootstrap.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 4
+  }, {
+    "case" : "secrets2-049",
+    "file" : "secrets2/CourseGateway.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-050",
+    "file" : "secrets2/TicketGateway.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-051",
+    "file" : "secrets2/BookingGateway.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets2-052",
+    "file" : "secrets2/VehicleDatabase.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets2-053",
+    "file" : "secrets2/MemberDatabase.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets2-054",
+    "file" : "secrets2/PatientDatabase.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 7
+  }, {
+    "case" : "secrets2-064",
+    "file" : "secrets2/BookingPool.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 22
+  }, {
+    "case" : "secrets2-065",
+    "file" : "secrets2/CoursePool.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 22
+  }, {
+    "case" : "secrets2-066",
+    "file" : "secrets2/TicketPool.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 22
+  } ],
+  "falseAlarms" : [ {
+    "case" : "sql-safe-04",
+    "file" : "sql_safe/CountryDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "sql-safe-05",
+    "file" : "sql_safe/PageDao.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql-safe-06",
+    "file" : "sql_safe/SortedCatalog.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 18
+  }, {
+    "case" : "sql-safe-08",
+    "file" : "sql_safe/CacheCommands.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "secrets-safe-10",
+    "file" : "secrets_safe/VaultLocation.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "secrets-safe-13",
+    "file" : "secrets_safe/CsrfFilter.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 2
+  }, {
+    "case" : "sql2-safe-010",
+    "file" : "sql2_safe/CourseSafeCatalog.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-safe-011",
+    "file" : "sql2_safe/TicketSafeCatalog.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-safe-012",
+    "file" : "sql2_safe/BookingSafeCatalog.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 10
+  }, {
+    "case" : "sql2-safe-013",
+    "file" : "sql2_safe/VehicleSafeById.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-safe-014",
+    "file" : "sql2_safe/MemberSafeById.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-safe-015",
+    "file" : "sql2_safe/PatientSafeById.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 8
+  }, {
+    "case" : "sql2-safe-016",
+    "file" : "sql2_safe/RecipeSafeSorted.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "sql2-safe-017",
+    "file" : "sql2_safe/PaymentSafeSorted.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "sql2-safe-018",
+    "file" : "sql2_safe/ParcelSafeSorted.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "sql2-safe-019",
+    "file" : "sql2_safe/TicketSafeColumns.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "sql2-safe-020",
+    "file" : "sql2_safe/BookingSafeColumns.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "sql2-safe-021",
+    "file" : "sql2_safe/CourseSafeColumns.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "sql2-safe-025",
+    "file" : "sql2_safe/PaymentSafeJobs.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "sql2-safe-026",
+    "file" : "sql2_safe/ParcelSafeJobs.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "sql2-safe-027",
+    "file" : "sql2_safe/RecipeSafeJobs.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 13
+  }, {
+    "case" : "sql2-safe-031",
+    "file" : "sql2_safe/PatientSafeFormat.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "sql2-safe-032",
+    "file" : "sql2_safe/VehicleSafeFormat.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "sql2-safe-033",
+    "file" : "sql2_safe/MemberSafeFormat.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 9
+  }, {
+    "case" : "secrets2-safe-010",
+    "file" : "secrets2_safe/VehicleHeaders.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-011",
+    "file" : "secrets2_safe/MemberHeaders.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-012",
+    "file" : "secrets2_safe/PatientHeaders.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-025",
+    "file" : "secrets2_safe/PatientScheme.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-026",
+    "file" : "secrets2_safe/VehicleScheme.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-027",
+    "file" : "secrets2_safe/MemberScheme.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-037",
+    "file" : "secrets2_safe/RecipeSecretRef.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-038",
+    "file" : "secrets2_safe/PaymentSecretRef.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  }, {
+    "case" : "secrets2-safe-039",
+    "file" : "secrets2_safe/ParcelSecretRef.java",
+    "rule" : "HARDCODED_SECRET",
+    "line" : 3
+  } ]
+}

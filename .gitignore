@@ -3,3 +3,6 @@ target/
 .DS_Store
 .idea/
 *.iml
+
+# Rewritten files from evaluation runs (the JSON results keep the scores)
+eval/results/patches/
