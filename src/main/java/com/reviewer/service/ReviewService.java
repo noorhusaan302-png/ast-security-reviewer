@@ -3,7 +3,8 @@ package com.reviewer.service;
 import com.github.javaparser.StaticJavaParser;
 import com.github.javaparser.ast.CompilationUnit;
 import com.reviewer.engine.FixValidator;
-import com.reviewer.engine.OllamaClient;
+import com.reviewer.engine.LlmClient;
+import com.reviewer.engine.LlmClients;
 import com.reviewer.model.Finding;
 import com.reviewer.visitors.HardcodedSecretVisitor;
 import com.reviewer.visitors.SqlInjectionVisitor;
@@ -14,7 +15,8 @@ import java.util.*;
 @Service
 public class ReviewService {
 
-    private final OllamaClient ollamaClient = new OllamaClient("qwen2.5-coder:1.5b");
+    // Ollama unless LLM_PROVIDER says otherwise
+    private final LlmClient llmClient = LlmClients.fromEnv();
 
     public record ReviewResult(Finding finding, String suggestedFix, boolean isValid) {}
 
@@ -35,7 +37,7 @@ public class ReviewService {
 
         for (Finding finding : findings) {
             try {
-                String rawFix = ollamaClient.getFix(finding.ruleName(), finding.codeSnippet());
+                String rawFix = llmClient.getFix(finding.ruleName(), finding.codeSnippet());
                 String cleanedFix = FixValidator.cleanCode(rawFix);
                 boolean valid = FixValidator.isValidJavaSnippet(cleanedFix);
                 results.add(new ReviewResult(finding, cleanedFix, valid));
