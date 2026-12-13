@@ -1,0 +1,1309 @@
+{
+  "generated" : "2026-12-12",
+  "corpus" : {
+    "files" : 504,
+    "vulnerabilities" : 272,
+    "cleanFiles" : 232
+  },
+  "matching" : "file",
+  "byRule" : {
+    "SQL_INJECTION_RISK" : {
+      "realVulnerabilities" : 272,
+      "caught" : 94,
+      "missed" : 178,
+      "falseAlarms" : 76,
+      "precision" : 0.5529411764705883,
+      "recall" : 0.34558823529411764
+    },
+    "HARDCODED_SECRET" : {
+      "realVulnerabilities" : 0,
+      "caught" : 0,
+      "missed" : 0,
+      "falseAlarms" : 0,
+      "precision" : 0.0,
+      "recall" : 0.0
+    }
+  },
+  "overall" : {
+    "realVulnerabilities" : 272,
+    "caught" : 94,
+    "missed" : 178,
+    "falseAlarms" : 76,
+    "precision" : 0.5529411764705883,
+    "recall" : 0.34558823529411764
+  },
+  "cleanFiles" : 232,
+  "cleanFilesFlagged" : 76,
+  "missed" : [ {
+    "case" : "BenchmarkTest00008",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00008.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00024",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00024.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00025",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00025.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00026",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00026.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00033",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00033.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00037",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00037.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00038",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00038.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00039",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00039.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00100",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00100.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00101",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00101.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00102",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00102.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00103",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00103.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00192",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00192.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00193",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00193.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00194",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00194.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00198",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00198.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00199",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00199.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00328",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00328.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00335",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00335.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00337",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00337.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00339",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00339.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00341",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00341.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00428",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00428.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00429",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00429.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00431",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00431.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00433",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00433.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00434",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00434.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00435",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00435.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00510",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00510.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00590",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00590.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00591",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00591.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00593",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00593.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00594",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00594.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00595",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00595.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00596",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00596.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00597",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00597.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00598",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00598.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00600",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00600.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00673",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00673.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00677",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00677.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00678",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00678.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00679",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00679.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00760",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00760.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00761",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00761.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00762",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00762.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00764",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00764.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00765",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00765.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00767",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00767.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00768",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00768.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00769",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00769.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00770",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00770.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00839",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00839.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00840",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00840.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00841",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00841.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00842",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00842.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00843",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00843.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00845",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00845.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00846",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00846.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00847",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00847.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00848",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00848.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00996",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00996.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00997",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00997.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest00998",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00998.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01000",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01000.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01002",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01002.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01003",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01003.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01004",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01004.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01005",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01005.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01006",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01006.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01007",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01007.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01008",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01008.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01009",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01009.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01011",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01011.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01083",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01083.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01084",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01084.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01087",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01087.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01088",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01088.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01090",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01090.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01208",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01208.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01209",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01209.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01210",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01210.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01211",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01211.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01214",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01214.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01302",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01302.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01304",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01304.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01306",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01306.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01308",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01308.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01379",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01379.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01381",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01381.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01382",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01382.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01383",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01383.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01384",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01384.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01388",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01388.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01390",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01390.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01460",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01460.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01462",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01462.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01463",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01463.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01464",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01464.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01466",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01466.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01470",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01470.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01471",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01471.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01552",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01552.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01554",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01554.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01620",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01620.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01621",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01621.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01623",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01623.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01624",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01624.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01625",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01625.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01626",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01626.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01712",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01712.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01715",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01715.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01716",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01716.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01718",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01718.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01721",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01721.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01723",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01723.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01724",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01724.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01725",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01725.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01726",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01726.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01727",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01727.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01728",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01728.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01881",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01881.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01882",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01882.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01883",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01883.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01962",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01962.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01963",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01963.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01964",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01964.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest01970",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01970.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02087",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02087.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02088",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02088.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02091",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02091.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02169",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02169.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02170",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02170.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02171",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02171.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02177",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02177.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02178",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02178.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02179",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02179.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02181",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02181.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02182",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02182.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02264",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02264.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02269",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02269.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02270",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02270.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02272",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02272.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02273",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02273.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02275",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02275.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02277",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02277.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02281",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02281.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02354",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02354.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02355",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02355.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02357",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02357.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02358",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02358.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02359",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02359.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02360",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02360.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02362",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02362.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02449",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02449.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02453",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02453.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02454",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02454.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02528",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02528.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02530",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02530.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02531",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02531.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02532",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02532.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02533",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02533.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02534",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02534.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02535",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02535.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02537",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02537.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02625",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02625.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02627",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02627.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02628",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02628.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02630",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02630.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02632",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02632.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02635",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02635.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02638",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02638.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02641",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02641.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02642",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02642.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02643",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02643.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02644",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02644.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02645",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02645.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02646",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02646.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  }, {
+    "case" : "BenchmarkTest02647",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02647.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 0
+  } ],
+  "falseAlarms" : [ {
+    "case" : "BenchmarkTest00107",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00107.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 94
+  }, {
+    "case" : "BenchmarkTest00110",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00110.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 94
+  }, {
+    "case" : "BenchmarkTest00113",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00113.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 79
+  }, {
+    "case" : "BenchmarkTest00114",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00114.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 78
+  }, {
+    "case" : "BenchmarkTest00202",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00202.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 79
+  }, {
+    "case" : "BenchmarkTest00205",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00205.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 68
+  }, {
+    "case" : "BenchmarkTest00206",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00206.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 79
+  }, {
+    "case" : "BenchmarkTest00343",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00343.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 65
+  }, {
+    "case" : "BenchmarkTest00344",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00344.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 65
+  }, {
+    "case" : "BenchmarkTest00436",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00436.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest00437",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00437.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest00440",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00440.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 59
+  }, {
+    "case" : "BenchmarkTest00513",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00513.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 63
+  }, {
+    "case" : "BenchmarkTest00514",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00514.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 62
+  }, {
+    "case" : "BenchmarkTest00517",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00517.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 62
+  }, {
+    "case" : "BenchmarkTest00519",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00519.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 63
+  }, {
+    "case" : "BenchmarkTest00602",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00602.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 77
+  }, {
+    "case" : "BenchmarkTest00605",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00605.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 72
+  }, {
+    "case" : "BenchmarkTest00680",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00680.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 61
+  }, {
+    "case" : "BenchmarkTest00682",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00682.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 74
+  }, {
+    "case" : "BenchmarkTest00772",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00772.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 74
+  }, {
+    "case" : "BenchmarkTest00773",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00773.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 65
+  }, {
+    "case" : "BenchmarkTest00774",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00774.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 74
+  }, {
+    "case" : "BenchmarkTest00851",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00851.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 82
+  }, {
+    "case" : "BenchmarkTest00931",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00931.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 62
+  }, {
+    "case" : "BenchmarkTest00937",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00937.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 73
+  }, {
+    "case" : "BenchmarkTest00938",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00938.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 61
+  }, {
+    "case" : "BenchmarkTest00939",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00939.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 73
+  }, {
+    "case" : "BenchmarkTest00940",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest00940.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 64
+  }, {
+    "case" : "BenchmarkTest01012",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01012.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 73
+  }, {
+    "case" : "BenchmarkTest01085",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01085.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 56
+  }, {
+    "case" : "BenchmarkTest01086",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01086.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 56
+  }, {
+    "case" : "BenchmarkTest01092",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01092.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest01095",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01095.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest01096",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01096.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest01098",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01098.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest01219",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01219.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 60
+  }, {
+    "case" : "BenchmarkTest01220",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01220.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 60
+  }, {
+    "case" : "BenchmarkTest01310",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01310.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 53
+  }, {
+    "case" : "BenchmarkTest01315",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01315.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 53
+  }, {
+    "case" : "BenchmarkTest01392",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01392.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 57
+  }, {
+    "case" : "BenchmarkTest01393",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01393.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 57
+  }, {
+    "case" : "BenchmarkTest01553",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01553.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 53
+  }, {
+    "case" : "BenchmarkTest01628",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01628.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 55
+  }, {
+    "case" : "BenchmarkTest01629",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01629.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 55
+  }, {
+    "case" : "BenchmarkTest01732",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01732.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 77
+  }, {
+    "case" : "BenchmarkTest01818",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01818.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 54
+  }, {
+    "case" : "BenchmarkTest01819",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01819.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 54
+  }, {
+    "case" : "BenchmarkTest01820",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01820.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 54
+  }, {
+    "case" : "BenchmarkTest01885",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01885.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 73
+  }, {
+    "case" : "BenchmarkTest01886",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01886.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 73
+  }, {
+    "case" : "BenchmarkTest01973",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest01973.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 58
+  }, {
+    "case" : "BenchmarkTest02093",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02093.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 60
+  }, {
+    "case" : "BenchmarkTest02095",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02095.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 60
+  }, {
+    "case" : "BenchmarkTest02097",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02097.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 60
+  }, {
+    "case" : "BenchmarkTest02098",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02098.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 60
+  }, {
+    "case" : "BenchmarkTest02175",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02175.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 51
+  }, {
+    "case" : "BenchmarkTest02176",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02176.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 51
+  }, {
+    "case" : "BenchmarkTest02188",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02188.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 53
+  }, {
+    "case" : "BenchmarkTest02283",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02283.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 57
+  }, {
+    "case" : "BenchmarkTest02285",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02285.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 57
+  }, {
+    "case" : "BenchmarkTest02365",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02365.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 67
+  }, {
+    "case" : "BenchmarkTest02366",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02366.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 67
+  }, {
+    "case" : "BenchmarkTest02367",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02367.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 67
+  }, {
+    "case" : "BenchmarkTest02368",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02368.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 67
+  }, {
+    "case" : "BenchmarkTest02456",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02456.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 55
+  }, {
+    "case" : "BenchmarkTest02544",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02544.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 55
+  }, {
+    "case" : "BenchmarkTest02546",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02546.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 55
+  }, {
+    "case" : "BenchmarkTest02639",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02639.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 75
+  }, {
+    "case" : "BenchmarkTest02640",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02640.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 75
+  }, {
+    "case" : "BenchmarkTest02648",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02648.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 77
+  }, {
+    "case" : "BenchmarkTest02652",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02652.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 77
+  }, {
+    "case" : "BenchmarkTest02657",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02657.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 77
+  }, {
+    "case" : "BenchmarkTest02738",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02738.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 54
+  }, {
+    "case" : "BenchmarkTest02739",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02739.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 54
+  }, {
+    "case" : "BenchmarkTest02740",
+    "file" : "src/main/java/org/owasp/benchmark/testcode/BenchmarkTest02740.java",
+    "rule" : "SQL_INJECTION_RISK",
+    "line" : 54
+  } ]
+}
