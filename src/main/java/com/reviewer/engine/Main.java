@@ -39,16 +39,17 @@ public class Main {
             return;
         }
 
-        System.out.println("Found " + findings.size() + " issue(s). Querying local LLM for fixes...\n");
-        OllamaClient ollama = new OllamaClient("qwen2.5-coder:1.5b");
+        LlmClient llm = LlmClients.fromEnv();
+        System.out.println("Found " + findings.size() + " issue(s). Querying " + llm.provider()
+                + " (" + llm.model() + ") for fixes...\n");
 
         for (Finding f : findings) {
             System.out.println("--------------------------------------------------");
             System.out.println("[" + f.severity() + "] Line " + f.lineNumber() + " (" + f.ruleName() + "): " + f.message());
             System.out.println("--> Code: " + f.codeSnippet() + "\n");
-            System.out.println("Generating remediation via Ollama...");
+            System.out.println("Generating remediation via " + llm.provider() + "...");
 
-            String rawFix = ollama.getFix(f.ruleName(), f.codeSnippet());
+            String rawFix = llm.getFix(f.ruleName(), f.codeSnippet());
             String cleanedFix = FixValidator.cleanCode(rawFix);
 
             if (FixValidator.isValidJavaSnippet(rawFix)) {
