@@ -6,8 +6,7 @@ import com.reviewer.engine.FixValidator;
 import com.reviewer.engine.LlmClient;
 import com.reviewer.engine.LlmClients;
 import com.reviewer.model.Finding;
-import com.reviewer.visitors.HardcodedSecretVisitor;
-import com.reviewer.visitors.SqlInjectionVisitor;
+import com.reviewer.visitors.Rules;
 import org.springframework.stereotype.Service;
 
 import java.util.*;
@@ -31,9 +30,7 @@ public class ReviewService {
             return results;
         }
 
-        List<Finding> findings = new ArrayList<>();
-        new HardcodedSecretVisitor().visit(cu, findings);
-        new SqlInjectionVisitor().visit(cu, findings);
+        List<Finding> findings = Rules.scan(cu);
 
         for (Finding finding : findings) {
             try {

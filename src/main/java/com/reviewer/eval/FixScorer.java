@@ -15,8 +15,7 @@ import com.github.javaparser.ast.expr.NameExpr;
 import com.github.javaparser.ast.expr.StringLiteralExpr;
 import com.github.javaparser.ast.stmt.ForEachStmt;
 import com.reviewer.model.Finding;
-import com.reviewer.visitors.HardcodedSecretVisitor;
-import com.reviewer.visitors.SqlInjectionVisitor;
+import com.reviewer.visitors.Rules;
 
 import javax.tools.Diagnostic;
 import javax.tools.DiagnosticCollector;
@@ -82,16 +81,13 @@ public final class FixScorer {
         String failReason          // empty when the fix passed
     ) {}
 
-    /** Runs the two rules on a source string, the same way the scanner does. */
+    /** Runs the default rules on a source string, the same way the scanner does. */
     public static List<Finding> scan(String source) {
         return scan(parse(source));
     }
 
     static List<Finding> scan(CompilationUnit cu) {
-        List<Finding> findings = new ArrayList<>();
-        cu.accept(new SqlInjectionVisitor(), findings);
-        cu.accept(new HardcodedSecretVisitor(), findings);
-        return findings;
+        return Rules.scan(cu);
     }
 
     static CompilationUnit parse(String source) {

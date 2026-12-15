@@ -8,6 +8,7 @@ import com.reviewer.eval.EvalCorpus.Label;
 import com.reviewer.eval.FixScorer.FixScore;
 import com.reviewer.eval.ModelPricing.Price;
 import com.reviewer.model.Finding;
+import com.reviewer.visitors.Rules;
 
 import java.util.ArrayList;
 import java.util.LinkedHashMap;
@@ -30,7 +31,12 @@ public final class EvalRunner {
 
     private EvalRunner() {}
 
-    public static final List<String> RULES = List.of("SQL_INJECTION_RISK", "HARDCODED_SECRET");
+    /**
+     * The rules the labelled corpus covers, in the order they appear in reports. The newer
+     * data-flow rules (command injection, path traversal, weak crypto) still run in the scanner,
+     * but stay out of the scored eval until the corpus has labelled cases for them.
+     */
+    public static final List<String> RULES = List.of(Rules.SQL, Rules.SECRET);
 
     public record Counts(int caught, int falseAlarms, int missed) {
         public double precision() {
