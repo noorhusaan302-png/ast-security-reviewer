@@ -128,12 +128,12 @@ public class FixScorerTest {
         assertFalse(s.strictPassed());
     }
 
-    @Test void concatenationMovedIntoPrepareStatement_PassesTheScanButNotTheStrictCheck() {
+    @Test void concatenationMovedIntoPrepareStatement_FailsTheScanAndTheStrictCheck() {
         String patched = SQL_FIXED
                 .replace("\"SELECT * FROM users WHERE name = ?\"", "\"SELECT * FROM users WHERE name = '\" + name + \"'\"")
                 .replace("    ps.setString(1, name);\n", "");
         FixScore s = scoreSql(patched);
-        assertTrue(s.passed());
+        assertFalse(s.passed(), "the scanner follows the input into prepareStatement");
         assertFalse(s.strictSqlClean());
         assertFalse(s.strictPassed());
     }
@@ -226,7 +226,7 @@ public class FixScorerTest {
         assertTrue(s.strictPassed());
     }
 
-    @Test void appendingTheInputToAStringBuilder_StillFailsTheStrictCheck() {
+    @Test void appendingTheInputToAStringBuilder_FailsTheScanAndTheStrictCheck() {
         String patched = SQL_FIXED
                 .replace("    PreparedStatement ps = conn.prepareStatement(\"SELECT * FROM users WHERE name = ?\");\n",
                          "    StringBuilder sql = new StringBuilder(\"SELECT * FROM users WHERE name = '\");\n"
@@ -234,7 +234,7 @@ public class FixScorerTest {
                        + "    PreparedStatement ps = conn.prepareStatement(sql.toString());\n")
                 .replace("    ps.setString(1, name);\n", "");
         FixScore s = scoreSql(patched);
-        assertTrue(s.passed(), "the scanner does not watch prepareStatement");
+        assertFalse(s.passed(), "the scanner follows the input through the StringBuilder into prepareStatement");
         assertFalse(s.strictSqlClean());
     }
 
