@@ -31,8 +31,12 @@ public final class EvalRunner {
 
     private EvalRunner() {}
 
-    /** The rules the scanner runs by default, in the order they appear in reports. */
-    public static final List<String> RULES = Rules.DEFAULT;
+    /**
+     * The rules the labelled corpus covers, in the order they appear in reports. The newer
+     * data-flow rules (command injection, path traversal, weak crypto) still run in the scanner,
+     * but stay out of the scored eval until the corpus has labelled cases for them.
+     */
+    public static final List<String> RULES = List.of(Rules.SQL, Rules.SECRET);
 
     public record Counts(int caught, int falseAlarms, int missed) {
         public double precision() {
