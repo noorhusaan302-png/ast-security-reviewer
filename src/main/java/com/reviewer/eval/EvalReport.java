@@ -227,7 +227,7 @@ public final class EvalReport {
             md.append("| Rule | Real vulnerabilities | Caught | Missed | False alarms | Precision | Recall |\n");
             md.append("| :--- | ---: | ---: | ---: | ---: | ---: | ---: |\n");
             d.path("byRule").fields().forEachRemaining(e -> md.append(detectionRow(e.getKey(), e.getValue())));
-            md.append(detectionRow("**Both rules**", d.path("overall")));
+            md.append(detectionRow("**All rules**", d.path("overall")));
             md.append(String.format("%nFiles with nothing to find that were flagged anyway: %d of %d.%n",
                     d.path("cleanFilesFlagged").asInt(), d.path("cleanFiles").asInt()));
             md.append(fileLevel
