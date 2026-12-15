@@ -1,5 +1,7 @@
 package com.reviewer.engine;
 
+import com.reviewer.visitors.Rules;
+
 /**
  * A model that can be asked for a fix. OllamaClient (local, the default) and
  * AnthropicClient (Claude API) both implement it, so the rest of the code does not
@@ -24,12 +26,13 @@ public interface LlmClient {
         return """
             You are an automated Java code remediation tool.
             Issue: %s
+            How to fix it: %s
             Flawed Code:
             %s
 
             Instruction:
             Provide ONLY the corrected Java code snippet that fixes this issue.
             Do not include explanations. Do not include markdown code fences (like ```java). Output pure Java code only.
-            """.formatted(ruleName, codeSnippet);
+            """.formatted(ruleName, Rules.fixHint(ruleName), codeSnippet);
     }
 }

@@ -3,11 +3,9 @@ package com.reviewer.engine;
 import com.github.javaparser.StaticJavaParser;
 import com.github.javaparser.ast.CompilationUnit;
 import com.reviewer.model.Finding;
-import com.reviewer.visitors.HardcodedSecretVisitor;
-import com.reviewer.visitors.SqlInjectionVisitor;
+import com.reviewer.visitors.Rules;
 
 import java.io.File;
-import java.util.ArrayList;
 import java.util.List;
 
 public class Main {
@@ -29,10 +27,7 @@ public class Main {
         System.out.println("Scanning AST for: " + file.getName() + " ...\n");
 
         CompilationUnit cu = StaticJavaParser.parse(file);
-        List<Finding> findings = new ArrayList<>();
-
-        cu.accept(new SqlInjectionVisitor(), findings);
-        cu.accept(new HardcodedSecretVisitor(), findings);
+        List<Finding> findings = Rules.scan(cu);
 
         if (findings.isEmpty()) {
             System.out.println("No security findings detected in AST.");
