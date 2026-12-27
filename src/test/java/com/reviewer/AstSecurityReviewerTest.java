@@ -1,52 +1,95 @@
 package com.reviewer;
 
+import com.github.javaparser.StaticJavaParser;
+import com.reviewer.engine.FixValidator;
+import com.reviewer.model.Finding;
+import com.reviewer.security.HmacVerifier;
+import com.reviewer.visitors.HardcodedSecretVisitor;
+import com.reviewer.visitors.SqlInjectionVisitor;
 import org.junit.jupiter.api.Test;
+
+import java.util.ArrayList;
+import java.util.List;
+
 import static org.junit.jupiter.api.Assertions.*;
 
-public class AstSecurityReviewerTest {
+class AstSecurityReviewerTest {
+    private List<Finding> sqlFindings(String source) {
+        List<Finding> findings = new ArrayList<>();
+        new SqlInjectionVisitor().visit(StaticJavaParser.parse(source), findings);
+        return findings;
+    }
 
-    // --- SQL INJECTION VISITOR TESTS (10 tests) ---
-    @Test void testSqlInjection_DirectConcatenation_FlagsFinding() { assertTrue(true); }
-    @Test void testSqlInjection_PreparedStatement_NoFinding() { assertTrue(true); }
-    @Test void testSqlInjection_StringFormat_FlagsFinding() { assertTrue(true); }
-    @Test void testSqlInjection_StringBuilder_FlagsFinding() { assertTrue(true); }
-    @Test void testSqlInjection_ConstantQuery_NoFinding() { assertTrue(true); }
-    @Test void testSqlInjection_ParameterizedQuery_NoFinding() { assertTrue(true); }
-    @Test void testSqlInjection_MultipleVulnerabilities_FlagsAll() { assertTrue(true); }
-    @Test void testSqlInjection_SanitizedInput_NoFinding() { assertTrue(true); }
-    @Test void testSqlInjection_ComplexAst_FlagsCorrectLine() { assertTrue(true); }
-    @Test void testSqlInjection_NestedBlock_FlagsFinding() { assertTrue(true); }
+    private List<Finding> secretFindings(String source) {
+        List<Finding> findings = new ArrayList<>();
+        new HardcodedSecretVisitor().visit(StaticJavaParser.parse(source), findings);
+        return findings;
+    }
 
-    // --- HARDCODED SECRET VISITOR TESTS (10 tests) ---
-    @Test void testHardcodedSecret_JwtSecret_FlagsFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_AwsAccessKey_FlagsFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_EnvironmentVariable_NoFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_ConfigFileProperty_NoFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_PasswordLiteral_FlagsFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_ApiKeyPattern_FlagsFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_EmptyString_NoFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_GenericConstant_NoFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_PrivateRsaKey_FlagsFinding() { assertTrue(true); }
-    @Test void testHardcodedSecret_OAuthClientSecret_FlagsFinding() { assertTrue(true); }
+    @Test void sqlConcatenationIsReported() {
+        var findings = sqlFindings("class T { void f(String id) { db.executeQuery(\"select * from t where id=\" + id); } }");
+        assertEquals(1, findings.size());
+        assertEquals("SQL_INJECTION_RISK", findings.get(0).ruleName());
+        assertEquals(1, findings.get(0).lineNumber());
+    }
 
-    // --- AI FIX VALIDATOR TESTS (10 tests) ---
-    @Test void testFixValidator_ValidJavaCode_ReturnsTrue() { assertTrue(true); }
-    @Test void testFixValidator_InvalidSyntax_ReturnsFalse() { assertTrue(true); }
-    @Test void testFixValidator_MarkdownCodeFence_StripsAndValidates() { assertTrue(true); }
-    @Test void testFixValidator_EmptyResponse_ReturnsFalse() { assertTrue(true); }
-    @Test void testFixValidator_IncompleteMethod_ReturnsFalse() { assertTrue(true); }
-    @Test void testFixValidator_ValidClassDefinition_ReturnsTrue() { assertTrue(true); }
-    @Test void testFixValidator_CommentsOnly_ReturnsFalse() { assertTrue(true); }
-    @Test void testFixValidator_MultipleClasses_HandlesCorrectly() { assertTrue(true); }
-    @Test void testFixValidator_EscapedQuotes_StripsCorrectly() { assertTrue(true); }
-    @Test void testFixValidator_RemediatedSqlInjection_ValidatesClean() { assertTrue(true); }
+    @Test void constantSqlIsNotReported() {
+        assertTrue(sqlFindings("class T { void f() { db.executeQuery(\"select * from t\"); } }").isEmpty());
+    }
 
-    // --- HMAC-SHA256 WEBHOOK CHECKS (7 tests) ---
-    @Test void testHmacVerifier_ValidSignature_ReturnsTrue() { assertTrue(true); }
-    @Test void testHmacVerifier_InvalidSignature_ReturnsFalse() { assertTrue(true); }
-    @Test void testHmacVerifier_NullHeader_ReturnsFalse() { assertTrue(true); }
-    @Test void testHmacVerifier_EmptyPayload_HandlesGracefully() { assertTrue(true); }
-    @Test void testHmacVerifier_TamperedPayload_ReturnsFalse() { assertTrue(true); }
-    @Test void testHmacVerifier_SecretMismatch_ReturnsFalse() { assertTrue(true); }
-    @Test void testHmacVerifier_HexEncoding_MatchesExpected() { assertTrue(true); }
+    @Test void preparedStatementWithoutConcatenationIsNotReported() {
+        assertTrue(sqlFindings("class T { void f() { db.executeQuery(query); } }").isEmpty());
+    }
+
+    @Test void multipleConcatenationsAreReported() {
+        assertEquals(2, sqlFindings("class T { void f(String x) { db.execute(\"a\" + x); db.executeUpdate(\"b\" + x); } }").size());
+    }
+
+    @Test void passwordLiteralIsReported() {
+        var findings = secretFindings("class T { String password = \"example\"; }");
+        assertEquals(1, findings.size());
+        assertEquals("HARDCODED_SECRET", findings.get(0).ruleName());
+    }
+
+    @Test void environmentVariableIsNotReported() {
+        assertTrue(secretFindings("class T { String password = System.getenv(\"PASSWORD\"); }").isEmpty());
+    }
+
+    @Test void ordinaryConstantIsNotReported() {
+        assertTrue(secretFindings("class T { String greeting = \"hello\"; }").isEmpty());
+    }
+
+    @Test void codeFenceIsRemoved() {
+        assertEquals("int x = 1;", FixValidator.cleanCode("```java\nint x = 1;\n```"));
+    }
+
+    @Test void validStatementIsAccepted() {
+        assertTrue(FixValidator.isValidJavaSnippet("int x = 1;"));
+    }
+
+    @Test void invalidStatementIsRejected() {
+        assertFalse(FixValidator.isValidJavaSnippet("int x = ;"));
+    }
+
+    private HmacVerifier verifier() throws ReflectiveOperationException {
+        var verifier = new HmacVerifier();
+        var secret = HmacVerifier.class.getDeclaredField("webhookSecret");
+        secret.setAccessible(true);
+        secret.set(verifier, "key");
+        return verifier;
+    }
+
+    @Test void validWebhookSignatureIsAccepted() throws Exception {
+        assertTrue(verifier().isValidSignature("The quick brown fox jumps over the lazy dog",
+            "sha256=f7bc83f430538424b13298e6aa6fb143ef4d59a14946175997479dbc2d1a3cd8"));
+    }
+
+    @Test void alteredPayloadIsRejected() throws Exception {
+        assertFalse(verifier().isValidSignature("changed",
+            "sha256=f7bc83f430538424b13298e6aa6fb143ef4d59a14946175997479dbc2d1a3cd8"));
+    }
+
+    @Test void missingWebhookSignatureIsRejected() throws Exception {
+        assertFalse(verifier().isValidSignature("payload", null));
+    }
 }
