@@ -1,0 +1,9 @@
+{
+  "repo": "TheAlgorithms/Java",
+  "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+  "exit_code": 0,
+  "peak_rss_bytes": 438239232,
+  "scan_seconds": 3.18,
+  "diagnostics": "indexed=1707 file_or_resolution_errors=0 ambiguous_types=0\n        3.18 real        12.40 user         0.28 sys\n           438239232  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 4.17
+}

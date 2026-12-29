@@ -1,0 +1,9 @@
+{
+  "repo": "kdn251/interviews",
+  "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+  "exit_code": 0,
+  "peak_rss_bytes": 244252672,
+  "scan_seconds": 0.85,
+  "diagnostics": "indexed=120 file_or_resolution_errors=5 ambiguous_types=269\n        0.85 real         2.50 user         0.11 sys\n           244252672  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 1.69
+}

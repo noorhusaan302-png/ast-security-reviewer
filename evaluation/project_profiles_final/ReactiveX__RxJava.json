@@ -1,0 +1,9 @@
+{
+  "repo": "ReactiveX/RxJava",
+  "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+  "exit_code": 0,
+  "peak_rss_bytes": 364838912,
+  "scan_seconds": 11.55,
+  "diagnostics": "indexed=2318 file_or_resolution_errors=7 ambiguous_types=0\n       11.55 real        23.97 user         0.66 sys\n           364838912  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 13.09
+}

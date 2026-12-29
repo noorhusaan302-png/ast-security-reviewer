@@ -1,0 +1,8 @@
+{
+  "repo": "dbeaver/dbeaver",
+  "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+  "exit_code": 1,
+  "peak_rss_bytes": 1823358976,
+  "diagnostics": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.lang.StringLatin1.toBytes(StringLatin1.java:753)\n\tat java.base/java.lang.String.valueOf(String.java:4627)\n\tat com.github.javaparser.LineEndingProcessingProvider.read(LineEndingProcessingProvider.java:123)",
+  "seconds_including_checkout": 22.55
+}

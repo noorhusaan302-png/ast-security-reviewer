@@ -1,0 +1,9 @@
+{
+  "repo": "spring-projects/spring-boot",
+  "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+  "exit_code": 0,
+  "peak_rss_bytes": 322715648,
+  "scan_seconds": 9.82,
+  "diagnostics": "indexed=7308 errors=142\n        9.82 real        16.62 user         0.90 sys\n           322715648  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 13.21
+}

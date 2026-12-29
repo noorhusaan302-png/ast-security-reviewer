@@ -1,0 +1,13 @@
+{
+  "repo": "elastic/elasticsearch",
+  "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+  "java_files": 35636,
+  "scanned": 35631,
+  "errors": 5,
+  "findings": 645,
+  "severity": {
+    "MEDIUM": 262,
+    "INFO": 383
+  },
+  "seconds": 378.61
+}

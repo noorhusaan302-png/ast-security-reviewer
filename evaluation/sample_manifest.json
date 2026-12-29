@@ -1,0 +1,942 @@
+[
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "error",
+    "path": "Ghidra/Debug/Debugger-api/src/main/java/ghidra/app/services/DebuggerEmulationService.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/NationalSecurityAgency/ghidra/Ghidra/Debug/Debugger-api/src/main/java/ghidra/app/services/DebuggerEmulationService.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "error",
+    "path": "Ghidra/Features/Base/ghidra_scripts/ApplyFunctionSignaturesFromLibrariesScript.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/NationalSecurityAgency/ghidra/Ghidra/Features/Base/ghidra_scripts/ApplyFunctionSignaturesFromLibrariesScript.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "error",
+    "path": "Ghidra/Features/Base/src/test/java/ghidra/app/util/bin/format/dwarf/DIECreator.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/NationalSecurityAgency/ghidra/Ghidra/Features/Base/src/test/java/ghidra/app/util/bin/format/dwarf/DIECreator.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "error",
+    "path": "Ghidra/Framework/Emulation/src/main/java/ghidra/pcode/emu/jit/gen/op/FloatOpBinOpGen.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/NationalSecurityAgency/ghidra/Ghidra/Framework/Emulation/src/main/java/ghidra/pcode/emu/jit/gen/op/FloatOpBinOpGen.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "error",
+    "path": "GhidraDocs/GhidraClass/Debugger/ghidra_scripts/ZeroTimerScript.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/NationalSecurityAgency/ghidra/GhidraDocs/GhidraClass/Debugger/ghidra_scripts/ZeroTimerScript.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Extensions/BSimElasticPlugin/src/org/elasticsearch/plugin/analysis/lsh/AnalysisLSHPlugin.java",
+    "metadata": [
+      "38",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/NationalSecurityAgency/ghidra/Ghidra/Extensions/BSimElasticPlugin/src/org/elasticsearch/plugin/analysis/lsh/AnalysisLSHPlugin.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "GhidraBuild/EclipsePlugins/GhidraSleighEditor/ghidra.xtext.sleigh.ui/src/ghidra/xtext/sleigh/ui/SleighHighlightingConfiguration.java",
+    "metadata": [
+      "27",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/NationalSecurityAgency/ghidra/GhidraBuild/EclipsePlugins/GhidraSleighEditor/ghidra.xtext.sleigh.ui/src/ghidra/xtext/sleigh/ui/SleighHighlightingConfiguration.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Features/BSim/src/main/java/ghidra/features/bsim/query/client/tables/DescriptionTable.java",
+    "metadata": [
+      "87",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/NationalSecurityAgency/ghidra/Ghidra/Features/BSim/src/main/java/ghidra/features/bsim/query/client/tables/DescriptionTable.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/java/rmi/JavaMethodsTest.java",
+    "metadata": [
+      "802",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/NationalSecurityAgency/ghidra/Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/java/rmi/JavaMethodsTest.java"
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+    "kind": "error",
+    "path": "src/jmh/java/io/reactivex/rxjava4/core/BinaryFlatMapPerf.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/ReactiveX/RxJava/src/jmh/java/io/reactivex/rxjava4/core/BinaryFlatMapPerf.java"
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+    "kind": "error",
+    "path": "src/main/java/io/reactivex/rxjava4/internal/operators/streamable/StreamableZipWith.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/ReactiveX/RxJava/src/main/java/io/reactivex/rxjava4/internal/operators/streamable/StreamableZipWith.java"
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+    "kind": "error",
+    "path": "src/test/java/io/reactivex/rxjava4/internal/operators/maybe/MaybeCallbackObserverTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/ReactiveX/RxJava/src/test/java/io/reactivex/rxjava4/internal/operators/maybe/MaybeCallbackObserverTest.java"
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+    "kind": "error",
+    "path": "src/test/java/io/reactivex/rxjava4/internal/operators/streamable/StreamableConcatConfigTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/ReactiveX/RxJava/src/test/java/io/reactivex/rxjava4/internal/operators/streamable/StreamableConcatConfigTest.java"
+  },
+  {
+    "repo": "ReactiveX/RxJava",
+    "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+    "kind": "error",
+    "path": "src/test/java/io/reactivex/rxjava4/validators/CheckParamValidationTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/ReactiveX/RxJava/src/test/java/io/reactivex/rxjava4/validators/CheckParamValidationTest.java"
+  },
+  {
+    "repo": "TeamNewPipe/NewPipe",
+    "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+    "kind": "error",
+    "path": "app/src/main/java/org/schabi/newpipe/info_list/holder/CommentInfoItemHolder.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TeamNewPipe/NewPipe/app/src/main/java/org/schabi/newpipe/info_list/holder/CommentInfoItemHolder.java"
+  },
+  {
+    "repo": "TeamNewPipe/NewPipe",
+    "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+    "kind": "error",
+    "path": "app/src/main/java/org/schabi/newpipe/local/playlist/LocalPlaylistFragment.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TeamNewPipe/NewPipe/app/src/main/java/org/schabi/newpipe/local/playlist/LocalPlaylistFragment.java"
+  },
+  {
+    "repo": "TeamNewPipe/NewPipe",
+    "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+    "kind": "error",
+    "path": "app/src/main/java/org/schabi/newpipe/player/ui/VideoPlayerUi.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TeamNewPipe/NewPipe/app/src/main/java/org/schabi/newpipe/player/ui/VideoPlayerUi.java"
+  },
+  {
+    "repo": "TeamNewPipe/NewPipe",
+    "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+    "kind": "error",
+    "path": "app/src/main/java/org/schabi/newpipe/streams/SrtFromTtmlWriter.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TeamNewPipe/NewPipe/app/src/main/java/org/schabi/newpipe/streams/SrtFromTtmlWriter.java"
+  },
+  {
+    "repo": "TeamNewPipe/NewPipe",
+    "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+    "kind": "error",
+    "path": "app/src/main/java/us/shandian/giga/service/DownloadManager.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TeamNewPipe/NewPipe/app/src/main/java/us/shandian/giga/service/DownloadManager.java"
+  },
+  {
+    "repo": "TheAlgorithms/Java",
+    "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+    "kind": "error",
+    "path": "src/main/java/com/thealgorithms/ciphers/AES.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TheAlgorithms/Java/src/main/java/com/thealgorithms/ciphers/AES.java"
+  },
+  {
+    "repo": "TheAlgorithms/Java",
+    "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+    "kind": "error",
+    "path": "src/main/java/com/thealgorithms/graph/ConstrainedShortestPath.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TheAlgorithms/Java/src/main/java/com/thealgorithms/graph/ConstrainedShortestPath.java"
+  },
+  {
+    "repo": "TheAlgorithms/Java",
+    "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+    "kind": "error",
+    "path": "src/main/java/com/thealgorithms/sorts/PatienceSort.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TheAlgorithms/Java/src/main/java/com/thealgorithms/sorts/PatienceSort.java"
+  },
+  {
+    "repo": "TheAlgorithms/Java",
+    "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+    "kind": "error",
+    "path": "src/test/java/com/thealgorithms/dynamicprogramming/SubsetSumTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TheAlgorithms/Java/src/test/java/com/thealgorithms/dynamicprogramming/SubsetSumTest.java"
+  },
+  {
+    "repo": "TheAlgorithms/Java",
+    "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+    "kind": "error",
+    "path": "src/test/java/com/thealgorithms/strings/PermuteStringTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/TheAlgorithms/Java/src/test/java/com/thealgorithms/strings/PermuteStringTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "error",
+    "path": "dubbo-plugin/dubbo-mcp/src/main/java/org/apache/dubbo/mcp/tool/DubboServiceToolRegistry.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/apache/dubbo/dubbo-plugin/dubbo-mcp/src/main/java/org/apache/dubbo/mcp/tool/DubboServiceToolRegistry.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "error",
+    "path": "dubbo-plugin/dubbo-mcp/src/main/java/org/apache/dubbo/mcp/util/TypeSchemaUtils.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/apache/dubbo/dubbo-plugin/dubbo-mcp/src/main/java/org/apache/dubbo/mcp/util/TypeSchemaUtils.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "error",
+    "path": "dubbo-plugin/dubbo-mcp/src/test/java/org/apache/dubbo/mcp/transport/DubboMcpHttp2ResponseTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/apache/dubbo/dubbo-plugin/dubbo-mcp/src/test/java/org/apache/dubbo/mcp/transport/DubboMcpHttp2ResponseTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "error",
+    "path": "dubbo-plugin/dubbo-mcp/src/test/java/org/apache/dubbo/mcp/transport/DubboMcpToolChangeStreamTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/apache/dubbo/dubbo-plugin/dubbo-mcp/src/test/java/org/apache/dubbo/mcp/transport/DubboMcpToolChangeStreamTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-common/src/main/java/org/apache/dubbo/common/constants/CommonConstants.java",
+    "metadata": [
+      "296",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/apache/dubbo/dubbo-common/src/main/java/org/apache/dubbo/common/constants/CommonConstants.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-test/xds/src/test/java/org/apache/dubbo/xds/test/NativeXdsApplicationDiagnosticsTest.java",
+    "metadata": [
+      "64",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/apache/dubbo/dubbo-test/xds/src/test/java/org/apache/dubbo/xds/test/NativeXdsApplicationDiagnosticsTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-plugin/dubbo-qos/src/test/java/org/apache/dubbo/qos/logging/LoggerLevelManagerTest.java",
+    "metadata": [
+      "127",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/apache/dubbo/dubbo-plugin/dubbo-qos/src/test/java/org/apache/dubbo/qos/logging/LoggerLevelManagerTest.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "error",
+    "path": "plugins/org.jkiss.dbeaver.core/src/org/jkiss/dbeaver/core/DesktopPlatform.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.core/src/org/jkiss/dbeaver/core/DesktopPlatform.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "error",
+    "path": "plugins/org.jkiss.dbeaver.ext.postgresql/src/org/jkiss/dbeaver/ext/postgresql/model/PostgrePublication.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.postgresql/src/org/jkiss/dbeaver/ext/postgresql/model/PostgrePublication.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "error",
+    "path": "plugins/org.jkiss.dbeaver.model/src/org/jkiss/dbeaver/model/fs/DBFUtils.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.model/src/org/jkiss/dbeaver/model/fs/DBFUtils.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "error",
+    "path": "plugins/org.jkiss.dbeaver.ui.editors.data/src/org/jkiss/dbeaver/ui/data/dialogs/ComplexObjectEditor.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ui.editors.data/src/org/jkiss/dbeaver/ui/data/dialogs/ComplexObjectEditor.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "error",
+    "path": "tools/maven/babel-patcher/src/main/java/org/jkiss/dbeaver/tools/babel/BabelPatcher.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/dbeaver/dbeaver/tools/maven/babel-patcher/src/main/java/org/jkiss/dbeaver/tools/babel/BabelPatcher.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.altibase/src/org/jkiss/dbeaver/ext/altibase/AltibaseConstants.java",
+    "metadata": [
+      "117",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.altibase/src/org/jkiss/dbeaver/ext/altibase/AltibaseConstants.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "test/org.jkiss.dbeaver.test.platform/src/org/jkiss/dbeaver/model/impl/app/SecurePreferencesSecretControllerTest.java",
+    "metadata": [
+      "31",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/dbeaver/dbeaver/test/org.jkiss.dbeaver.test.platform/src/org/jkiss/dbeaver/model/impl/app/SecurePreferencesSecretControllerTest.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.databricks/src/org/jkiss/dbeaver/ext/databricks/model/DatabricksMetaModel.java",
+    "metadata": [
+      "162",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.databricks/src/org/jkiss/dbeaver/ext/databricks/model/DatabricksMetaModel.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.starrocks/src/org/jkiss/dbeaver/ext/starrocks/StarRocksUtils.java",
+    "metadata": [
+      "53",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.starrocks/src/org/jkiss/dbeaver/ext/starrocks/StarRocksUtils.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "error",
+    "path": "benchmarks/src/main/java/org/elasticsearch/benchmark/bytes/RecyclerBytesStreamOutputBenchmark.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/elastic/elasticsearch/benchmarks/src/main/java/org/elasticsearch/benchmark/bytes/RecyclerBytesStreamOutputBenchmark.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "error",
+    "path": "server/src/main/java/org/elasticsearch/ingest/ConfigurationUtils.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/elastic/elasticsearch/server/src/main/java/org/elasticsearch/ingest/ConfigurationUtils.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "error",
+    "path": "x-pack/plugin/esql-datasource-s3/src/main/java/org/elasticsearch/xpack/esql/datasource/s3/ErrorLoggingCredentialsProvider.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/elastic/elasticsearch/x-pack/plugin/esql-datasource-s3/src/main/java/org/elasticsearch/xpack/esql/datasource/s3/ErrorLoggingCredentialsProvider.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "error",
+    "path": "x-pack/plugin/esql/src/test/java/org/elasticsearch/xpack/esql/plugin/ExternalWorkerReadinessTests.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/elastic/elasticsearch/x-pack/plugin/esql/src/test/java/org/elasticsearch/xpack/esql/plugin/ExternalWorkerReadinessTests.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "error",
+    "path": "x-pack/test/stateless-test-framework/src/main/java/org/elasticsearch/test/cluster/stateless/local/StatelessNode.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/elastic/elasticsearch/x-pack/test/stateless-test-framework/src/main/java/org/elasticsearch/test/cluster/stateless/local/StatelessNode.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "build-conventions/src/main/java/org/elasticsearch/gradle/internal/conventions/filters/ReplaceTokens.java",
+    "metadata": [
+      "34",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/elastic/elasticsearch/build-conventions/src/main/java/org/elasticsearch/gradle/internal/conventions/filters/ReplaceTokens.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/qa/third-party/active-directory/src/test/java/org/elasticsearch/xpack/security/authc/ldap/AbstractActiveDirectoryTestCase.java",
+    "metadata": [
+      "56",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/elastic/elasticsearch/x-pack/qa/third-party/active-directory/src/test/java/org/elasticsearch/xpack/security/authc/ldap/AbstractActiveDirectoryTestCase.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/esql/qa/server/src/main/java/org/elasticsearch/xpack/esql/qa/rest/generative/GenerativeRandomMappingRestTest.java",
+    "metadata": [
+      "122",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/elastic/elasticsearch/x-pack/plugin/esql/qa/server/src/main/java/org/elasticsearch/xpack/esql/qa/rest/generative/GenerativeRandomMappingRestTest.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/watcher/src/test/java/org/elasticsearch/xpack/watcher/trigger/schedule/tool/CronEvalToolTests.java",
+    "metadata": [
+      "46",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/elastic/elasticsearch/x-pack/plugin/watcher/src/test/java/org/elasticsearch/xpack/watcher/trigger/schedule/tool/CronEvalToolTests.java"
+  },
+  {
+    "repo": "google/guava",
+    "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+    "kind": "finding",
+    "path": "android/guava-tests/test/com/google/common/base/SplitterTest.java",
+    "metadata": [
+      "135",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/google/guava/android/guava-tests/test/com/google/common/base/SplitterTest.java"
+  },
+  {
+    "repo": "google/guava",
+    "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+    "kind": "finding",
+    "path": "guava/src/com/google/common/net/HttpHeaders.java",
+    "metadata": [
+      "995",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/google/guava/guava/src/com/google/common/net/HttpHeaders.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "error",
+    "path": "abstract-factory/src/main/java/com/iluwatar/abstractfactory/Kingdom.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/iluwatar/java-design-patterns/abstract-factory/src/main/java/com/iluwatar/abstractfactory/Kingdom.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "error",
+    "path": "commander/src/main/java/com/iluwatar/commander/messagingservice/MessagingService.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/iluwatar/java-design-patterns/commander/src/main/java/com/iluwatar/commander/messagingservice/MessagingService.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "error",
+    "path": "factory-method/src/main/java/com/iluwatar/factory/method/OrcWeapon.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/iluwatar/java-design-patterns/factory-method/src/main/java/com/iluwatar/factory/method/OrcWeapon.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "error",
+    "path": "private-class-data/src/main/java/com/iluwatar/privateclassdata/StewData.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/iluwatar/java-design-patterns/private-class-data/src/main/java/com/iluwatar/privateclassdata/StewData.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "error",
+    "path": "view-helper/src/main/java/com/iluwatar/viewhelper/ProductViewModel.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/iluwatar/java-design-patterns/view-helper/src/main/java/com/iluwatar/viewhelper/ProductViewModel.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "finding",
+    "path": "caching/src/main/java/com/iluwatar/caching/database/MongoDb.java",
+    "metadata": [
+      "48",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/iluwatar/java-design-patterns/caching/src/main/java/com/iluwatar/caching/database/MongoDb.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "error",
+    "path": "jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/util/DictSqlConditionCheckUtil.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/util/DictSqlConditionCheckUtil.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "error",
+    "path": "jeecg-boot/jeecg-boot-module/jeecg-boot-module-airag/src/main/java/org/jeecg/modules/airag/video/service/impl/VideoGenerationServiceImpl.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-module/jeecg-boot-module-airag/src/main/java/org/jeecg/modules/airag/video/service/impl/VideoGenerationServiceImpl.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "error",
+    "path": "jeecg-boot/jeecg-boot-module/jeecg-module-demo/src/main/java/org/jeecg/modules/demo/mcp/McpDemoController.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-module/jeecg-module-demo/src/main/java/org/jeecg/modules/demo/mcp/McpDemoController.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "finding",
+    "path": "jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/constant/CommonConstant.java",
+    "metadata": [
+      "93",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/constant/CommonConstant.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "finding",
+    "path": "jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob/src/test/java/com/xxl/job/openapi/ExecutorBizTest.java",
+    "metadata": [
+      "24",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/jeecgboot/JeecgBoot/jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob/src/test/java/com/xxl/job/openapi/ExecutorBizTest.java"
+  },
+  {
+    "repo": "kdn251/interviews",
+    "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+    "kind": "error",
+    "path": "company/amazon/3Sum.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/kdn251/interviews/company/amazon/3Sum.java"
+  },
+  {
+    "repo": "kdn251/interviews",
+    "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+    "kind": "error",
+    "path": "company/facebook/3Sum.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/kdn251/interviews/company/facebook/3Sum.java"
+  },
+  {
+    "repo": "kdn251/interviews",
+    "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+    "kind": "error",
+    "path": "company/google/3SumSmaller.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/kdn251/interviews/company/google/3SumSmaller.java"
+  },
+  {
+    "repo": "kdn251/interviews",
+    "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+    "kind": "error",
+    "path": "leetcode/two-pointers/3Sum.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/kdn251/interviews/leetcode/two-pointers/3Sum.java"
+  },
+  {
+    "repo": "kdn251/interviews",
+    "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+    "kind": "error",
+    "path": "leetcode/two-pointers/3SumSmaller.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/kdn251/interviews/leetcode/two-pointers/3SumSmaller.java"
+  },
+  {
+    "repo": "skylot/jadx",
+    "revision": "a7e6766ebf39f3698f65422c9e5c3528eead13a9",
+    "kind": "finding",
+    "path": "jadx-gui/src/main/java/jadx/gui/ui/MainWindow.java",
+    "metadata": [
+      "846",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/skylot/jadx/jadx-gui/src/main/java/jadx/gui/ui/MainWindow.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "error",
+    "path": "build-plugin/spring-boot-gradle-plugin/src/main/java/org/springframework/boot/gradle/plugin/JavaPluginAction.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-boot/build-plugin/spring-boot-gradle-plugin/src/main/java/org/springframework/boot/gradle/plugin/JavaPluginAction.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "error",
+    "path": "core/spring-boot-testcontainers/src/main/java/org/springframework/boot/testcontainers/service/connection/SslBundleSource.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-boot/core/spring-boot-testcontainers/src/main/java/org/springframework/boot/testcontainers/service/connection/SslBundleSource.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "error",
+    "path": "module/spring-boot-actuator-autoconfigure/src/main/java/org/springframework/boot/actuate/autoconfigure/condition/ConditionsReportEndpoint.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-boot/module/spring-boot-actuator-autoconfigure/src/main/java/org/springframework/boot/actuate/autoconfigure/condition/ConditionsReportEndpoint.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "error",
+    "path": "module/spring-boot-jetty/src/main/java/org/springframework/boot/jetty/autoconfigure/JettyWebServerFactoryCustomizer.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-boot/module/spring-boot-jetty/src/main/java/org/springframework/boot/jetty/autoconfigure/JettyWebServerFactoryCustomizer.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "error",
+    "path": "test-support/spring-boot-test-support/src/main/java/org/springframework/boot/testsupport/system/OutputCapture.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-boot/test-support/spring-boot-test-support/src/main/java/org/springframework/boot/testsupport/system/OutputCapture.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "buildpack/spring-boot-buildpack-platform/src/main/java/org/springframework/boot/buildpack/platform/docker/configuration/Credential.java",
+    "metadata": [
+      "28",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/spring-projects/spring-boot/buildpack/spring-boot-buildpack-platform/src/main/java/org/springframework/boot/buildpack/platform/docker/configuration/Credential.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "smoke-test/spring-boot-smoke-test-data-couchbase/src/dockerTest/java/smoketest/data/couchbase/SecureCouchbaseContainer.java",
+    "metadata": [
+      "34",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/spring-projects/spring-boot/smoke-test/spring-boot-smoke-test-data-couchbase/src/dockerTest/java/smoketest/data/couchbase/SecureCouchbaseContainer.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "module/spring-boot-data-cassandra-test/src/dockerTest/java/org/springframework/boot/test/autoconfigure/data/cassandra/DataCassandraTestIntegrationTests.java",
+    "metadata": [
+      "90",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/spring-projects/spring-boot/module/spring-boot-data-cassandra-test/src/dockerTest/java/org/springframework/boot/test/autoconfigure/data/cassandra/DataCassandraTestIntegrationTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "smoke-test/spring-boot-smoke-test-data-cassandra/src/dockerTest/java/smoketest/data/cassandra/SampleDataCassandraApplicationSslTests.java",
+    "metadata": [
+      "72",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/spring-projects/spring-boot/smoke-test/spring-boot-smoke-test-data-cassandra/src/dockerTest/java/smoketest/data/cassandra/SampleDataCassandraApplicationSslTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "error",
+    "path": "buildSrc/src/main/java/org/springframework/build/TestConventions.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-framework/buildSrc/src/main/java/org/springframework/build/TestConventions.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "error",
+    "path": "spring-context/src/testFixtures/java/org/springframework/context/testfixture/beans/factory/FooRegistrar.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-framework/spring-context/src/testFixtures/java/org/springframework/context/testfixture/beans/factory/FooRegistrar.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "error",
+    "path": "spring-messaging/src/main/java/org/springframework/messaging/handler/annotation/support/DefaultMessageHandlerMethodFactory.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-framework/spring-messaging/src/main/java/org/springframework/messaging/handler/annotation/support/DefaultMessageHandlerMethodFactory.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "error",
+    "path": "spring-web/src/main/java/org/springframework/web/client/RestClientUtils.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-framework/spring-web/src/main/java/org/springframework/web/client/RestClientUtils.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "error",
+    "path": "spring-websocket/src/test/java/org/springframework/web/socket/sockjs/client/SockJsUrlInfoTests.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/spring-projects/spring-framework/spring-websocket/src/test/java/org/springframework/web/socket/sockjs/client/SockJsUrlInfoTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/MySQLMaxValueIncrementer.java",
+    "metadata": [
+      "138",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/spring-projects/spring-framework/spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/MySQLMaxValueIncrementer.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-websocket/src/test/java/org/springframework/web/socket/sockjs/client/AbstractSockJsIntegrationTests.java",
+    "metadata": [
+      "238",
+      "CRITICAL",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample/finding/spring-projects/spring-framework/spring-websocket/src/test/java/org/springframework/web/socket/sockjs/client/AbstractSockJsIntegrationTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-jdbc/src/test/java/org/springframework/jdbc/datasource/DelegatingDataSourceTests.java",
+    "metadata": [
+      "44",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/spring-projects/spring-framework/spring-jdbc/src/test/java/org/springframework/jdbc/datasource/DelegatingDataSourceTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-web/src/test/java/org/springframework/http/HttpHeadersTests.java",
+    "metadata": [
+      "642",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/spring-projects/spring-framework/spring-web/src/test/java/org/springframework/http/HttpHeadersTests.java"
+  },
+  {
+    "repo": "termux/termux-app",
+    "revision": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
+    "kind": "error",
+    "path": "terminal-emulator/src/test/java/com/termux/terminal/OperatingSystemControlTest.java",
+    "metadata": [
+      "ParseProblemException"
+    ],
+    "local": "sample/error/termux/termux-app/terminal-emulator/src/test/java/com/termux/terminal/OperatingSystemControlTest.java"
+  },
+  {
+    "repo": "termux/termux-app",
+    "revision": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
+    "kind": "finding",
+    "path": "termux-shared/src/main/java/com/termux/shared/termux/settings/preferences/TermuxPreferenceConstants.java",
+    "metadata": [
+      "315",
+      "CRITICAL",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample/finding/termux/termux-app/termux-shared/src/main/java/com/termux/shared/termux/settings/preferences/TermuxPreferenceConstants.java"
+  }
+]

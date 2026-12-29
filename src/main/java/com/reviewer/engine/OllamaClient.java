@@ -12,11 +12,17 @@ import java.util.Map;
 
 public class OllamaClient {
     private static final String OLLAMA_URL = "http://localhost:11434/api/generate";
+    private final URI endpoint;
     private final HttpClient httpClient;
     private final ObjectMapper objectMapper;
     private final String modelName;
 
     public OllamaClient(String modelName) {
+        this(modelName, URI.create(OLLAMA_URL));
+    }
+
+    OllamaClient(String modelName, URI endpoint) {
+        this.endpoint = endpoint;
         this.modelName = modelName;
         this.httpClient = HttpClient.newBuilder()
                 .connectTimeout(Duration.ofSeconds(10))
@@ -24,28 +30,32 @@ public class OllamaClient {
         this.objectMapper = new ObjectMapper();
     }
 
-    public String getFix(String ruleName, String codeSnippet) throws Exception {
+    /**
+     * Compatibility entry point for generic guidance. Source is deliberately
+     * excluded from the request, including source attached to SQL findings.
+     */
+    public String getFix(String ruleName, String unusedSource) throws Exception {
+        if (!"SQL_INJECTION_RISK".equals(ruleName)) {
+            throw new IllegalArgumentException("No model guidance is available for this rule");
+        }
         String prompt = """
-            You are an automated Java code remediation tool.
-            Issue: %s
-            Flawed Code:
-            %s
-
-            Instruction:
-            Provide ONLY the corrected Java code snippet that fixes this issue.
-            Do not include explanations. Do not include markdown code fences (like ```java). Output pure Java code only.
-            """.formatted(ruleName, codeSnippet);
+            Give generic Java JDBC guidance for a possible dynamic SQL finding.
+            Explain binding data values using PreparedStatement and validating
+            dynamic identifiers with an allowlist. Provide plain text guidance.
+            """;
 
         Map<String, Object> requestBody = Map.of(
             "model", this.modelName,
             "prompt", prompt,
-            "stream", false
+            "stream", false,
+            "options", Map.of("num_predict", 256)
         );
 
         String jsonPayload = objectMapper.writeValueAsString(requestBody);
 
         HttpRequest request = HttpRequest.newBuilder()
-                .uri(URI.create(OLLAMA_URL))
+                .uri(endpoint)
+                .timeout(Duration.ofSeconds(60))
                 .header("Content-Type", "application/json")
                 .POST(HttpRequest.BodyPublishers.ofString(jsonPayload))
                 .build();
@@ -57,6 +67,10 @@ public class OllamaClient {
         }
 
         JsonNode root = objectMapper.readTree(response.body());
-        return root.path("response").asText().trim();
+        JsonNode answer = root == null ? null : root.get("response");
+        if (answer == null || !answer.isTextual() || answer.asText().isBlank()) {
+            throw new IllegalStateException("Ollama returned an empty or invalid response");
+        }
+        return answer.asText().trim();
     }
 }

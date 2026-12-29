@@ -1,5 +1,14 @@
 target/
+/replay-data/
 *.class
 .DS_Store
 .idea/
 *.iml
+.env
+.env.*
+/evaluation/sample/
+/evaluation/sample_after/
+__pycache__/
+/evaluation/sample_v3/
+/evaluation/results*/*.tsv
+/evaluation/results_prod/*.tsv

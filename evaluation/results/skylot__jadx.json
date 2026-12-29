@@ -1,0 +1,12 @@
+{
+  "repo": "skylot/jadx",
+  "revision": "a7e6766ebf39f3698f65422c9e5c3528eead13a9",
+  "java_files": 2040,
+  "scanned": 2040,
+  "errors": 0,
+  "findings": 1,
+  "severity": {
+    "CRITICAL": 1
+  },
+  "seconds": 41.98
+}

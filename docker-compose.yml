@@ -1,27 +1,37 @@
-version: '3.8'
-
 services:
-  ollama:
-    image: ollama/ollama:latest
-    container_name: ollama-llm
-    ports:
-      - "11434:11434"
-    volumes:
-      - ollama_data:/root/.ollama
-    restart: unless-stopped
-
   ast-reviewer:
     build: .
-    container_name: ast-security-reviewer
+    image: ast-reviewer:${REVIEWER_VERSION:-1.0.0}
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     environment:
-      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
-      - GITHUB_WEBHOOK_SECRET=${GITHUB_WEBHOOK_SECRET:-supersecret123}
-      - OLLAMA_HOST=http://ollama:11434
-    depends_on:
-      - ollama
+      GITHUB_WEBHOOK_SECRET: ${GITHUB_WEBHOOK_SECRET:-}
+      JAVA_TOOL_OPTIONS: "-XX:MaxRAMPercentage=60 -Dreviewer.maxSourceBytes=4194304"
     restart: unless-stopped
+    init: true
+    mem_limit: 768m
+    cpus: 2
+    pids_limit: 256
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - replay-data:/var/lib/reviewer/replay
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/readyz"]
+      interval: 15s
+      timeout: 3s
+      start_period: 30s
 
 volumes:
-  ollama_data:
+  replay-data:

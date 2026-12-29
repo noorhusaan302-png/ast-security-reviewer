@@ -1,0 +1,9 @@
+{
+  "repo": "iluwatar/java-design-patterns",
+  "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+  "exit_code": 0,
+  "peak_rss_bytes": 279248896,
+  "scan_seconds": 3.12,
+  "diagnostics": "indexed=2153 file_or_resolution_errors=0 ambiguous_types=8\n        3.12 real         6.28 user         0.43 sys\n           279248896  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 5.69
+}

@@ -19,6 +19,7 @@ public class FixValidator {
 
     public static boolean isValidJavaSnippet(String code) {
         String sanitized = cleanCode(code);
+        if (sanitized.isBlank()) return false;
         try {
             StaticJavaParser.parseStatement(sanitized);
             return true;

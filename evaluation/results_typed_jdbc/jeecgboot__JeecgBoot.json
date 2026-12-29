@@ -1,0 +1,14 @@
+{
+  "repo": "jeecgboot/JeecgBoot",
+  "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+  "java_files": 995,
+  "scanned": 995,
+  "errors": 0,
+  "findings": 29,
+  "severity": {
+    "MEDIUM": 18,
+    "LOW": 6,
+    "INFO": 5
+  },
+  "seconds": 14.14
+}

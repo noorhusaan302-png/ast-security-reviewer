@@ -5,7 +5,9 @@ public record Finding(
     String severity,
     int lineNumber,
     String message,
-    String codeSnippet
+    String codeSnippet,
+    String cwe,
+    String confidence
 ) {
     @Override
     public String toString() {

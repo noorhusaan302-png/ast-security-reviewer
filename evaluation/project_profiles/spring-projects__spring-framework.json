@@ -1,0 +1,8 @@
+{
+  "repo": "spring-projects/spring-framework",
+  "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+  "exit_code": 1,
+  "peak_rss_bytes": 1797308416,
+  "diagnostics": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat com.github.javaparser.Token.newToken(Token.java:143)\n\tat com.github.javaparser.Token.newToken(Token.java:149)\n\tat com.github.javaparser.GeneratedJavaParserTokenManager.jjFillToken(GeneratedJavaParserTokenManager.java:2882)",
+  "seconds_including_checkout": 32.4
+}

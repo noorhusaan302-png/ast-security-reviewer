@@ -1,0 +1,8 @@
+{
+  "repo": "apache/dubbo",
+  "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+  "exit_code": 1,
+  "peak_rss_bytes": 1812480000,
+  "diagnostics": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat java.base/java.lang.StringLatin1.toBytes(StringLatin1.java:753)\n\tat java.base/java.lang.String.valueOf(String.java:4627)\n\tat com.github.javaparser.LineEndingProcessingProvider.read(LineEndingProcessingProvider.java:123)",
+  "seconds_including_checkout": 17.94
+}

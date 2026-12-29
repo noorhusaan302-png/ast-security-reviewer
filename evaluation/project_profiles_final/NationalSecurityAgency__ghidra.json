@@ -1,0 +1,9 @@
+{
+  "repo": "NationalSecurityAgency/ghidra",
+  "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+  "exit_code": 0,
+  "peak_rss_bytes": 382746624,
+  "scan_seconds": 39.89,
+  "diagnostics": "indexed=15310 file_or_resolution_errors=0 ambiguous_types=1\n       39.89 real        49.51 user         1.93 sys\n           382746624  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 51.66
+}

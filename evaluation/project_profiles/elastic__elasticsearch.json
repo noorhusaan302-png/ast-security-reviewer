@@ -1,0 +1,9 @@
+{
+  "repo": "elastic/elasticsearch",
+  "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+  "exit_code": 1,
+  "peak_rss_bytes": 76201984,
+  "diagnostics": "Exception in thread \"main\" java.io.IOException: Project exceeds configured file limit\n\tat com.reviewer.engine.ProjectIndex.index(ProjectIndex.java:44)\n\tat ProjectBatchScan.main(ProjectBatchScan.java:11)\n        0.32 real         0.33 user         0.20 sys",
+  "seconds_including_checkout": 37.54,
+  "scan_seconds": 0.32
+}

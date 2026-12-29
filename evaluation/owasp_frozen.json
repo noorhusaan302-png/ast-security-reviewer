@@ -1,0 +1,66 @@
+{
+ "corpus": "OWASP BenchmarkJava SQLi, file level",
+ "files": 504,
+ "scan_seconds": 5.690889083,
+ "file_errors": 0,
+ "development_even": {
+  "all_leads": {
+   "tp": 138,
+   "fp": 17,
+   "fn": 0,
+   "tn": 99,
+   "precision": 0.8903,
+   "recall": 1.0,
+   "f1": 0.942
+  },
+  "high_confidence_only": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 119,
+   "tn": 116,
+   "precision": 1.0,
+   "recall": 0.1377,
+   "f1": 0.242
+  }
+ },
+ "held_out_odd": {
+  "all_leads": {
+   "tp": 134,
+   "fp": 18,
+   "fn": 0,
+   "tn": 98,
+   "precision": 0.8816,
+   "recall": 1.0,
+   "f1": 0.9371
+  },
+  "high_confidence_only": {
+   "tp": 19,
+   "fp": 0,
+   "fn": 115,
+   "tn": 116,
+   "precision": 1.0,
+   "recall": 0.1418,
+   "f1": 0.2484
+  }
+ },
+ "all": {
+  "all_leads": {
+   "tp": 272,
+   "fp": 35,
+   "fn": 0,
+   "tn": 197,
+   "precision": 0.886,
+   "recall": 1.0,
+   "f1": 0.9396
+  },
+  "high_confidence_only": {
+   "tp": 38,
+   "fp": 0,
+   "fn": 234,
+   "tn": 232,
+   "precision": 1.0,
+   "recall": 0.1397,
+   "f1": 0.2452
+  }
+ }
+}

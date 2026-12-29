@@ -1,41 +1,31 @@
 package com.reviewer.visitors;
 
-import com.github.javaparser.ast.expr.BinaryExpr;
-import com.github.javaparser.ast.expr.MethodCallExpr;
+import com.github.javaparser.ast.CompilationUnit;
 import com.github.javaparser.ast.visitor.VoidVisitorAdapter;
+import com.reviewer.analysis.SqlFlowAnalyzer;
+import com.reviewer.engine.ProjectIndex;
 import com.reviewer.model.Finding;
 
 import java.util.List;
 import java.util.Set;
+import java.util.TreeSet;
 
+/** Reports SQL sinks in a compilation unit that receive dynamic or untrusted text. */
 public class SqlInjectionVisitor extends VoidVisitorAdapter<List<Finding>> {
+    private final ProjectIndex project;
 
-    private static final Set<String> SQL_METHODS = Set.of(
-        "executeQuery", "executeUpdate", "execute"
-    );
+    private final Set<String> incomplete = new TreeSet<>();
+
+    public SqlInjectionVisitor() { this(null); }
+    public SqlInjectionVisitor(ProjectIndex project) { this.project = project; }
 
     @Override
-    public void visit(MethodCallExpr methodCall, List<Finding> findings) {
-        super.visit(methodCall, findings);
-
-        String methodName = methodCall.getNameAsString();
-
-        if (SQL_METHODS.contains(methodName)) {
-            // Check if any argument is a binary expression using '+' (string concatenation)
-            boolean hasConcatenation = methodCall.getArguments().stream()
-                .anyMatch(arg -> arg instanceof BinaryExpr binary && 
-                                 binary.getOperator() == BinaryExpr.Operator.PLUS);
-
-            if (hasConcatenation) {
-                int line = methodCall.getBegin().map(pos -> pos.line).orElse(-1);
-                findings.add(new Finding(
-                    "SQL_INJECTION_RISK",
-                    "CRITICAL",
-                    line,
-                    "Dynamic SQL query constructed via string concatenation. Use PreparedStatement instead.",
-                    methodCall.toString()
-                ));
-            }
-        }
+    public void visit(CompilationUnit unit, List<Finding> findings) {
+        var analyzer = new SqlFlowAnalyzer(unit, project);
+        findings.addAll(analyzer.analyze());
+        incomplete.addAll(analyzer.incomplete());
     }
+
+    /** Reasons any analyzed unit received only partial analysis; empty when coverage was complete. */
+    public Set<String> incomplete() { return Set.copyOf(incomplete); }
 }

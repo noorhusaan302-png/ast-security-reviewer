@@ -42,7 +42,7 @@ class AstSecurityReviewerTest {
     }
 
     @Test void multipleConcatenationsAreReported() {
-        assertEquals(2, sqlFindings("class T { void f(String x) { db.execute(\"a\" + x); db.executeUpdate(\"b\" + x); } }").size());
+        assertEquals(2, sqlFindings("class T { void f(String x) { db.execute(\"SELECT \" + x); db.executeUpdate(\"b\" + x); } }").size());
     }
 
     @Test void passwordLiteralIsReported() {

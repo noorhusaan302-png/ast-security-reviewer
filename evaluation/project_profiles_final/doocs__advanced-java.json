@@ -1,0 +1,9 @@
+{
+  "repo": "doocs/advanced-java",
+  "revision": "201b16dec481204d679dbe8158ab754c6eb3ce0d",
+  "exit_code": 0,
+  "peak_rss_bytes": 84312064,
+  "scan_seconds": 0.14,
+  "diagnostics": "indexed=1 file_or_resolution_errors=0 ambiguous_types=0\n        0.14 real         0.29 user         0.02 sys\n            84312064  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 0.97
+}
