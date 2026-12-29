@@ -3,7 +3,8 @@
     python3 evaluation/score.py owasp  BENCHMARK_DIR  CLASSPATH [--errors dev]
     python3 evaluation/score.py juliet JULIET_DIR     CLASSPATH
 
-CLASSPATH must contain the analyzer and a compiled ScanMethods.
+CLASSPATH must contain the analyzer and the compiled scanner. --scanner picks it:
+ScanMethods (default, cross-file analyzer) or ScanRules (default CLI and webhook rules).
 
 OWASP BenchmarkJava: one label per test file. The protocol fixes a split before
 analyzer work: even-numbered cases are for development, odd-numbered cases are
@@ -22,8 +23,11 @@ import subprocess
 import sys
 
 
+SCANNER = sys.argv[sys.argv.index("--scanner") + 1] if "--scanner" in sys.argv else "ScanMethods"
+
+
 def scan(root, classpath):
-    result = subprocess.run(["java", "-Xmx2g", "-cp", classpath, "ScanMethods", str(root)],
+    result = subprocess.run(["java", "-Xmx2g", "-cp", classpath, SCANNER, str(root)],
                             capture_output=True, text=True, check=True, timeout=1800)
     findings, scanned, errors = [], set(), []
     for line in result.stdout.splitlines():
