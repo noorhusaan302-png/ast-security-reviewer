@@ -5,6 +5,9 @@ name: Survey open-source repos
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   survey:
     runs-on: ubuntu-latest
@@ -53,7 +56,7 @@ jobs:
 
       - name: Score the SQL rule against the OWASP Benchmark answer key
         run: |
-          key=$(ls results/expectedresults-*.csv | head -1)
+          key=$(find results -name 'expectedresults-*.csv' | sort | head -1)
           python3 survey/benchmark_score.py results/OWASP-Benchmark__BenchmarkJava.txt "$key" | tee score.md
           echo "" >> "$GITHUB_STEP_SUMMARY"
           cat score.md >> "$GITHUB_STEP_SUMMARY"

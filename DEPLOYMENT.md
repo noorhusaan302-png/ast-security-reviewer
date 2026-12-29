@@ -26,7 +26,9 @@ GITHUB_WEBHOOK_SECRET=... REVIEWER_REPLAY_DIR="$PWD/replay-data" \
 
 Posting review comments is off unless both `GITHUB_TOKEN` (least privilege,
 pull-request write on one repository) and `GITHUB_REVIEW_ALLOWED_REPOSITORY`
-are set. Compose does not pass them through; add them deliberately.
+are set. Compose passes `GITHUB_TOKEN` through but not the repository
+allowlist; add it deliberately. Model fixes are off unless `LLM_PROVIDER` is
+set (`docker compose --profile ollama` starts a local Ollama).
 
 ## Configuration
 
@@ -35,7 +37,7 @@ are set. Compose does not pass them through; add them deliberately.
 | `GITHUB_WEBHOOK_SECRET` | empty (all deliveries rejected) | HMAC key |
 | `REVIEWER_REPLAY_DIR` | `/var/lib/reviewer/replay` | replay reservations |
 | `reviewer.maxSourceBytes` | 4 MiB (request body is capped at 1 MiB) | parser input |
-| `reviewer.maxUnitMillis` | 5000 | analysis time per file before falling back |
+| `reviewer.maxUnitMillis` | 5000 | cross-file analyzer: time per file before falling back |
 | `reviewer.maxProjectFiles`, `reviewer.maxProjectBytes` | 10000, 64 MiB | CLI directory scans |
 
 ## Monitor

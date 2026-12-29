@@ -1,5 +1,9 @@
 # Release status (2026-12-28)
 
+**2026-12-29:** merged with the v1.1.0 code line (293 tests, container test
+10/10). The two-hour memory test on the merged code is still to be run. Items
+below were written before the merge.
+
 **Verdict: not ready for production.** The accuracy requirement (85% precision
 and recall) is not met on independent data, and hosted CI has not run.
 

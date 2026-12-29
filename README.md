@@ -2,7 +2,7 @@
 
 <p align="center">
   <img src="https://img.shields.io/badge/Java-21-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-  <img src="https://img.shields.io/badge/Spring_Boot-3.3.4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Spring_Boot-4.1.4-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
   <img src="https://img.shields.io/badge/Ollama-Qwen_2.5_Coder_1.5B-black?style=for-the-badge&logo=ollama&logoColor=white" />
   <img src="https://img.shields.io/badge/Docker-Enabled-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
   <img src="https://img.shields.io/badge/Security-HMAC--SHA256-red?style=for-the-badge" />
@@ -32,9 +32,9 @@ Found something wrong, or a false alarm? [Open an issue](https://github.com/noor
 
 ---
 
-An automated static analysis and AI remediation engine for GitHub pull requests. It inspects Java source code with **JavaParser** Abstract Syntax Tree (AST) visitors to detect vulnerabilities deterministically, asks a local LLM (**Qwen 2.5 Coder 1.5B via Ollama**) to suggest a fix, validates that fix, and posts it as an inline review suggestion on the PR.
+A static review tool for Java. It parses source with **JavaParser**, follows user input through each file with data-flow rules (SQL injection, command injection, path traversal, weak cryptography) and flags hardcoded credentials. It runs as a command line scanner, a GitHub Action, or a webhook service that posts review comments.
 
-By default no source code is sent to a third-party AI API. Only the flagged snippet goes to the local model. You can switch the fix step to Claude instead (see [Use Claude Instead of a Local Model](#use-claude-instead-of-a-local-model)).
+No model is used unless you set `LLM_PROVIDER`. Without it the tool gives fixed guidance per rule and no source code leaves the process. Findings are leads for a person to check; no finding does not mean the code is safe.
 
 ---
 
@@ -89,36 +89,39 @@ Measured, not guessed. A manual workflow (`.github/workflows/survey.yml`) runs t
 
 Almost all of the 129 removed flags were names of secrets, not secrets: config keys (`"ssl.key.password"`), header names (`"X-Auth-Token"`), error messages, file paths, placeholders and regexes. In the 29 projects that are not security-training apps, 9 flags remain. Six are real hardcoded values (default passwords and a private key in h2, druid and kafka test fixtures) and three are still false alarms.
 
-**SQL injection: weak on the OWASP Benchmark**
+**SQL injection**
 
-| Measure | Result |
-| :--- | :--- |
-| Real SQL injections caught | 94 of 272 (34.6%) |
-| Safe code wrongly flagged | 76 of 232 (32.8%) |
-| Precision | 55.3% |
-| Benchmark score (caught % minus wrongly flagged %) | +1.8% |
+Measured on the current code. The project has two SQL analyzers: the rules used by the scanner, action and webhook, and a cross-file analyzer used when `Main` is pointed at a folder.
 
-This rule flags string concatenation passed to `execute`, `executeQuery` or `executeUpdate`. It does not track where the data came from, so it cannot tell user input from a constant, and it misses other query APIs. Treat its findings as "look at this line", not as confirmed bugs. Data-flow tracking is the next step.
+| Data set | Analyzer | Caught | Missed | False alarms | Precision | Recall |
+| :--- | :--- | ---: | ---: | ---: | ---: | ---: |
+| OWASP Benchmark 1.2 (504 files) | scanner rules | 272 | 0 | 0 | 100% | 100% |
+| | cross-file | 272 | 0 | 35 | 88.6% | 100% |
+| NIST Juliet CWE-89 (8,340 flows) | scanner rules | 735 | 1,485 | 405 | 64.5% | 33.1% |
+| | cross-file | 2,160 | 60 | 780 | 73.5% | 97.3% |
+| `eval/corpus` (285 files) | scanner rules | 94 | 1 | 0 | 100% | 98.9% |
+| | cross-file | 95 | 0 | 3 | 96.9% | 100% |
 
-Reproduce: Actions tab, "Survey open-source repos", Run workflow.
+Do not read these as expected accuracy on your code:
 
-**Both rules on a labelled corpus**
+- **The scanner rules were developed against OWASP and `eval/corpus`**, so those rows show what they were built to handle. Juliet, where recall is 33%, is the closer estimate for code they have not seen, especially flows that cross files.
+- **The cross-file analyzer was developed against OWASP (even-numbered cases) and Juliet.** Its independent results are the OWASP held-out half (88.2% / 100%), its first Juliet run (70.9% / 92.3%) and its first run on `eval/corpus` (96.9% / 100%).
 
-`eval/corpus` holds 285 small Java files written for this project. 176 of them contain 179 labelled vulnerabilities, and 109 have nothing to find (safe look-alikes and plain code). `eval/corpus/labels.json` says which rule should fire on which line. A finding only counts as caught when the rule and the line both match. The labels were written before the scanner was run on the files and were not changed afterwards.
+Reproduce with `evaluation/score.py` (`--scanner ScanRules` for the scanner rules).
 
-| Rule | Real vulnerabilities | Caught | Missed | False alarms | Precision | Recall |
-| :--- | ---: | ---: | ---: | ---: | ---: | ---: |
-| SQL injection | 95 | 61 | 34 | 22 | 73.5% | 64.2% |
-| Hardcoded secret | 84 | 38 | 46 | 11 | 77.6% | 45.2% |
-| **Both** | 179 | 99 | 80 | 33 | 75.0% | 55.3% |
+**Hardcoded secrets on the labelled corpus**
 
-How to read this: 66 of the files are one-off cases. The other 219 come from 73 code shapes (try-with-resources, loops, builders, helper methods, several methods per class, different kinds of secret), each written once and filled in for three different domains. The three copies of a shape are always caught or missed together, so the corpus is closer to 139 independent cases than 285, and the percentages mostly say which shapes the rules cover. The files are also much simpler than the OWASP Benchmark, so do not compare the two tables.
+`eval/corpus` holds 285 small Java files written for this project, labelled in `eval/corpus/labels.json`. A finding counts only when rule and line both match.
 
-What the rules miss: SQL built in `prepareStatement`, `prepareCall`, `addBatch` or `executeLargeUpdate`, in a helper method, a field, a lambda, `String.join`, `String.concat`, `.formatted` or `.replace`, and secrets passed straight into a call, a builder, a `Map` or an array, assigned after the declaration, kept inside a URL, split across two literals, or stored under names like `pwd`, `DB_PASS`, `passphrase` or `encryptionKey`. What they wrongly flag: constants, numbers, enum names and allowlisted column names concatenated into a query, non-SQL methods called `execute`, and a few names that only mention a secret.
+| Real | Caught | Missed | False alarms | Precision | Recall |
+| ---: | ---: | ---: | ---: | ---: | ---: |
+| 84 | 38 | 46 | 11 | 77.6% | 45.2% |
+
+The survey counts above were taken with v1.1.0. The secret filter has since been loosened slightly (hyphenated literals in ordinary variables are reported again) and the survey has not been rerun.
 
 Reproduce: `eval/run.sh` (no model needed).
 
-**Fix quality with Claude**
+**Fix quality with Claude** (measured with v1.1.0, not rerun since)
 
 The same corpus measures the fix step. For each of the 99 caught vulnerabilities the model gets the file and the finding and must return the whole corrected file. A fix passes only if all of these hold, checked by code and not by a person:
 
@@ -157,7 +160,7 @@ Read these numbers with care:
 
 **Fix quality on the OWASP Benchmark**
 
-The same fix step was run on the 94 OWASP Benchmark test cases where the SQL rule correctly flags a real injection (the 94 of 272 in the table further up), using the benchmark's own answer key.
+With v1.1.0 the same fix step was run on the 94 OWASP Benchmark test cases where the SQL rule correctly flags a real injection (the 94 of 272 in the table further up), using the benchmark's own answer key.
 
 | | Claude Haiku 5.5 | Claude Sonnet 5.5 | Claude Opus 5.5 |
 | :--- | ---: | ---: | ---: |
@@ -196,33 +199,15 @@ Each run writes `eval/results/fix-<backend>-<model>-run<n>.json` and rebuilds `e
 ## Architectural Flow
 
 ```text
-       GitHub Pull Request Event
-                  │
-                  ▼  (HMAC-SHA256 Signature Checked)
-┌─────────────────────────────────────────────────────────┐
-│ Spring Boot Webhook Controller (/api/webhook/github)    │
-│                                                         │
-│ 1. Cryptographic Handshake                              │
-│    └── Verifies X-Hub-Signature-256 with constant-time  │
-│        MessageDigest.isEqual to prevent timing attacks  │
-│                                                         │
-│ 2. Deterministic AST Analysis (JavaParser)              │
-│    ├── SqlInjectionVisitor (dynamic string concat)      │
-│    └── HardcodedSecretVisitor (suspicious var names +   │
-│        string literal initializer inspection)           │
-│                                                         │
-│ 3. On-Premise AI Patch Synthesis                        │
-│    └── Local Ollama Client (qwen2.5-coder:1.5b)         │
-│        (No source code sent to third-party AI APIs)     │
-│                                                         │
-│ 4. In-Memory AST Syntax Validation (FixValidator)       │
-│    └── Regex code block extraction + JavaParser check   │
-│        (Rejects markdown leakage and malformed syntax)  │
-│                                                         │
-│ 5. Automated GitHub REST Review Dispatch                │
-│    └── Posts inline review suggestions on the PR diff   │
-└─────────────────────────────────────────────────────────┘
+ScanCli / GitHub Action ─┐
+Webhook service ─────────┼─► Rules ──┬─ TaintAnalyzer (SQL, command, path, crypto; one file at a time)
+Main (single file) ──────┤           └─ HardcodedSecretVisitor + SecretHeuristics
+Evaluation (eval/run.sh) ┘
+
+Main (folder) ─► ProjectIndex ─► FlowSqlVisitor (cross-file SQL) + HardcodedSecretVisitor
 ```
+
+The webhook (`POST /api/webhook/github`) accepts a signed JSON payload that carries the Java source. It does not fetch code from GitHub. It verifies the HMAC signature (rejecting everything when no secret is set), refuses replays, bounds request size and concurrency, and posts review comments only when a token and an allowed repository are configured. If `LLM_PROVIDER` is set, the flagged snippet of a non-credential finding is sent to that model and the answer is syntax-checked. Health and metrics: `/healthz`, `/readyz`, `/metrics` (keep them private).
 
 ---
 
@@ -240,9 +225,9 @@ public User findUser(String username) {
 }
 ```
 
-**2. Validated AI suggestion**
+**2. Suggested fix (only when `LLM_PROVIDER` is set)**
 
-The engine prompts the local Ollama instance, strips markdown formatting, verifies the patch parses cleanly with `StaticJavaParser`, and publishes an inline GitHub suggestion:
+The engine prompts the configured model, strips markdown formatting, verifies the patch parses cleanly with `StaticJavaParser`, and publishes an inline GitHub suggestion:
 
 ```java
 public User findUser(String username) {
@@ -257,11 +242,10 @@ public User findUser(String username) {
 
 ## Key Features
 
-- **Deterministic AST scanning:** traverses the syntax tree with JavaParser instead of regex-scanning raw file text.
-- **Credential identification:** flags variables named like `password`, `secret`, `token` or `apikey` that are assigned plain string literals.
-- **In-memory syntax validation:** `FixValidator` extracts generated code blocks and confirms they form valid Java syntax before anything is posted to GitHub.
-- **Constant-time HMAC verification:** `HmacVerifier` validates GitHub's `X-Hub-Signature-256` header with `MessageDigest.isEqual` to avoid timing side channels.
-- **No third-party AI data transfer by default:** talks to a local Ollama instance on port `11434`, so code stays on your own infrastructure. Claude is opt-in.
+- **Data-flow rules on the syntax tree**, not text matching.
+- **Credential detection** that filters out names of secrets and never copies the literal into a finding.
+- **Hardened webhook:** signature verification that fails closed, replay protection, size and concurrency limits.
+- **Optional model fixes** from a local Ollama instance or Claude, syntax-checked and never applied automatically.
 
 ---
 
@@ -270,12 +254,16 @@ public User findUser(String username) {
 ```text
 ast-reviewer/
 ├── src/main/java/com/reviewer/
-│   ├── AstSecurityReviewerApplication.java
+│   ├── Application.java
+│   ├── analysis/                        # Cross-file SQL flow analyzer
 │   ├── cli/
 │   │   └── ScanCli.java                 # Folder scanner used by the GitHub Action
 │   ├── controller/
 │   │   └── WebhookController.java       # POST /api/webhook/github handler
 │   ├── engine/
+│   │   ├── Main.java                    # Single file or folder scan
+│   │   ├── ProjectIndex.java            # Cross-file type index
+│   │   ├── SourceParser.java            # Size-bounded parsing
 │   │   ├── AnthropicClient.java         # Claude client (Messages API), optional
 │   │   ├── FixValidator.java            # Code-block extraction and syntax parsing
 │   │   ├── LlmClient.java               # What every model backend implements
@@ -289,19 +277,24 @@ ast-reviewer/
 │   │   ├── MockLlmClient.java           # Canned answers for testing the pipeline
 │   │   ├── ModelPricing.java            # Published API prices used for cost
 │   │   └── StrictSqlCheck.java          # Second look at SQL calls, used to double-check fixes
+│   ├── ops/                             # Metrics
+│   ├── taint/                           # Data-flow rules
 │   ├── model/
 │   │   └── Finding.java                 # Vulnerability metadata model
 │   ├── security/
-│   │   └── HmacVerifier.java            # Constant-time HMAC-SHA256 validator
+│   │   ├── HmacVerifier.java            # Constant-time HMAC-SHA256 validator
+│   │   └── ReplayGuard.java             # Durable replay protection
 │   ├── service/
 │   │   ├── GitHubClient.java            # GitHub REST API client
 │   │   └── ReviewService.java           # Review pipeline coordinator
 │   └── visitors/
+│       ├── Rules.java                   # Rule registry shared by all entry points
+│       ├── FlowSqlVisitor.java          # Rule wrapper for the cross-file analyzer
 │       ├── HardcodedSecretVisitor.java  # Sensitive variable initializer detector
 │       ├── SecretHeuristics.java        # Filters out names of secrets (config keys, headers, messages)
-│       └── SqlInjectionVisitor.java     # Dynamic SQL concatenation detector
+│       └── SqlInjectionVisitor.java     # Older concatenation-only rule (--legacy-sql)
 ├── src/test/java/com/reviewer/
-│   ├── AstSecurityReviewerTest.java     # 37-case unit and regression suite
+│   ├── AstSecurityReviewerTest.java     # Unit and regression suite (more suites alongside)
 │   ├── EvalRunnerTest.java              # Evaluation runner, caps and corpus checks
 │   ├── FixScorerTest.java               # Fix scoring
 │   ├── LlmBackendTest.java              # Claude and Ollama clients against a mock server
@@ -317,7 +310,7 @@ ast-reviewer/
 ├── action.yml                           # GitHub Action definition
 ├── Dockerfile                           # Container definition
 ├── docker-compose.yml                   # Service orchestration
-├── pom.xml                              # Build configuration (Java 21, Spring Boot 3.3.4)
+├── pom.xml                              # Build configuration (Java 21, Spring Boot 4.1.4)
 └── README.md
 ```
 
@@ -325,37 +318,30 @@ ast-reviewer/
 
 ## Build & Run
 
-**Prerequisites:** JDK 21+, Apache Maven, and Ollama running locally (`ollama pull qwen2.5-coder:1.5b`).
+**Prerequisites:** JDK 21+ and Apache Maven. Ollama is needed only for local model fixes.
 
-**1. Configure properties**
+```bash
+mvn -B verify
+java -jar target/ast-reviewer-1.0.0.jar                  # web service; see below for settings
+java -cp target/ast-reviewer-1.0.0.jar -Dloader.main=com.reviewer.engine.Main \
+  org.springframework.boot.loader.launch.PropertiesLauncher path/to/File.java
+```
+
+The service needs `GITHUB_WEBHOOK_SECRET` (without it every delivery is rejected) and a writable replay directory (`REVIEWER_REPLAY_DIR`). `GITHUB_TOKEN` and `GITHUB_REVIEW_ALLOWED_REPOSITORY` are both required before it posts comments.
 
 ```bash
 export GITHUB_WEBHOOK_SECRET="your_webhook_secret"
-export GITHUB_TOKEN="ghp_your_github_personal_access_token"
+docker compose up -d --build                                   # no model
+LLM_PROVIDER=ollama docker compose --profile ollama up -d      # with a local model
 ```
 
-> If `github.webhook.secret` is blank, `HmacVerifier` runs in development bypass mode and skips signature checks. Never leave it blank in production.
-
-**2. Build and run**
-
-```bash
-mvn clean package
-mvn spring-boot:run   # serves on port 8080
-```
-
-**3. Or run with Docker**
-
-```bash
-docker compose up --build
-```
-
-Point your repository's webhook at `POST /api/webhook/github` with content type `application/json` and the same secret.
+The Compose service listens on `127.0.0.1:8080`. Put a TLS reverse proxy in front of it. See [DEPLOYMENT.md](DEPLOYMENT.md) and [SECURITY.md](SECURITY.md).
 
 ---
 
 ## Use Claude Instead of a Local Model
 
-The fix step can call Claude through the Anthropic Messages API instead of Ollama. Detection does not change. Ollama stays the default.
+Fix suggestions are off until `LLM_PROVIDER` is set. They can come from Ollama or from Claude through the Anthropic Messages API. Detection does not change.
 
 ```bash
 export LLM_PROVIDER=anthropic
@@ -366,7 +352,8 @@ mvn spring-boot:run
 
 | Variable | Default | Meaning |
 | :--- | :--- | :--- |
-| `LLM_PROVIDER` | `ollama` | `ollama` or `anthropic` |
+| `LLM_PROVIDER` | unset (no model) | `ollama` or `anthropic`; the evaluation tool defaults to `ollama` |
+| `OLLAMA_HOST` | `http://localhost:11434` | Ollama server |
 | `ANTHROPIC_API_KEY` | | Required for `anthropic`. Read from the environment only, never logged or written anywhere |
 | `ANTHROPIC_MODEL` | `claude-sonnet-5-5` | Any Claude model ID, for example `claude-haiku-5-5` or `claude-opus-5-5` |
 | `OLLAMA_MODEL` | `qwen2.5-coder:1.5b` | Local model name |
@@ -378,39 +365,29 @@ With `anthropic`, each flagged snippet is sent to Anthropic's API, so the "nothi
 ## Testing
 
 ```bash
-mvn test
+mvn -B verify                       # 293 tests
+sh evaluation/container_test.sh     # builds the image and checks the running container
 ```
 
-```text
-Tests run: 106, Failures: 0, Errors: 0, Skipped: 0
-BUILD SUCCESS
-```
-
-The 106 tests cover:
-
-- Folder scanning: finding both rules, skipping test folders, skipping files that are not valid Java
-- Dynamic SQL string concatenation detection and false-positive filtering
-- Literal credential assignments against variable-name sets
-- Secret false alarms from the survey (config keys, headers, messages, paths, regexes) and real secrets that must still be flagged
-- Code-block isolation and AST parse validation in `FixValidator`
-- Valid, invalid, malformed and bypassed HMAC-SHA256 signatures
-- The Claude and Ollama clients against a local mock HTTP server (headers, request body, token usage, errors, retry)
-- Fix scoring: good fixes, unchanged or broken answers, new findings, changed method signatures, and fixes that only dodge the scanner
-- The evaluation runner: detection counts, cost from token usage, the spend and request caps, and the corpus labels
+The tests cover the data-flow rules, the cross-file analyzer and its resource limits, secret detection and redaction, the folder scanner, signatures and replay protection, the webhook end to end, the model clients against a local mock server, and the evaluation harness.
 
 ---
 
 ## Current Scope & Limitations
 
-- **Syntax validation only:** `FixValidator` checks syntax with `StaticJavaParser.parseCompilationUnit()`. It does not do symbol resolution, type resolution or classpath compilation.
-- **Two rules so far:** dynamic SQL concatenation and hardcoded string secrets. There is no data-flow or cross-file taint tracking, which is why the SQL rule scores low on the OWASP Benchmark (see above). Broader CWE coverage is not implemented.
-- **Model size:** defaults to `qwen2.5-coder:1.5b` for fast local inference. Complex refactors may need a larger model, and suggestions should be reviewed by a person.
+- **Scanner rules work one file at a time.** Input that arrives through a method or field in another file is missed (Juliet recall 33%).
+- **Not followed:** values held in the session, a database or a file; fields of other objects; conditions that are not compile-time constants, apart from a few allowlist checks.
+- **Parameters:** a bare `String` parameter counts as user input for SQL only (`--param-sources` changes this), which can flag internal helpers.
+- **Secrets missed:** values passed straight into a call, builder, `Map` or array; assigned after declaration; kept inside a URL; split across literals; or stored under names such as `pwd`, `DB_PASS`, `passphrase` or `encryptionKey`.
+- **Cross-file analyzer:** no full type resolution; reflection, framework wiring and dynamic dispatch are approximated, and it reports when analysis was partial.
+- **Fix validation is syntax only.** It does not compile or test a suggested fix.
+- **One service instance.** The replay store is a local directory.
 
 ---
 
 ## Tech Stack
 
-- **Language & framework:** Java 21, Spring Boot 3.3.4
+- **Language & framework:** Java 21, Spring Boot 4.1.4
 - **AST parsing:** JavaParser
 - **Local AI:** Ollama (qwen2.5-coder:1.5b)
 - **Optional hosted AI:** Claude via the Anthropic Messages API (`java.net.http`, no SDK)

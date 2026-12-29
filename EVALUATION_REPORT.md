@@ -1,5 +1,20 @@
 # Evaluation report
 
+## Merged code (2026-12-29)
+
+After merging with the v1.1.0 code line there are two SQL analyzers. Current
+numbers for both are in the README and in `evaluation/integrated_*.json`. The
+sections below this one describe the cross-file analyzer or earlier work.
+
+| Parser and resource check (scanner rules, `--include-tests`) | Files parsed | Not parsed | Time | Peak RSS | Methods skipped |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| 20 pinned public repositories | 95,937 | 20 | 168 s | 1.1 GB | 16 |
+| JDK sources | 14,669 | 2 | 38 s | 0.57 GB | 0 |
+
+Neither run crashed. Unsupported patterns are listed under "Current Scope &
+Limitations" in the README. Warnings on these corpora are unlabelled, so no
+precision is claimed for them.
+
 ## Flow-sensitive analyzer (2026-12-28)
 
 The latest repository scan and soak are in [final verification](evaluation/FINAL_VERIFICATION.md);

@@ -21,8 +21,11 @@ repository allowlist value and dedicated token. Restrict ingress, isolate
 tenant workloads and keep the optional outbound operation disabled until
 authorization and replay safeguards are verified.
 
-The optional local Ollama client gets fixed rule guidance without source. Its
-text is advisory. The reviewer does not execute scanned code or apply model
+No model is called unless `LLM_PROVIDER` is set. When it is, the flagged
+snippet of a non-credential finding is sent to that provider (Ollama, or
+Anthropic's API); a snippet can contain literals from the line, so leave it
+unset for sensitive code. Credential findings are never sent and their literals
+are redacted. Model text is advisory. The reviewer does not execute scanned code or apply model
 responses. Review leads are hypotheses, including high-confidence leads. No finding does
 not mean the code is safe: check `analysisComplete` and the CLI's partial
 analysis warnings.

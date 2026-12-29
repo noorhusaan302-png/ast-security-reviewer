@@ -1,5 +1,8 @@
 # AST reviewer implementation report
 
+Merged with the v1.1.0 code line on 2026-12-29. Statements below about the
+rules, tests and behaviour describe the branch before the merge.
+
 > Historical log. The lexical `LocalSqlFlow` engine described below was replaced by
 > `analysis/SqlFlowAnalyzer`. Current results are in [the evaluation report](EVALUATION_REPORT.md)
 > and [release status](PRODUCTION_READINESS.md).

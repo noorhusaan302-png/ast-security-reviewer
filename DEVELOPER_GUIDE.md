@@ -1,18 +1,23 @@
 # AST reviewer developer guide
 
+**Current layout.** `visitors/Rules` (data-flow rules in `taint/`, plus the
+secret rule) serves the command line scanner, action, webhook and evaluation.
+`visitors/FlowSqlVisitor` (the `analysis/` package) serves the folder scan in
+`engine/Main`. Models are called only when `LLM_PROVIDER` is set. Parts of the
+text below describe the second path or earlier iterations; the README has the
+current overview.
+
 The project parses Java source and emits review leads for credential-like
 literals and dynamic query construction. It is a useful study in what syntax
 can establish and where type resolution and data flow become necessary.
 
 ```mermaid
 flowchart LR
-    A[Java source] --> P[SourceParser]
-    P -->|Failure| D[Per-file diagnostic]
-    P -->|AST| V[Two visitor rules]
-    V --> F[Finding with rule, line and evidence]
-    F --> O[CLI or local batch report]
-    F --> G[ReviewService guidance]
-    G --> W[Optional webhook integration]
+    A[Java source] --> P[Parser]
+    P --> R[Rules: TaintAnalyzer and secret rule]
+    R --> O[ScanCli, action, evaluation]
+    R --> W[ReviewService and webhook]
+    A --> I[ProjectIndex] --> F[FlowSqlVisitor and secret rule] --> M[Main folder scan]
 ```
 
 ## Recommended reading order
