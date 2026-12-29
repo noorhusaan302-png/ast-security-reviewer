@@ -18,19 +18,22 @@ use it to block merges or as the only security review.
 | Coverage on large code | **FAIL** | 548 partial-analysis reasons on the JDK; Elasticsearch takes 71 minutes |
 | Authentication and replay | PASS | HMAC, 40 concurrent copies accepted once, survives kill and restart |
 | Failure recovery | PASS | failed GitHub post can be redelivered (tested against a local double) |
-| Sustained reliability | PASS | 30 min, 20,532 requests, 0 unexpected, p99 42 ms, peak 190 MiB; 2.0% busy (503) with 6 senders on 4 permits |
+| Sustained reliability | PASS | 30 min, 20,524 requests, 0 unexpected, p99 45 ms, 1.1% busy (503); memory still rising at 190 MiB when it ended |
 | Container hardening (local, arm64) | PASS | uid 10001, read-only root, no capabilities, pinned bases |
 | Dependency and image scan | PASS | OSV: 50 packages, no match; Docker Scout: no match. Point in time |
 | Upgrade and rollback | PASS | rehearsed with Compose; replay history kept |
 | CI, local | PASS | actionlint; `mvn verify` on JDK 21 Linux; audit and container scripts run locally |
-| CI, hosted | UNVERIFIED | never run; files are not committed |
+| CI, hosted | UNVERIFIED | never run; the branch is not pushed |
+| Merge with `origin/main` | UNVERIFIED | 52 remote commits not included; 11 files changed on both sides |
 | amd64 image | UNVERIFIED | not built |
 | Real GitHub integration | UNVERIFIED | no live GitHub call; the service does not fetch source from GitHub |
 | Deployment behind TLS proxy | UNVERIFIED | not deployed |
 | External monitoring and alerting | UNVERIFIED | metrics and thresholds documented, nothing connected |
 | Licensing | **FAIL** | the repository has no `LICENSE` file; dependency licenses not reviewed |
 
-The two soak runs differ: the first reported 2 unexpected responses, both
+Latest measurements: [final verification](evaluation/FINAL_VERIFICATION.md).
+
+An earlier soak run reported 2 unexpected responses, both
 replays accepted just after the 10-minute retention window, which is documented
 behaviour that the test had not allowed for
 (`evaluation/soak_result_first_run.json`).
@@ -43,7 +46,7 @@ behaviour that the test had not allowed for
 2. Label a sample of findings from your own projects. This is the only way to
    measure real-world accuracy.
 3. Choose a license.
-4. Review, commit and push, then confirm the hosted CI run.
+4. Reconcile the branch with `origin/main`, review, push, then confirm the hosted CI run.
 5. Provide a test repository, least-privilege token and webhook secret if
    GitHub posting is wanted. Fetching source from GitHub is not implemented.
 6. Choose a host, TLS proxy, monitoring destination and on-call owner.

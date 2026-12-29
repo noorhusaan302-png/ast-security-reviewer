@@ -2,6 +2,9 @@
 
 ## Flow-sensitive analyzer (2026-12-28)
 
+The latest repository scan and soak are in [final verification](evaluation/FINAL_VERIFICATION.md);
+its figures replace the repository rows in the scale table below.
+
 This section supersedes the SQL accuracy figures further down, which describe
 the earlier lexical rule.
 
