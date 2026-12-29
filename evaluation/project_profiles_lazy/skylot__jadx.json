@@ -1,0 +1,9 @@
+{
+  "repo": "skylot/jadx",
+  "revision": "a7e6766ebf39f3698f65422c9e5c3528eead13a9",
+  "exit_code": 0,
+  "peak_rss_bytes": 354369536,
+  "scan_seconds": 3.7,
+  "diagnostics": "indexed=1977 errors=0\n        3.70 real        12.85 user         0.32 sys\n           354369536  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 5.28
+}

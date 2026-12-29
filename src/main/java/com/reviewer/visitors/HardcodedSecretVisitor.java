@@ -6,6 +6,7 @@ import com.github.javaparser.ast.visitor.VoidVisitorAdapter;
 import com.reviewer.model.Finding;
 
 import java.util.List;
+import java.util.Locale;
 import java.util.Set;
 import java.util.regex.Pattern;
 
@@ -15,6 +16,8 @@ import java.util.regex.Pattern;
  * value itself looks like a key (AWS access key ID, PEM private key).
  * Values loaded at runtime (System.getenv, config lookups) and empty strings are ignored.
  * So are strings that only name a secret (config keys, header names, messages): see SecretHeuristics.
+ * The literal is never copied into the finding. Findings in test sources or on metadata-like
+ * names are reported as INFO.
  */
 public class HardcodedSecretVisitor extends VoidVisitorAdapter<List<Finding>> {
 
@@ -27,6 +30,10 @@ public class HardcodedSecretVisitor extends VoidVisitorAdapter<List<Finding>> {
     private static final Pattern AWS_ACCESS_KEY = Pattern.compile("^(AKIA|ASIA)[0-9A-Z]{16}$");
     private static final Pattern PRIVATE_KEY_PEM = Pattern.compile("-----BEGIN [A-Z ]*PRIVATE KEY-----");
 
+    private static boolean isLikelyMetadata(String name) {
+        return name.endsWith("_key") || name.endsWith("_header") || name.contains("placeholder") || name.contains("example");
+    }
+
     @Override
     public void visit(VariableDeclarator declarator, List<Finding> findings) {
         super.visit(declarator, findings);
@@ -37,7 +44,7 @@ public class HardcodedSecretVisitor extends VoidVisitorAdapter<List<Finding>> {
         String value = literal.getValue();
         if (value.isBlank()) return; // "" is a placeholder, not a credential
 
-        String varName = declarator.getNameAsString().toLowerCase();
+        String varName = declarator.getNameAsString().toLowerCase(Locale.ROOT);
         boolean suspiciousName = SUSPICIOUS_NAMES.stream().anyMatch(varName::contains);
         boolean suspiciousValue = AWS_ACCESS_KEY.matcher(value).matches()
                 || PRIVATE_KEY_PEM.matcher(value).find();
@@ -48,12 +55,19 @@ public class HardcodedSecretVisitor extends VoidVisitorAdapter<List<Finding>> {
 
         if ((suspiciousName || suspiciousValue) && !nameOnlyFalseAlarm) {
             int line = declarator.getBegin().map(pos -> pos.line).orElse(-1);
+            boolean fixture = declarator.findCompilationUnit().flatMap(unit -> unit.getStorage())
+                    .map(storage -> storage.getPath().toString().matches("(?i).*/(?:test|tests|testFixtures|dockerTest|qa)/.*"))
+                    .orElse(false);
+            boolean weak = !suspiciousValue && (fixture || isLikelyMetadata(varName));
             findings.add(new Finding(
                 "HARDCODED_SECRET",
-                "CRITICAL",
+                weak ? "INFO" : "MEDIUM",
                 line,
-                "Possible hardcoded credential detected in variable '" + declarator.getNameAsString() + "'",
-                declarator.toString()
+                "Possible hardcoded credential detected in variable '" + declarator.getNameAsString()
+                        + "'; verify context and rotate real credentials.",
+                declarator.getNameAsString() + " = [REDACTED]",
+                "CWE-798",
+                weak ? "LOW" : "MEDIUM"
             ));
         }
     }

@@ -1,0 +1,9 @@
+{
+  "repo": "spring-projects/spring-framework",
+  "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+  "exit_code": 0,
+  "peak_rss_bytes": 385269760,
+  "scan_seconds": 16.67,
+  "diagnostics": "indexed=8742 file_or_resolution_errors=0 ambiguous_types=9\n       16.67 real        26.97 user         0.87 sys\n           385269760  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 21.87
+}

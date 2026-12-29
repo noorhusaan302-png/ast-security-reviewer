@@ -1,0 +1,6 @@
+{
+  "repo": "elastic/elasticsearch",
+  "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+  "failure": "TimeoutExpired: Command '['/usr/bin/time', '-l', 'java', '-Xmx1536m', '-cp', '$SCRATCH/evalc:$SCRATCH/corpus-classes:$HOME/.m2/repository/org/springframework/boot/spring-boot-starter-web/4.1.4/spring-boot-starter-web-4.1.4.jar:$HOME/.m2/repository/org/springframework/boot/spring-boot-starter-jackson/4.1.4/spring-boot-starter-jackson-4.1.4.jar:/Users/no",
+  "seconds_including_checkout": 276.57
+}

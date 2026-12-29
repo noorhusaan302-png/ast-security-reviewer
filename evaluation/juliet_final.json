@@ -1,0 +1,40 @@
+{
+  "selection": "five fixed IDs spaced by 11; NIST mixed CWE-89 cases",
+  "cases": [
+    {
+      "case": 146237,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146237-v1.0.0.zip",
+      "files": 2,
+      "parse_errors": 0,
+      "sql_leads": 2
+    },
+    {
+      "case": 146248,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146248-v1.0.0.zip",
+      "files": 2,
+      "parse_errors": 0,
+      "sql_leads": 2
+    },
+    {
+      "case": 146259,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146259-v1.0.0.zip",
+      "files": 1,
+      "parse_errors": 0,
+      "sql_leads": 3
+    },
+    {
+      "case": 146270,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146270-v1.0.0.zip",
+      "files": 1,
+      "parse_errors": 0,
+      "sql_leads": 2
+    },
+    {
+      "case": 146281,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146281-v1.0.0.zip",
+      "files": 2,
+      "parse_errors": 0,
+      "sql_leads": 2
+    }
+  ]
+}

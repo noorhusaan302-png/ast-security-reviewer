@@ -1,0 +1,26 @@
+{
+ "corpus": "NIST Juliet Java 1.3 CWE-89, flow level",
+ "cases": 2220,
+ "flows": 8340,
+ "scan_seconds": 13.008105709,
+ "file_errors": 14,
+ "leads_outside_scored_methods": 96,
+ "all_leads": {
+  "tp": 1716,
+  "fp": 2232,
+  "fn": 504,
+  "tn": 3888,
+  "precision": 0.4347,
+  "recall": 0.773,
+  "f1": 0.5564
+ },
+ "high_confidence_only": {
+  "tp": 8,
+  "fp": 0,
+  "fn": 2212,
+  "tn": 6120,
+  "precision": 1.0,
+  "recall": 0.0036,
+  "f1": 0.0072
+ }
+}

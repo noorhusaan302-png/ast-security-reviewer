@@ -1,0 +1,14 @@
+{
+  "repo": "dbeaver/dbeaver",
+  "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+  "java_files": 7713,
+  "scanned": 7710,
+  "errors": 3,
+  "findings": 121,
+  "severity": {
+    "LOW": 14,
+    "MEDIUM": 103,
+    "INFO": 4
+  },
+  "seconds": 86.2
+}

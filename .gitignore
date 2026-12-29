@@ -3,6 +3,15 @@ target/
 .DS_Store
 .idea/
 *.iml
+.env
+.env.*
+__pycache__/
+/replay-data/
 
 # Rewritten files from evaluation runs (the JSON results keep the scores)
 eval/results/patches/
+
+# Local evaluation samples and raw scan output
+/evaluation/sample*/
+/evaluation/results*/*.tsv
+/evaluation/manual_review_50.md

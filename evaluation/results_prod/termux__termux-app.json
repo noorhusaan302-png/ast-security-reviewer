@@ -1,0 +1,10 @@
+{
+  "repo": "termux/termux-app",
+  "revision": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
+  "java_files": 202,
+  "scanned": 202,
+  "errors": 0,
+  "findings": 0,
+  "severity": {},
+  "seconds": 3.18
+}

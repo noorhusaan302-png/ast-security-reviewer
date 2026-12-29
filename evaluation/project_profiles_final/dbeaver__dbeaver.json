@@ -1,0 +1,9 @@
+{
+  "repo": "dbeaver/dbeaver",
+  "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+  "exit_code": 0,
+  "peak_rss_bytes": 369360896,
+  "scan_seconds": 16.93,
+  "diagnostics": "indexed=7334 file_or_resolution_errors=2 ambiguous_types=3\n       16.93 real        28.50 user         0.88 sys\n           369360896  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 22.88
+}

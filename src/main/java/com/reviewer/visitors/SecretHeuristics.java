@@ -81,15 +81,11 @@ public final class SecretHeuristics {
         // 4. Dotted config keys: "ssl.key.password", "oauth2.client.secret"
         if (isDottedKey(value)) return true;
 
-        // 5. Letters-only values that contain a secret word: "password", "X-Auth-Token", "client_secret".
-        //    That is the name of a credential. Exception: a non-constant like  password = "password"
-        //    is a weak default password, so keep reporting it.
+        // 5. A constant holding a letters-only value that contains a secret word ("password",
+        //    "X-Auth-Token", "client_secret") is the name of a credential. In an ordinary field or
+        //    local, password = "password" or "my-secret-pass" is a weak literal, so keep reporting it.
         if (LETTERS_AND_SEPARATORS.matcher(value).matches() && containsSecretWord(value)) {
-            boolean exactWord = SECRET_WORDS.contains(value.toLowerCase());
-            boolean constant = isConstantName(varName);
-            boolean isDefault = nameTokens.contains("default");
-            if (isDefault) return false;
-            return constant || !exactWord;
+            return isConstantName(varName) && !nameTokens.contains("default");
         }
 
         return false;

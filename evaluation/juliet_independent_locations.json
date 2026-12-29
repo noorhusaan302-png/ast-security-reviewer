@@ -1,0 +1,62 @@
+[
+  {
+    "case": 146292,
+    "labelled_last_locations": [
+      {
+        "file": "CWE89_SQL_Injection__connect_tcp_execute_05.java",
+        "line": 125,
+        "source_line": "Boolean result = sqlStatement.execute(\"insert into users (status) values ('updated') where name='\"+data+\"'\");",
+        "detected": true
+      }
+    ],
+    "all_findings": 3
+  },
+  {
+    "case": 146303,
+    "labelled_last_locations": [
+      {
+        "file": "CWE89_SQL_Injection__connect_tcp_execute_16.java",
+        "line": 114,
+        "source_line": "Boolean result = sqlStatement.execute(\"insert into users (status) values ('updated') where name='\"+data+\"'\");",
+        "detected": true
+      }
+    ],
+    "all_findings": 2
+  },
+  {
+    "case": 146314,
+    "labelled_last_locations": [
+      {
+        "file": "CWE89_SQL_Injection__connect_tcp_execute_54a.java",
+        "line": 55,
+        "source_line": "data = readerBuffered.readLine();",
+        "detected": false
+      }
+    ],
+    "all_findings": 2
+  },
+  {
+    "case": 146325,
+    "labelled_last_locations": [
+      {
+        "file": "CWE89_SQL_Injection__connect_tcp_prepareStatement_01.java",
+        "line": 112,
+        "source_line": "dbConnection = IO.getDBConnection();",
+        "detected": false
+      }
+    ],
+    "all_findings": 1
+  },
+  {
+    "case": 146336,
+    "labelled_last_locations": [
+      {
+        "file": "CWE89_SQL_Injection__connect_tcp_prepareStatement_12.java",
+        "line": 117,
+        "source_line": "dbConnection = IO.getDBConnection();",
+        "detected": false
+      }
+    ],
+    "all_findings": 3
+  }
+]

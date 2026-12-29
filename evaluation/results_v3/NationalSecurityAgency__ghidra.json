@@ -1,0 +1,13 @@
+{
+  "repo": "NationalSecurityAgency/ghidra",
+  "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+  "java_files": 15942,
+  "scanned": 15915,
+  "errors": 27,
+  "findings": 29,
+  "severity": {
+    "MEDIUM": 26,
+    "INFO": 3
+  },
+  "seconds": 169.19
+}

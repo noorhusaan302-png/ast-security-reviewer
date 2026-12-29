@@ -1,0 +1,4 @@
+indexed=53822 file_or_resolution_errors=5 ambiguous_types=41
+     4271.27 real      5291.07 user       167.28 sys
+          1031831552  maximum resident set size
+rev=fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8 files=35631

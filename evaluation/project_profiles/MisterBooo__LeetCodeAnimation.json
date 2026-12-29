@@ -1,0 +1,9 @@
+{
+  "repo": "MisterBooo/LeetCodeAnimation",
+  "revision": "a02ec09660df4a867fa419229e7056f19a6aa6b4",
+  "exit_code": 0,
+  "peak_rss_bytes": 91193344,
+  "diagnostics": "indexed=3 errors=7\n        0.20 real         0.34 user         0.04 sys\n            91193344  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 22.07,
+  "scan_seconds": 0.2
+}

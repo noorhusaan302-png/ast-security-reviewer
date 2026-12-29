@@ -1,0 +1,9 @@
+{
+  "repo": "lysine-dev/retrofit",
+  "revision": "15c73375c1bd118fcb8ddab24b77c95585b13269",
+  "exit_code": 0,
+  "peak_rss_bytes": 320684032,
+  "diagnostics": "indexed=253 errors=2\n        1.61 real         3.80 user         0.23 sys\n           320684032  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 2.27,
+  "scan_seconds": 1.61
+}

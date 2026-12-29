@@ -1,0 +1,9 @@
+{
+  "repo": "termux/termux-app",
+  "revision": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
+  "exit_code": 0,
+  "peak_rss_bytes": 326483968,
+  "scan_seconds": 1.86,
+  "diagnostics": "indexed=209 file_or_resolution_errors=0 ambiguous_types=0\n        1.86 real         5.43 user         0.17 sys\n           326483968  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 2.31
+}

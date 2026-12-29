@@ -26,10 +26,14 @@ public class HmacVerifier {
         this.webhookSecret = webhookSecret;
     }
 
+    public boolean isConfigured() {
+        return webhookSecret != null && !webhookSecret.isBlank();
+    }
+
     public boolean isValidSignature(String payload, String signatureHeader) {
-        // If no secret is configured in the environment, bypass validation (dev mode)
-        if (webhookSecret == null || webhookSecret.isBlank()) {
-            return true;
+        // A missing secret is a configuration error and must fail closed.
+        if (!isConfigured()) {
+            return false;
         }
 
         if (signatureHeader == null || !signatureHeader.startsWith("sha256=")) {
@@ -52,7 +56,8 @@ public class HmacVerifier {
                 expectedHash.getBytes(StandardCharsets.UTF_8)
             );
         } catch (Exception e) {
-            System.err.println("HMAC verification error: " + e.getMessage());
+            org.slf4j.LoggerFactory.getLogger(HmacVerifier.class).error("HMAC verification failed: {}",
+                e.getClass().getSimpleName());
             return false;
         }
     }
