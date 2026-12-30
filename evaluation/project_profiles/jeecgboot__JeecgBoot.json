@@ -1,0 +1,9 @@
+{
+  "repo": "jeecgboot/JeecgBoot",
+  "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+  "exit_code": 0,
+  "peak_rss_bytes": 799375360,
+  "diagnostics": "indexed=900 errors=4\n        2.88 real         9.87 user         0.42 sys\n           799375360  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 5.62,
+  "scan_seconds": 2.88
+}

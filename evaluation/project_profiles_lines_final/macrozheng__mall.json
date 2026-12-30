@@ -1,0 +1,9 @@
+{
+  "repo": "macrozheng/mall",
+  "revision": "dcaa93b3150352e5044708d7211b5bed0af4509f",
+  "exit_code": 0,
+  "peak_rss_bytes": 307167232,
+  "scan_seconds": 1.81,
+  "diagnostics": "indexed=519 file_or_resolution_errors=0 ambiguous_types=0\n        1.81 real         3.98 user         0.11 sys\n           307167232  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 2.67
+}

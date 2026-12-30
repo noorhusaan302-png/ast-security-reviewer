@@ -1,0 +1,9 @@
+{
+  "repo": "TeamNewPipe/NewPipe",
+  "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+  "exit_code": 0,
+  "peak_rss_bytes": 318996480,
+  "scan_seconds": 2.2,
+  "diagnostics": "indexed=290 file_or_resolution_errors=0 ambiguous_types=0\n        2.20 real         4.72 user         0.18 sys\n           318996480  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 4.85
+}

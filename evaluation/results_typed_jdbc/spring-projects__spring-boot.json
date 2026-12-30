@@ -1,0 +1,14 @@
+{
+  "repo": "spring-projects/spring-boot",
+  "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+  "java_files": 8742,
+  "scanned": 8742,
+  "errors": 0,
+  "findings": 34,
+  "severity": {
+    "INFO": 13,
+    "MEDIUM": 9,
+    "LOW": 12
+  },
+  "seconds": 118.31
+}

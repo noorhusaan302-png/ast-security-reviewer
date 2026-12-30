@@ -1,0 +1,458 @@
+{
+ "repositories": [
+  {
+   "repo": "MisterBooo/LeetCodeAnimation",
+   "revision": "a02ec09660df4a867fa419229e7056f19a6aa6b4",
+   "java_files": 11,
+   "exit_code": 0,
+   "seconds": 0.2,
+   "completed": true,
+   "summary": [
+    3,
+    7,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 3,
+   "duplicate_type_warnings": 4,
+   "partial_files": 0,
+   "peak_rss_mib": 91
+  },
+  {
+   "repo": "NationalSecurityAgency/ghidra",
+   "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+   "java_files": 15942,
+   "exit_code": 0,
+   "seconds": 247.4,
+   "completed": true,
+   "summary": [
+    21953,
+    2,
+    423
+   ],
+   "sql": 49,
+   "secret": 26,
+   "severities": {
+    "LOW": 32,
+    "MEDIUM": 40,
+    "INFO": 3
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 2,
+   "partial_files": 423,
+   "peak_rss_mib": 609
+  },
+  {
+   "repo": "ReactiveX/RxJava",
+   "revision": "a4f0ab73ebd0bfb9f28ed84e9a1ad8acd45298ce",
+   "java_files": 2463,
+   "exit_code": 0,
+   "seconds": 16.2,
+   "completed": true,
+   "summary": [
+    4010,
+    7,
+    20
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 7,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 20,
+   "peak_rss_mib": 687
+  },
+  {
+   "repo": "TeamNewPipe/NewPipe",
+   "revision": "da0f329abcd316aa57122bc96034376ab0a8926f",
+   "java_files": 293,
+   "exit_code": 0,
+   "seconds": 2.1,
+   "completed": true,
+   "summary": [
+    432,
+    0,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 0,
+   "peak_rss_mib": 355
+  },
+  {
+   "repo": "TheAlgorithms/Java",
+   "revision": "4961ef3e965924f1b119c947560a49bede267a81",
+   "java_files": 1671,
+   "exit_code": 0,
+   "seconds": 4.0,
+   "completed": true,
+   "summary": [
+    1944,
+    0,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 0,
+   "peak_rss_mib": 296
+  },
+  {
+   "repo": "apache/dubbo",
+   "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+   "java_files": 4346,
+   "exit_code": 0,
+   "seconds": 42.5,
+   "completed": true,
+   "summary": [
+    5157,
+    102,
+    120
+   ],
+   "sql": 7,
+   "secret": 10,
+   "severities": {
+    "INFO": 8,
+    "MEDIUM": 2,
+    "LOW": 7
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 102,
+   "partial_files": 120,
+   "peak_rss_mib": 627
+  },
+  {
+   "repo": "ashishps1/awesome-system-design-resources",
+   "revision": "a2b05176b75e3baa90cc975d3c993b353a8f96f9",
+   "java_files": 11,
+   "exit_code": 0,
+   "seconds": 0.3,
+   "completed": true,
+   "summary": [
+    11,
+    0,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 0,
+   "peak_rss_mib": 103
+  },
+  {
+   "repo": "dbeaver/dbeaver",
+   "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+   "java_files": 7713,
+   "exit_code": 0,
+   "seconds": 181.0,
+   "completed": true,
+   "summary": [
+    10031,
+    5,
+    461
+   ],
+   "sql": 72,
+   "secret": 87,
+   "severities": {
+    "LOW": 56,
+    "MEDIUM": 96,
+    "INFO": 7
+   },
+   "parse_failed_files": 2,
+   "other_errors": 0,
+   "duplicate_type_warnings": 3,
+   "partial_files": 461,
+   "peak_rss_mib": 636
+  },
+  {
+   "repo": "doocs/advanced-java",
+   "revision": "201b16dec481204d679dbe8158ab754c6eb3ce0d",
+   "java_files": 1,
+   "exit_code": 0,
+   "seconds": 0.2,
+   "completed": true,
+   "summary": [
+    1,
+    0,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 0,
+   "peak_rss_mib": 79
+  },
+  {
+   "repo": "elastic/elasticsearch",
+   "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+   "java_files": 35636,
+   "exit_code": 0,
+   "seconds": 4184.4,
+   "completed": true,
+   "summary": [
+    53822,
+    46,
+    3383
+   ],
+   "sql": 1475,
+   "secret": 634,
+   "severities": {
+    "MEDIUM": 267,
+    "INFO": 383,
+    "LOW": 1459
+   },
+   "parse_failed_files": 5,
+   "other_errors": 0,
+   "duplicate_type_warnings": 41,
+   "partial_files": 3383,
+   "peak_rss_mib": 1056
+  },
+  {
+   "repo": "google/guava",
+   "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+   "java_files": 3198,
+   "exit_code": 0,
+   "seconds": 20.9,
+   "completed": true,
+   "summary": [
+    275,
+    3490,
+    8
+   ],
+   "sql": 0,
+   "secret": 20,
+   "severities": {
+    "INFO": 12,
+    "MEDIUM": 8
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 3490,
+   "partial_files": 8,
+   "peak_rss_mib": 498
+  },
+  {
+   "repo": "iluwatar/java-design-patterns",
+   "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+   "java_files": 2042,
+   "exit_code": 0,
+   "seconds": 2.6,
+   "completed": true,
+   "summary": [
+    2153,
+    8,
+    0
+   ],
+   "sql": 1,
+   "secret": 2,
+   "severities": {
+    "MEDIUM": 2,
+    "LOW": 1
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 8,
+   "partial_files": 0,
+   "peak_rss_mib": 312
+  },
+  {
+   "repo": "jeecgboot/JeecgBoot",
+   "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+   "java_files": 995,
+   "exit_code": 0,
+   "seconds": 6.0,
+   "completed": true,
+   "summary": [
+    987,
+    4,
+    8
+   ],
+   "sql": 6,
+   "secret": 23,
+   "severities": {
+    "MEDIUM": 18,
+    "LOW": 6,
+    "INFO": 5
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 4,
+   "partial_files": 8,
+   "peak_rss_mib": 491
+  },
+  {
+   "repo": "kdn251/interviews",
+   "revision": "03fdcb2703ce72dc0606748733d0c13f09d41d21",
+   "java_files": 515,
+   "exit_code": 0,
+   "seconds": 0.8,
+   "completed": true,
+   "summary": [
+    121,
+    282,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 5,
+   "other_errors": 0,
+   "duplicate_type_warnings": 277,
+   "partial_files": 0,
+   "peak_rss_mib": 236
+  },
+  {
+   "repo": "lysine-dev/retrofit",
+   "revision": "15c73375c1bd118fcb8ddab24b77c95585b13269",
+   "java_files": 307,
+   "exit_code": 0,
+   "seconds": 3.1,
+   "completed": true,
+   "summary": [
+    545,
+    2,
+    28
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 2,
+   "partial_files": 28,
+   "peak_rss_mib": 324
+  },
+  {
+   "repo": "macrozheng/mall",
+   "revision": "dcaa93b3150352e5044708d7211b5bed0af4509f",
+   "java_files": 524,
+   "exit_code": 0,
+   "seconds": 2.3,
+   "completed": true,
+   "summary": [
+    755,
+    0,
+    0
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 0,
+   "peak_rss_mib": 336
+  },
+  {
+   "repo": "skylot/jadx",
+   "revision": "a7e6766ebf39f3698f65422c9e5c3528eead13a9",
+   "java_files": 2040,
+   "exit_code": 0,
+   "seconds": 15.0,
+   "completed": true,
+   "summary": [
+    3122,
+    0,
+    30
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 30,
+   "peak_rss_mib": 525
+  },
+  {
+   "repo": "spring-projects/spring-boot",
+   "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+   "java_files": 8742,
+   "exit_code": 0,
+   "seconds": 16.3,
+   "completed": true,
+   "summary": [
+    14492,
+    146,
+    8
+   ],
+   "sql": 15,
+   "secret": 22,
+   "severities": {
+    "INFO": 13,
+    "MEDIUM": 9,
+    "LOW": 15
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 146,
+   "partial_files": 8,
+   "peak_rss_mib": 495
+  },
+  {
+   "repo": "spring-projects/spring-framework",
+   "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+   "java_files": 9305,
+   "exit_code": 0,
+   "seconds": 96.9,
+   "completed": true,
+   "summary": [
+    18873,
+    10,
+    158
+   ],
+   "sql": 204,
+   "secret": 6,
+   "severities": {
+    "LOW": 173,
+    "MEDIUM": 31,
+    "INFO": 6
+   },
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 10,
+   "partial_files": 158,
+   "peak_rss_mib": 560
+  },
+  {
+   "repo": "termux/termux-app",
+   "revision": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
+   "java_files": 202,
+   "exit_code": 0,
+   "seconds": 3.3,
+   "completed": true,
+   "summary": [
+    285,
+    0,
+    1
+   ],
+   "sql": 0,
+   "secret": 0,
+   "severities": {},
+   "parse_failed_files": 0,
+   "other_errors": 0,
+   "duplicate_type_warnings": 0,
+   "partial_files": 1,
+   "peak_rss_mib": 424
+  }
+ ]
+}

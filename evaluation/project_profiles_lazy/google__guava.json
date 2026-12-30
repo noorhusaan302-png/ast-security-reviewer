@@ -1,0 +1,9 @@
+{
+  "repo": "google/guava",
+  "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+  "exit_code": 0,
+  "peak_rss_bytes": 360284160,
+  "scan_seconds": 9.89,
+  "diagnostics": "indexed=52 errors=1497\n        9.89 real        19.86 user         0.37 sys\n           360284160  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 11.54
+}

@@ -1,30 +1,53 @@
-version: '3.8'
-
 services:
+  # Optional local model: LLM_PROVIDER=ollama docker compose --profile ollama up
   ollama:
     image: ollama/ollama:latest
-    container_name: ollama-llm
-    ports:
-      - "11434:11434"
+    profiles: ["ollama"]
     volumes:
       - ollama_data:/root/.ollama
     restart: unless-stopped
 
   ast-reviewer:
     build: .
-    container_name: ast-security-reviewer
+    image: ast-reviewer:${REVIEWER_VERSION:-1.2.0}
     ports:
-      - "8080:8080"
+      - "127.0.0.1:8080:8080"
     environment:
-      - GITHUB_TOKEN=${GITHUB_TOKEN:-}
-      - GITHUB_WEBHOOK_SECRET=${GITHUB_WEBHOOK_SECRET:-supersecret123}
-      - OLLAMA_HOST=http://ollama:11434
-      - LLM_PROVIDER=${LLM_PROVIDER:-ollama}
-      - ANTHROPIC_API_KEY=${ANTHROPIC_API_KEY:-}
-      - ANTHROPIC_MODEL=${ANTHROPIC_MODEL:-}
-    depends_on:
-      - ollama
+      GITHUB_WEBHOOK_SECRET: ${GITHUB_WEBHOOK_SECRET:-}
+      GITHUB_TOKEN: ${GITHUB_TOKEN:-}
+      # Model fixes are off unless LLM_PROVIDER is set (ollama or anthropic)
+      LLM_PROVIDER: ${LLM_PROVIDER:-}
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-}
+      OLLAMA_HOST: ${OLLAMA_HOST:-http://ollama:11434}
+      ANTHROPIC_API_KEY: ${ANTHROPIC_API_KEY:-}
+      ANTHROPIC_MODEL: ${ANTHROPIC_MODEL:-}
+      JAVA_TOOL_OPTIONS: "-XX:MaxRAMPercentage=60 -Dreviewer.maxSourceBytes=4194304"
     restart: unless-stopped
+    init: true
+    mem_limit: 768m
+    cpus: 2
+    pids_limit: 256
+    read_only: true
+    tmpfs:
+      - /tmp
+    volumes:
+      - replay-data:/var/lib/reviewer/replay
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+    stop_grace_period: 30s
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "5"
+    healthcheck:
+      test: ["CMD", "wget", "-q", "-O", "/dev/null", "http://127.0.0.1:8080/readyz"]
+      interval: 15s
+      timeout: 3s
+      start_period: 30s
 
 volumes:
   ollama_data:
+  replay-data:

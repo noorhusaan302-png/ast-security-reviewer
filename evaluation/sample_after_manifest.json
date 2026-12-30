@@ -1,0 +1,650 @@
+[
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Extensions/BSimElasticPlugin/src/org/elasticsearch/plugin/analysis/lsh/AnalysisLSHPlugin.java",
+    "metadata": [
+      "38",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Extensions/BSimElasticPlugin/src/org/elasticsearch/plugin/analysis/lsh/AnalysisLSHPlugin.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Features/CodeCompare/src/main/java/ghidra/features/codecompare/decompile/DecompilerCodeComparisonOptions.java",
+    "metadata": [
+      "36",
+      "INFO",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Features/CodeCompare/src/main/java/ghidra/features/codecompare/decompile/DecompilerCodeComparisonOptions.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Framework/FileSystem/src/main/java/ghidra/framework/client/HeadlessClientAuthenticator.java",
+    "metadata": [
+      "235",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Framework/FileSystem/src/main/java/ghidra/framework/client/HeadlessClientAuthenticator.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "GhidraBuild/EclipsePlugins/GhidraSleighEditor/ghidra.xtext.sleigh.ui/src/ghidra/xtext/sleigh/ui/SleighHighlightingConfiguration.java",
+    "metadata": [
+      "27",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/GhidraBuild/EclipsePlugins/GhidraSleighEditor/ghidra.xtext.sleigh.ui/src/ghidra/xtext/sleigh/ui/SleighHighlightingConfiguration.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Features/BSim/src/main/java/ghidra/features/bsim/query/file/H2VectorTable.java",
+    "metadata": [
+      "67",
+      "MEDIUM",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Features/BSim/src/main/java/ghidra/features/bsim/query/file/H2VectorTable.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/java/rmi/JavaHooksTest.java",
+    "metadata": [
+      "367",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/java/rmi/JavaHooksTest.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/lldb/rmi/LldbMethodsTest.java",
+    "metadata": [
+      "414",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/lldb/rmi/LldbMethodsTest.java"
+  },
+  {
+    "repo": "NationalSecurityAgency/ghidra",
+    "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+    "kind": "finding",
+    "path": "Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/x64dbg/rmi/X64dbgHooksTest.java",
+    "metadata": [
+      "410",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/NationalSecurityAgency/ghidra/Ghidra/Test/DebuggerIntegrationTest/src/test.slow/java/agent/x64dbg/rmi/X64dbgHooksTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-common/src/main/java/org/apache/dubbo/common/constants/CommonConstants.java",
+    "metadata": [
+      "296",
+      "INFO",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/apache/dubbo/dubbo-common/src/main/java/org/apache/dubbo/common/constants/CommonConstants.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-compatible/src/main/java/com/alibaba/dubbo/common/Constants.java",
+    "metadata": [
+      "291",
+      "INFO",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/apache/dubbo/dubbo-compatible/src/main/java/com/alibaba/dubbo/common/Constants.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-plugin/dubbo-auth/src/test/java/org/apache/dubbo/auth/AccessKeyAuthenticatorTest.java",
+    "metadata": [
+      "111",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/apache/dubbo/dubbo-plugin/dubbo-auth/src/test/java/org/apache/dubbo/auth/AccessKeyAuthenticatorTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-test/xds/src/test/java/org/apache/dubbo/xds/test/NativeXdsApplicationDiagnosticsTest.java",
+    "metadata": [
+      "64",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/apache/dubbo/dubbo-test/xds/src/test/java/org/apache/dubbo/xds/test/NativeXdsApplicationDiagnosticsTest.java"
+  },
+  {
+    "repo": "apache/dubbo",
+    "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+    "kind": "finding",
+    "path": "dubbo-plugin/dubbo-qos/src/test/java/org/apache/dubbo/qos/logging/LoggerLevelManagerTest.java",
+    "metadata": [
+      "127",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/apache/dubbo/dubbo-plugin/dubbo-qos/src/test/java/org/apache/dubbo/qos/logging/LoggerLevelManagerTest.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.data.gis.view/src/org/jkiss/dbeaver/ui/gis/panel/GISLeafletViewer.java",
+    "metadata": [
+      "664",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.data.gis.view/src/org/jkiss/dbeaver/ui/gis/panel/GISLeafletViewer.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.greenplum/src/org/jkiss/dbeaver/ext/greenplum/model/GreenplumUtils.java",
+    "metadata": [
+      "103",
+      "MEDIUM",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.greenplum/src/org/jkiss/dbeaver/ext/greenplum/model/GreenplumUtils.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.mysql/src/org/jkiss/dbeaver/ext/mysql/model/MySQLSequence.java",
+    "metadata": [
+      "85",
+      "MEDIUM",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.mysql/src/org/jkiss/dbeaver/ext/mysql/model/MySQLSequence.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ui.ai/src/org/jkiss/dbeaver/ui/ai/chat/controls/WebViewMessageRenderer.java",
+    "metadata": [
+      "424",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ui.ai/src/org/jkiss/dbeaver/ui/ai/chat/controls/WebViewMessageRenderer.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.altibase/src/org/jkiss/dbeaver/ext/altibase/AltibaseConstants.java",
+    "metadata": [
+      "117",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.altibase/src/org/jkiss/dbeaver/ext/altibase/AltibaseConstants.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.ext.vertica/src/org/jkiss/dbeaver/ext/vertica/model/VerticaDataSource.java",
+    "metadata": [
+      "66",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.ext.vertica/src/org/jkiss/dbeaver/ext/vertica/model/VerticaDataSource.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "plugins/org.jkiss.dbeaver.model.security/src/org/jkiss/dbeaver/model/security/linux/KWallet.java",
+    "metadata": [
+      "30",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/plugins/org.jkiss.dbeaver.model.security/src/org/jkiss/dbeaver/model/security/linux/KWallet.java"
+  },
+  {
+    "repo": "dbeaver/dbeaver",
+    "revision": "56bd383e9bcc603a4c399d84a58ad2925a2bb682",
+    "kind": "finding",
+    "path": "test/org.jkiss.dbeaver.test.platform/src/org/jkiss/dbeaver/model/impl/app/SecurePreferencesSecretControllerTest.java",
+    "metadata": [
+      "31",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/dbeaver/dbeaver/test/org.jkiss.dbeaver.test.platform/src/org/jkiss/dbeaver/model/impl/app/SecurePreferencesSecretControllerTest.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "build-conventions/src/main/java/org/elasticsearch/gradle/internal/conventions/filters/ReplaceTokens.java",
+    "metadata": [
+      "34",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/build-conventions/src/main/java/org/elasticsearch/gradle/internal/conventions/filters/ReplaceTokens.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/esql-datasource-ndjson/qa/src/javaRestTest/java/org/elasticsearch/xpack/esql/qa/ndjson/Clusters.java",
+    "metadata": [
+      "29",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/plugin/esql-datasource-ndjson/qa/src/javaRestTest/java/org/elasticsearch/xpack/esql/qa/ndjson/Clusters.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/inference/src/test/java/org/elasticsearch/xpack/inference/services/jinaai/request/JinaAIEmbeddingsRequestTests.java",
+    "metadata": [
+      "194",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/plugin/inference/src/test/java/org/elasticsearch/xpack/inference/services/jinaai/request/JinaAIEmbeddingsRequestTests.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/qa/third-party/active-directory/src/test/java/org/elasticsearch/xpack/security/authc/ldap/AbstractActiveDirectoryTestCase.java",
+    "metadata": [
+      "56",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/qa/third-party/active-directory/src/test/java/org/elasticsearch/xpack/security/authc/ldap/AbstractActiveDirectoryTestCase.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/esql/qa/server/src/main/java/org/elasticsearch/xpack/esql/qa/rest/generative/CrossIndexModeGenerativeRestRunner.java",
+    "metadata": [
+      "450",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/plugin/esql/qa/server/src/main/java/org/elasticsearch/xpack/esql/qa/rest/generative/CrossIndexModeGenerativeRestRunner.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/esql/qa/testFixtures/src/main/java/org/elasticsearch/xpack/esql/generator/command/source/EqlGenerator.java",
+    "metadata": [
+      "145",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/plugin/esql/qa/testFixtures/src/main/java/org/elasticsearch/xpack/esql/generator/command/source/EqlGenerator.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/plugin/sql/qa/server/src/main/java/org/elasticsearch/xpack/sql/qa/jdbc/DatabaseMetaDataTestCase.java",
+    "metadata": [
+      "80",
+      "MEDIUM",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/plugin/sql/qa/server/src/main/java/org/elasticsearch/xpack/sql/qa/jdbc/DatabaseMetaDataTestCase.java"
+  },
+  {
+    "repo": "elastic/elasticsearch",
+    "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+    "kind": "finding",
+    "path": "x-pack/qa/reindex-tests-with-security/src/yamlRestTest/java/org/elasticsearch/xpack/security/ReindexWithSecurityIT.java",
+    "metadata": [
+      "246",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/elastic/elasticsearch/x-pack/qa/reindex-tests-with-security/src/yamlRestTest/java/org/elasticsearch/xpack/security/ReindexWithSecurityIT.java"
+  },
+  {
+    "repo": "google/guava",
+    "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+    "kind": "finding",
+    "path": "android/guava-tests/test/com/google/common/base/SplitterTest.java",
+    "metadata": [
+      "135",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/google/guava/android/guava-tests/test/com/google/common/base/SplitterTest.java"
+  },
+  {
+    "repo": "google/guava",
+    "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+    "kind": "finding",
+    "path": "android/guava/src/com/google/common/base/Throwables.java",
+    "metadata": [
+      "408",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/google/guava/android/guava/src/com/google/common/base/Throwables.java"
+  },
+  {
+    "repo": "google/guava",
+    "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+    "kind": "finding",
+    "path": "guava-tests/test/com/google/common/base/SplitterTest.java",
+    "metadata": [
+      "226",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/google/guava/guava-tests/test/com/google/common/base/SplitterTest.java"
+  },
+  {
+    "repo": "google/guava",
+    "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+    "kind": "finding",
+    "path": "guava/src/com/google/common/net/HttpHeaders.java",
+    "metadata": [
+      "995",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/google/guava/guava/src/com/google/common/net/HttpHeaders.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "finding",
+    "path": "caching/src/main/java/com/iluwatar/caching/database/MongoDb.java",
+    "metadata": [
+      "48",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/iluwatar/java-design-patterns/caching/src/main/java/com/iluwatar/caching/database/MongoDb.java"
+  },
+  {
+    "repo": "iluwatar/java-design-patterns",
+    "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+    "kind": "finding",
+    "path": "interpreter/src/main/java/com/iluwatar/interpreter/App.java",
+    "metadata": [
+      "54",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/iluwatar/java-design-patterns/interpreter/src/main/java/com/iluwatar/interpreter/App.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "finding",
+    "path": "jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/constant/CommonConstant.java",
+    "metadata": [
+      "93",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/constant/CommonConstant.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "finding",
+    "path": "jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/constant/CommonConstant.java",
+    "metadata": [
+      "368",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-base-core/src/main/java/org/jeecg/common/constant/CommonConstant.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "finding",
+    "path": "jeecg-boot/jeecg-boot-module/jeecg-boot-module-airag/src/main/java/org/jeecg/modules/airag/llm/consts/FlowPluginContent.java",
+    "metadata": [
+      "78",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/jeecgboot/JeecgBoot/jeecg-boot/jeecg-boot-module/jeecg-boot-module-airag/src/main/java/org/jeecg/modules/airag/llm/consts/FlowPluginContent.java"
+  },
+  {
+    "repo": "jeecgboot/JeecgBoot",
+    "revision": "909c80430912d03b9ebd090b64919a3e187cf183",
+    "kind": "finding",
+    "path": "jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob/src/test/java/com/xxl/job/openapi/ExecutorBizTest.java",
+    "metadata": [
+      "24",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/jeecgboot/JeecgBoot/jeecg-boot/jeecg-server-cloud/jeecg-visual/jeecg-cloud-xxljob/src/test/java/com/xxl/job/openapi/ExecutorBizTest.java"
+  },
+  {
+    "repo": "skylot/jadx",
+    "revision": "a7e6766ebf39f3698f65422c9e5c3528eead13a9",
+    "kind": "finding",
+    "path": "jadx-gui/src/main/java/jadx/gui/ui/MainWindow.java",
+    "metadata": [
+      "846",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/skylot/jadx/jadx-gui/src/main/java/jadx/gui/ui/MainWindow.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "buildpack/spring-boot-buildpack-platform/src/main/java/org/springframework/boot/buildpack/platform/docker/configuration/Credential.java",
+    "metadata": [
+      "28",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-boot/buildpack/spring-boot-buildpack-platform/src/main/java/org/springframework/boot/buildpack/platform/docker/configuration/Credential.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "module/spring-boot-devtools/src/test/java/org/springframework/boot/devtools/remote/server/HttpHeaderAccessManagerTests.java",
+    "metadata": [
+      "28",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-boot/module/spring-boot-devtools/src/test/java/org/springframework/boot/devtools/remote/server/HttpHeaderAccessManagerTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "module/spring-boot-security-oauth2-authorization-server/src/main/java/org/springframework/boot/security/oauth2/server/authorization/autoconfigure/servlet/OAuth2AuthorizationServerProperties.java",
+    "metadata": [
+      "478",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-boot/module/spring-boot-security-oauth2-authorization-server/src/main/java/org/springframework/boot/security/oauth2/server/authorization/autoconfigure/servlet/OAuth2AuthorizationServerProperties.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "smoke-test/spring-boot-smoke-test-data-couchbase/src/dockerTest/java/smoketest/data/couchbase/SecureCouchbaseContainer.java",
+    "metadata": [
+      "34",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-boot/smoke-test/spring-boot-smoke-test-data-couchbase/src/dockerTest/java/smoketest/data/couchbase/SecureCouchbaseContainer.java"
+  },
+  {
+    "repo": "spring-projects/spring-boot",
+    "revision": "f92bec5ab820fa1a8792bcae369f93748d67206e",
+    "kind": "finding",
+    "path": "module/spring-boot-devtools/src/test/java/org/springframework/boot/devtools/livereload/LiveReloadServerTests.java",
+    "metadata": [
+      "162",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-boot/module/spring-boot-devtools/src/test/java/org/springframework/boot/devtools/livereload/LiveReloadServerTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/MySQLMaxValueIncrementer.java",
+    "metadata": [
+      "138",
+      "MEDIUM",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/MySQLMaxValueIncrementer.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/SqliteMaxValueIncrementer.java",
+    "metadata": [
+      "63",
+      "MEDIUM",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-jdbc/src/main/java/org/springframework/jdbc/support/incrementer/SqliteMaxValueIncrementer.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-websocket/src/test/java/org/springframework/web/socket/config/annotation/WebSocketConfigurationTests.java",
+    "metadata": [
+      "61",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-websocket/src/test/java/org/springframework/web/socket/config/annotation/WebSocketConfigurationTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-websocket/src/test/java/org/springframework/web/socket/sockjs/client/AbstractSockJsIntegrationTests.java",
+    "metadata": [
+      "238",
+      "LOW",
+      "SQL_INJECTION_RISK"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-websocket/src/test/java/org/springframework/web/socket/sockjs/client/AbstractSockJsIntegrationTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-jdbc/src/test/java/org/springframework/jdbc/datasource/DelegatingDataSourceTests.java",
+    "metadata": [
+      "44",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-jdbc/src/test/java/org/springframework/jdbc/datasource/DelegatingDataSourceTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-jdbc/src/test/java/org/springframework/jdbc/datasource/ShardingKeyDataSourceAdapterTests.java",
+    "metadata": [
+      "92",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-jdbc/src/test/java/org/springframework/jdbc/datasource/ShardingKeyDataSourceAdapterTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-web/src/test/java/org/springframework/http/HttpHeadersTests.java",
+    "metadata": [
+      "624",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-web/src/test/java/org/springframework/http/HttpHeadersTests.java"
+  },
+  {
+    "repo": "spring-projects/spring-framework",
+    "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+    "kind": "finding",
+    "path": "spring-web/src/test/java/org/springframework/http/HttpHeadersTests.java",
+    "metadata": [
+      "642",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/spring-projects/spring-framework/spring-web/src/test/java/org/springframework/http/HttpHeadersTests.java"
+  },
+  {
+    "repo": "termux/termux-app",
+    "revision": "e61a5bec9cb0a4b69476c35d08381a3ab94c6c4d",
+    "kind": "finding",
+    "path": "termux-shared/src/main/java/com/termux/shared/termux/settings/preferences/TermuxPreferenceConstants.java",
+    "metadata": [
+      "315",
+      "MEDIUM",
+      "HARDCODED_SECRET"
+    ],
+    "local": "sample_after/finding/termux/termux-app/termux-shared/src/main/java/com/termux/shared/termux/settings/preferences/TermuxPreferenceConstants.java"
+  }
+]

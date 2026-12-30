@@ -1,0 +1,13 @@
+{
+  "repo": "apache/dubbo",
+  "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+  "java_files": 4346,
+  "scanned": 4346,
+  "errors": 0,
+  "findings": 10,
+  "severity": {
+    "INFO": 8,
+    "MEDIUM": 2
+  },
+  "seconds": 35.77
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "google/guava",
+  "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+  "java_files": 3198,
+  "scanned": 3198,
+  "errors": 0,
+  "findings": 20,
+  "severity": {
+    "INFO": 12,
+    "MEDIUM": 8
+  },
+  "seconds": 41.35
+}

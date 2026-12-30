@@ -1,0 +1,8 @@
+{
+  "repo": "google/guava",
+  "revision": "8828ed0cfa6f7c2b396982d87648854f5e8fc7a1",
+  "exit_code": 1,
+  "peak_rss_bytes": 1857945600,
+  "diagnostics": "Exception in thread \"main\" java.lang.OutOfMemoryError: Java heap space\n\tat com.github.javaparser.GeneratedJavaParserBase.emptyNodeList(GeneratedJavaParserBase.java:247)\n\tat com.github.javaparser.GeneratedJavaParser.Arguments(GeneratedJavaParser.java:5756)\n\tat com.github.javaparser.GeneratedJavaParser.PrimarySuffixWithoutSuper(GeneratedJavaParser.java:5600)",
+  "seconds_including_checkout": 14.46
+}

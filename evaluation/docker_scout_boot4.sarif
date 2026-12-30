@@ -1,0 +1,2540 @@
+{
+  "version": "2.1.0",
+  "$schema": "https://raw.githubusercontent.com/oasis-tcs/sarif-spec/main/sarif-2.1/schema/sarif-schema-2.1.0.json",
+  "runs": [
+    {
+      "tool": {
+        "driver": {
+          "fullName": "Docker Scout",
+          "informationUri": "https://docker.com/products/docker-scout",
+          "name": "docker scout",
+          "rules": [
+            {
+              "id": "CVE-2026-38753",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-38753"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-38753?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r10",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                  |\n|Package         pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  |\n|Affected range  <1.38.0-r10                                                       |\n|Fixed version   1.38.0-r10                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r10",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "1.38.0-r10",
+                "purls": [
+                  "pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-38754",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-38754"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-38754?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r2",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                  |\n|Package         pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  |\n|Affected range  <1.38.0-r2                                                        |\n|Fixed version   1.38.0-r2                                                         |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r2",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "1.38.0-r2",
+                "purls": [
+                  "pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-38755",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-38755"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-38755?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r13",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                  |\n|Package         pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  |\n|Affected range  <1.38.0-r13                                                       |\n|Fixed version   1.38.0-r13                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r13",
+                "cvssV3_severity": "UNSPECIFIED",
+                "fixed_version": "1.38.0-r13",
+                "purls": [
+                  "pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "3.1",
+                "tags": [
+                  "UNSPECIFIED"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-56392",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-56392"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-56392?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                 |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <=9.11-r0                                                        |\n|Fixed version   not fixed                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "LOW",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "1.8",
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119377",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119377"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119377?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "LOW",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "2.0",
+                "tags": [
+                  "LOW"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-128241",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-128241"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-128241?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C2.11.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                               |\n|Package         pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <2.11.0-r0                                                     |\n|Fixed version   2.11.0-r0                                                      |\n"
+              },
+              "properties": {
+                "affected_version": "<2.11.0-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "2.11.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "4.1",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2016-2781",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2016-2781"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2016-2781?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                 |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <=9.11-r0                                                        |\n|Fixed version   not fixed                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "4.6",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-56391",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-56391"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-56391?s=alpine&n=coreutils&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C%3D9.11-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                 |\n|Package         pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <=9.11-r0                                                        |\n|Fixed version   not fixed                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<=9.11-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "not fixed",
+                "purls": [
+                  "pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "4.6",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-124317",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-124317"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-124317?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C2.11.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                               |\n|Package         pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <2.11.0-r0                                                     |\n|Fixed version   2.11.0-r0                                                      |\n"
+              },
+              "properties": {
+                "affected_version": "<2.11.0-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "2.11.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-134703",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-134703"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-134703?s=alpine&n=expat&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C2.11.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                               |\n|Package         pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <2.11.0-r0                                                     |\n|Fixed version   2.11.0-r0                                                      |\n"
+              },
+              "properties": {
+                "affected_version": "<2.11.0-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "2.11.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.3",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2025-60876",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2025-60876"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2025-60876?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r11",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                  |\n|Package         pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  |\n|Affected range  <1.38.0-r11                                                       |\n|Fixed version   1.38.0-r11                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r11",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "1.38.0-r11",
+                "purls": [
+                  "pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.5",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-120666",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-120666"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-120666?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.10-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.10-r0                                                      |\n|Fixed version   3.5.10-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.10-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.5.10-r0",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.5",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-84785",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-84785"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-84785?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.10-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.10-r0                                                      |\n|Fixed version   3.5.10-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.10-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.5.10-r0",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.5",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119371",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119371"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119371?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.8",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119372",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119372"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119372?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.8",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119375",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119375"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119375?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.8",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119376",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119376"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119376?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.8",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119378",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119378"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119378?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.8",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119591",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119591"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119591?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "MEDIUM",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "6.8",
+                "tags": [
+                  "MEDIUM"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-107494",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-107494"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-107494?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.10-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.10-r0                                                      |\n|Fixed version   3.5.10-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.10-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.5.10-r0",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "7.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-121482",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-121482"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-121482?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.10-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.10-r0                                                      |\n|Fixed version   3.5.10-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.10-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.5.10-r0",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "7.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-124709",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-124709"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-124709?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.9-r2",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.9-r2                                                       |\n|Fixed version   3.5.9-r2                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.9-r2",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.5.9-r2",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "7.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-124747",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-124747"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-124747?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r12",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                  |\n|Package         pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  |\n|Affected range  <1.38.0-r12                                                       |\n|Fixed version   1.38.0-r12                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r12",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.38.0-r12",
+                "purls": [
+                  "pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "7.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-84786",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-84786"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-84786?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.10-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.10-r0                                                      |\n|Fixed version   3.5.10-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.10-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.5.10-r0",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "7.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-107493",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-107493"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-107493?s=alpine&n=openssl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.5.9-r2",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <3.5.9-r2                                                       |\n|Fixed version   3.5.9-r2                                                        |\n"
+              },
+              "properties": {
+                "affected_version": "<3.5.9-r2",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.5.9-r2",
+                "purls": [
+                  "pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "7.7",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-107891",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-107891"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-107891?s=alpine&n=musl&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.2.6-r6",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                             |\n|Package         pkg:apk/alpine/musl@1.2.6-r3?os_name=alpine&os_version=3.24  |\n|Affected range  <1.2.6-r6                                                    |\n|Fixed version   1.2.6-r6                                                     |\n"
+              },
+              "properties": {
+                "affected_version": "<1.2.6-r6",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.2.6-r6",
+                "purls": [
+                  "pkg:apk/alpine/musl@1.2.6-r3?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "8.1",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119373",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119373"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119373?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119374",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119374"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119374?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119379",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119379"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119379?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.54.1-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.54.1-r0                                                      |\n|Fixed version   3.54.1-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.54.1-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.54.1-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-119586",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-119586"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-119586?s=alpine&n=sqlite&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C3.55.0-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                |\n|Package         pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  |\n|Affected range  <3.55.0-r0                                                      |\n|Fixed version   3.55.0-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<3.55.0-r0",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "3.55.0-r0",
+                "purls": [
+                  "pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "8.5",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-140044",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-140044"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-140044?s=alpine&n=busybox&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.38.0-r9",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                                  |\n|Package         pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  |\n|Affected range  <1.38.0-r9                                                        |\n|Fixed version   1.38.0-r9                                                         |\n"
+              },
+              "properties": {
+                "affected_version": "<1.38.0-r9",
+                "cvssV3_severity": "HIGH",
+                "fixed_version": "1.38.0-r9",
+                "purls": [
+                  "pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "8.7",
+                "tags": [
+                  "HIGH"
+                ]
+              }
+            },
+            {
+              "id": "CVE-2026-4738",
+              "name": "OsPackageVulnerability",
+              "shortDescription": {
+                "text": "CVE-2026-4738"
+              },
+              "helpUri": "https://scout.docker.com/v/CVE-2026-4738?s=alpine&n=zlib&ns=alpine&t=apk&osn=alpine&osv=3.24&vr=%3C1.4-r0",
+              "help": {
+                "text": "\n",
+                "markdown": "> \n\n|                                                                             |\n|Package         pkg:apk/alpine/zlib@1.3.2-r1?os_name=alpine&os_version=3.24  |\n|Affected range  <1.4-r0                                                      |\n|Fixed version   1.4-r0                                                       |\n"
+              },
+              "properties": {
+                "affected_version": "<1.4-r0",
+                "cvssV3_severity": "CRITICAL",
+                "fixed_version": "1.4-r0",
+                "purls": [
+                  "pkg:apk/alpine/zlib@1.3.2-r1?os_name=alpine&os_version=3.24"
+                ],
+                "security-severity": "9.4",
+                "tags": [
+                  "CRITICAL"
+                ]
+              }
+            }
+          ],
+          "version": "1.28.0"
+        }
+      },
+      "results": [
+        {
+          "ruleId": "CVE-2026-38753",
+          "ruleIndex": 0,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-38753                                                    \nSeverity         :UNSPECIFIED                                                       \nPackage          :pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  \nAffected range   :<1.38.0-r10                                                       \nFixed version    :1.38.0-r10                                                        \nEPSS Score       :0.001450                                                          \nEPSS Percentile  :0.036820                                                          \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/busybox-paths.d/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/logrotate.d/acpid"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/network/if-up.d/dad"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/securetty"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/udhcpc/udhcpc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/share/udhcpc/default.script"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-38754",
+          "ruleIndex": 1,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-38754                                                    \nSeverity         :UNSPECIFIED                                                       \nPackage          :pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  \nAffected range   :<1.38.0-r2                                                        \nFixed version    :1.38.0-r2                                                         \nEPSS Score       :0.002350                                                          \nEPSS Percentile  :0.148490                                                          \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/busybox-paths.d/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/logrotate.d/acpid"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/network/if-up.d/dad"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/securetty"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/udhcpc/udhcpc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/share/udhcpc/default.script"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-38755",
+          "ruleIndex": 2,
+          "kind": "fail",
+          "level": "none",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-38755                                                    \nSeverity         :UNSPECIFIED                                                       \nPackage          :pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  \nAffected range   :<1.38.0-r13                                                       \nFixed version    :1.38.0-r13                                                        \nEPSS Score       :0.002160                                                          \nEPSS Percentile  :0.120430                                                          \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/busybox-paths.d/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/logrotate.d/acpid"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/network/if-up.d/dad"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/securetty"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/udhcpc/udhcpc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/share/udhcpc/default.script"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-56392",
+          "ruleIndex": 3,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-56392                                                   \nSeverity         :LOW                                                              \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24  \nAffected range   :<=9.11-r0                                                        \nFixed version    :not fixed                                                        \nEPSS Score       :0.001460                                                         \nEPSS Percentile  :0.037210                                                         \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/coreutils"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/env"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/fmt"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/sha512sum"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/libexec/coreutils/libstdbuf.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119377",
+          "ruleIndex": 4,
+          "kind": "fail",
+          "level": "note",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119377                                                 \nSeverity         :LOW                                                             \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.001630                                                        \nEPSS Percentile  :0.052510                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-128241",
+          "ruleIndex": 5,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-128241                                                \nSeverity         :MEDIUM                                                         \nPackage          :pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24  \nAffected range   :<2.11.0-r0                                                     \nFixed version    :2.11.0-r0                                                      \nEPSS Score       :0.001470                                                       \nEPSS Percentile  :0.037610                                                       \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libexpat.so.1.13.1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2016-2781",
+          "ruleIndex": 6,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2016-2781                                                    \nSeverity         :MEDIUM                                                           \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24  \nAffected range   :<=9.11-r0                                                        \nFixed version    :not fixed                                                        \nEPSS Score       :0.004250                                                         \nEPSS Percentile  :0.382370                                                         \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/coreutils"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/env"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/fmt"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/sha512sum"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/libexec/coreutils/libstdbuf.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-56391",
+          "ruleIndex": 7,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-56391                                                   \nSeverity         :MEDIUM                                                           \nPackage          :pkg:apk/alpine/coreutils@9.11-r0?os_name=alpine&os_version=3.24  \nAffected range   :<=9.11-r0                                                        \nFixed version    :not fixed                                                        \nEPSS Score       :0.001310                                                         \nEPSS Percentile  :0.026500                                                         \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/coreutils"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/env"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/fmt"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/sha512sum"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/libexec/coreutils/libstdbuf.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-124317",
+          "ruleIndex": 8,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-124317                                                \nSeverity         :MEDIUM                                                         \nPackage          :pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24  \nAffected range   :<2.11.0-r0                                                     \nFixed version    :2.11.0-r0                                                      \nEPSS Score       :0.003330                                                       \nEPSS Percentile  :0.278550                                                       \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libexpat.so.1.13.1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-134703",
+          "ruleIndex": 9,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-134703                                                \nSeverity         :MEDIUM                                                         \nPackage          :pkg:apk/alpine/expat@2.10.0-r0?os_name=alpine&os_version=3.24  \nAffected range   :<2.11.0-r0                                                     \nFixed version    :2.11.0-r0                                                      \nEPSS Score       :0.005180                                                       \nEPSS Percentile  :0.453280                                                       \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libexpat.so.1.13.1"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2025-60876",
+          "ruleIndex": 10,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2025-60876                                                    \nSeverity         :MEDIUM                                                            \nPackage          :pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  \nAffected range   :<1.38.0-r11                                                       \nFixed version    :1.38.0-r11                                                        \nEPSS Score       :0.003120                                                          \nEPSS Percentile  :0.252910                                                          \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/busybox-paths.d/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/logrotate.d/acpid"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/network/if-up.d/dad"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/securetty"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/udhcpc/udhcpc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/share/udhcpc/default.script"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-120666",
+          "ruleIndex": 11,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-120666                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.10-r0                                                      \nFixed version    :3.5.10-r0                                                       \nEPSS Score       :0.004110                                                        \nEPSS Percentile  :0.369670                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-84785",
+          "ruleIndex": 12,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-84785                                                  \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.10-r0                                                      \nFixed version    :3.5.10-r0                                                       \nEPSS Score       :0.007190                                                        \nEPSS Percentile  :0.555260                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119371",
+          "ruleIndex": 13,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119371                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.002850                                                        \nEPSS Percentile  :0.217880                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119372",
+          "ruleIndex": 14,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119372                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.001840                                                        \nEPSS Percentile  :0.077460                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119375",
+          "ruleIndex": 15,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119375                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.003470                                                        \nEPSS Percentile  :0.296700                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119376",
+          "ruleIndex": 16,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119376                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.003440                                                        \nEPSS Percentile  :0.292420                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119378",
+          "ruleIndex": 17,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119378                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.004850                                                        \nEPSS Percentile  :0.430610                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119591",
+          "ruleIndex": 18,
+          "kind": "fail",
+          "level": "warning",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119591                                                 \nSeverity         :MEDIUM                                                          \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.004230                                                        \nEPSS Percentile  :0.380620                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-107494",
+          "ruleIndex": 19,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-107494                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.10-r0                                                      \nFixed version    :3.5.10-r0                                                       \nEPSS Score       :0.004990                                                        \nEPSS Percentile  :0.440530                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-121482",
+          "ruleIndex": 20,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-121482                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.10-r0                                                      \nFixed version    :3.5.10-r0                                                       \nEPSS Score       :0.003190                                                        \nEPSS Percentile  :0.261530                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-124709",
+          "ruleIndex": 21,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-124709                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.9-r2                                                       \nFixed version    :3.5.9-r2                                                        \nEPSS Score       :0.005180                                                        \nEPSS Percentile  :0.453280                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-124747",
+          "ruleIndex": 22,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-124747                                                   \nSeverity         :HIGH                                                              \nPackage          :pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  \nAffected range   :<1.38.0-r12                                                       \nFixed version    :1.38.0-r12                                                        \nEPSS Score       :0.003580                                                          \nEPSS Percentile  :0.309040                                                          \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/busybox-paths.d/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/logrotate.d/acpid"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/network/if-up.d/dad"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/securetty"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/udhcpc/udhcpc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/share/udhcpc/default.script"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-84786",
+          "ruleIndex": 23,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-84786                                                  \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.10-r0                                                      \nFixed version    :3.5.10-r0                                                       \nEPSS Score       :0.003190                                                        \nEPSS Percentile  :0.261530                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-107493",
+          "ruleIndex": 24,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-107493                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/openssl@3.5.9-r1?os_name=alpine&os_version=3.24  \nAffected range   :<3.5.9-r2                                                       \nFixed version    :3.5.9-r2                                                        \nEPSS Score       :0.001500                                                        \nEPSS Percentile  :0.040790                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/ct_log_list.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/ssl/openssl.cnf.dist"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/openssl"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/afalg.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/capi.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/loader_attic.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/engines-3/padlock.so"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libcrypto.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libssl.so.3"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/ossl-modules/legacy.so"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-107891",
+          "ruleIndex": 25,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-107891                                              \nSeverity         :HIGH                                                         \nPackage          :pkg:apk/alpine/musl@1.2.6-r3?os_name=alpine&os_version=3.24  \nAffected range   :<1.2.6-r6                                                    \nFixed version    :1.2.6-r6                                                     \nEPSS Score       :0.005490                                                     \nEPSS Percentile  :0.472180                                                     \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/ld-musl-aarch64.so.1"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/sbin/ldconfig"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/getconf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/getent"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/iconv"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ldd"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119373",
+          "ruleIndex": 26,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119373                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.003150                                                        \nEPSS Percentile  :0.256490                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119374",
+          "ruleIndex": 27,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119374                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.003420                                                        \nEPSS Percentile  :0.290650                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119379",
+          "ruleIndex": 28,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119379                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.54.1-r0                                                      \nFixed version    :3.54.1-r0                                                       \nEPSS Score       :0.002740                                                        \nEPSS Percentile  :0.204870                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-119586",
+          "ruleIndex": 29,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-119586                                                 \nSeverity         :HIGH                                                            \nPackage          :pkg:apk/alpine/sqlite@3.53.4-r0?os_name=alpine&os_version=3.24  \nAffected range   :<3.55.0-r0                                                      \nFixed version    :3.55.0-r0                                                       \nEPSS Score       :0.015770                                                        \nEPSS Percentile  :0.769300                                                        \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libsqlite3.so.3.53.4"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-140044",
+          "ruleIndex": 30,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-140044                                                   \nSeverity         :HIGH                                                              \nPackage          :pkg:apk/alpine/busybox@1.37.0-r31?os_name=alpine&os_version=3.24  \nAffected range   :<1.38.0-r9                                                        \nFixed version    :1.38.0-r9                                                         \nEPSS Score       :0.007260                                                          \nEPSS Percentile  :0.557810                                                          \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/bin/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/busybox-paths.d/busybox"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/logrotate.d/acpid"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/network/if-up.d/dad"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/securetty"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/etc/udhcpc/udhcpc.conf"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/bin/ssl_client"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/share/udhcpc/default.script"
+                }
+              }
+            }
+          ]
+        },
+        {
+          "ruleId": "CVE-2026-4738",
+          "ruleIndex": 31,
+          "kind": "fail",
+          "level": "error",
+          "message": {
+            "text": "Vulnerability    :CVE-2026-4738                                                \nSeverity         :CRITICAL                                                     \nPackage          :pkg:apk/alpine/zlib@1.3.2-r1?os_name=alpine&os_version=3.24  \nAffected range   :<1.4-r0                                                      \nFixed version    :1.4-r0                                                       \nEPSS Score       :0.003730                                                     \nEPSS Percentile  :0.326800                                                     \n"
+          },
+          "locations": [
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/lib/apk/db/installed"
+                }
+              }
+            },
+            {
+              "physicalLocation": {
+                "artifactLocation": {
+                  "uri": "/usr/lib/libz.so.1.3.2"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

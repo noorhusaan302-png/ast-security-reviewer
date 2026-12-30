@@ -1,0 +1,14 @@
+{
+  "revision": "86d670ff5ef683a73ba81926c7ba69412e77d364",
+  "files": 504,
+  "parsed": 504,
+  "errors": [],
+  "true_positive": 166,
+  "false_positive": 142,
+  "false_negative": 106,
+  "true_negative": 90,
+  "precision": 0.538961038961039,
+  "recall": 0.6102941176470589,
+  "f1": 0.5724137931034483,
+  "elapsed_seconds": 3.23
+}

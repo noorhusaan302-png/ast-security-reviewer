@@ -1,0 +1,12 @@
+{
+  "repo": "iluwatar/java-design-patterns",
+  "revision": "4cabb204f240240bea319605a5ffa46ded728001",
+  "java_files": 2042,
+  "scanned": 1971,
+  "errors": 71,
+  "findings": 1,
+  "severity": {
+    "CRITICAL": 1
+  },
+  "seconds": 17.96
+}

@@ -1,0 +1,12 @@
+{
+  "repo": "spring-projects/spring-framework",
+  "revision": "e10abffd4398bfd17280ced2a992d348c8f0de8a",
+  "java_files": 9305,
+  "scanned": 7879,
+  "errors": 1426,
+  "findings": 16,
+  "severity": {
+    "CRITICAL": 16
+  },
+  "seconds": 101.08
+}

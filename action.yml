@@ -39,7 +39,7 @@ runs:
         ARGS="--github"
         if [ "$FAIL_ON_FINDINGS" != "true" ]; then ARGS="$ARGS --no-fail"; fi
         if [ "$INCLUDE_TESTS" = "true" ]; then ARGS="$ARGS --include-tests"; fi
-        java -cp "${{ github.action_path }}/target/ast-reviewer-1.0.0.jar" \
+        java -cp "${{ github.action_path }}/target/ast-reviewer-1.2.0.jar" \
           -Dloader.main=com.reviewer.cli.ScanCli \
           org.springframework.boot.loader.launch.PropertiesLauncher \
           "$SCAN_PATH" $ARGS

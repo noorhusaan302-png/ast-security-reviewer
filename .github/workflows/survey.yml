@@ -5,6 +5,9 @@ name: Survey open-source repos
 on:
   workflow_dispatch:
 
+permissions:
+  contents: read
+
 jobs:
   survey:
     runs-on: ubuntu-latest
@@ -34,7 +37,7 @@ jobs:
               continue
             fi
             # GITHUB_ACTIONS=false keeps the scanner from printing thousands of PR annotations
-            GITHUB_ACTIONS=false java -cp target/ast-reviewer-1.0.0.jar \
+            GITHUB_ACTIONS=false java -cp target/ast-reviewer-1.2.0.jar \
               -Dloader.main=com.reviewer.cli.ScanCli \
               org.springframework.boot.loader.launch.PropertiesLauncher \
               "repos/$name" --no-fail > "results/$name.txt" 2>&1 || true
@@ -53,7 +56,7 @@ jobs:
 
       - name: Score the SQL rule against the OWASP Benchmark answer key
         run: |
-          key=$(ls results/expectedresults-*.csv | head -1)
+          key=$(find results -name 'expectedresults-*.csv' | sort | head -1)
           python3 survey/benchmark_score.py results/OWASP-Benchmark__BenchmarkJava.txt "$key" | tee score.md
           echo "" >> "$GITHUB_STEP_SUMMARY"
           cat score.md >> "$GITHUB_STEP_SUMMARY"

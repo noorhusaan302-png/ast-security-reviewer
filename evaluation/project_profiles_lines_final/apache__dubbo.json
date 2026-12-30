@@ -1,0 +1,9 @@
+{
+  "repo": "apache/dubbo",
+  "revision": "0d6665ec23a62e02476b3ad664429d97ab0de229",
+  "exit_code": 0,
+  "peak_rss_bytes": 370753536,
+  "scan_seconds": 10.42,
+  "diagnostics": "indexed=4082 file_or_resolution_errors=0 ambiguous_types=84\n       10.42 real        25.70 user         0.77 sys\n           370753536  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 13.58
+}

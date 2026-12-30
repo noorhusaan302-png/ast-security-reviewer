@@ -13,6 +13,8 @@ import java.util.Map;
 public class OllamaClient implements LlmClient {
     public static final String DEFAULT_MODEL = "qwen2.5-coder:1.5b";
     private static final String OLLAMA_URL = "http://localhost:11434/api/generate";
+    /** Generous, because a small local model rewriting a whole file is slow. */
+    private static final Duration REQUEST_TIMEOUT = Duration.ofMinutes(5);
     private final HttpClient httpClient;
     private final ObjectMapper objectMapper;
     private final String modelName;
@@ -54,6 +56,7 @@ public class OllamaClient implements LlmClient {
 
         HttpRequest request = HttpRequest.newBuilder()
                 .uri(URI.create(url))
+                .timeout(REQUEST_TIMEOUT)
                 .header("Content-Type", "application/json")
                 .POST(HttpRequest.BodyPublishers.ofString(jsonPayload))
                 .build();
@@ -66,8 +69,12 @@ public class OllamaClient implements LlmClient {
 
         JsonNode root = objectMapper.readTree(response.body());
         // Ollama reports the prompt and answer sizes as prompt_eval_count and eval_count
+        JsonNode answer = root == null ? null : root.get("response");
+        if (answer == null || !answer.isTextual() || answer.asText().isBlank()) {
+            throw new IllegalStateException("Ollama returned an empty or invalid response");
+        }
         return new LlmReply(
-            root.path("response").asText().trim(),
+            answer.asText().trim(),
             root.path("prompt_eval_count").asLong(0),
             root.path("eval_count").asLong(0));
     }

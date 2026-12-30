@@ -1,0 +1,9 @@
+{
+  "repo": "ashishps1/awesome-system-design-resources",
+  "revision": "a2b05176b75e3baa90cc975d3c993b353a8f96f9",
+  "exit_code": 0,
+  "peak_rss_bytes": 109363200,
+  "scan_seconds": 0.27,
+  "diagnostics": "indexed=11 file_or_resolution_errors=0 ambiguous_types=0\n        0.27 real         0.62 user         0.05 sys\n           109363200  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 0.62
+}

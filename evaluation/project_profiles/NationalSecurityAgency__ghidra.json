@@ -1,0 +1,9 @@
+{
+  "repo": "NationalSecurityAgency/ghidra",
+  "revision": "c5dfd33d93f7368e8a8b569c18a5d33af834e4f8",
+  "exit_code": 1,
+  "peak_rss_bytes": 75661312,
+  "diagnostics": "Exception in thread \"main\" java.io.IOException: Project exceeds configured file limit\n\tat com.reviewer.engine.ProjectIndex.index(ProjectIndex.java:44)\n\tat ProjectBatchScan.main(ProjectBatchScan.java:11)\n        0.18 real         0.20 user         0.11 sys",
+  "seconds_including_checkout": 12.6,
+  "scan_seconds": 0.18
+}

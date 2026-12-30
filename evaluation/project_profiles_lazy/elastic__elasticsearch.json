@@ -1,0 +1,9 @@
+{
+  "repo": "elastic/elasticsearch",
+  "revision": "fe03a021f21ca2e45ed97f5685d4c0a52f13d4e8",
+  "exit_code": 0,
+  "peak_rss_bytes": 495828992,
+  "scan_seconds": 129.98,
+  "diagnostics": "indexed=34093 errors=44\n      129.98 real       138.28 user         4.78 sys\n           495828992  maximum resident set size\n                   0  average shared memory size",
+  "seconds_including_checkout": 164.91
+}

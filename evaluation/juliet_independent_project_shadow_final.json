@@ -1,0 +1,40 @@
+{
+  "selection": "five additional fixed IDs spaced by 11; NIST mixed CWE-89 cases; file-level lead counts do not establish precision or recall",
+  "cases": [
+    {
+      "case": 146292,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146292-v1.0.0.zip",
+      "files": 1,
+      "parse_errors": 0,
+      "sql_leads": 3
+    },
+    {
+      "case": 146303,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146303-v1.0.0.zip",
+      "files": 1,
+      "parse_errors": 0,
+      "sql_leads": 2
+    },
+    {
+      "case": 146314,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146314-v1.0.0.zip",
+      "files": 5,
+      "parse_errors": 0,
+      "sql_leads": 2
+    },
+    {
+      "case": 146325,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146325-v1.0.0.zip",
+      "files": 1,
+      "parse_errors": 0,
+      "sql_leads": 1
+    },
+    {
+      "case": 146336,
+      "url": "https://samate.nist.gov/SARD/downloads/versions/146336-v1.0.0.zip",
+      "files": 1,
+      "parse_errors": 0,
+      "sql_leads": 3
+    }
+  ]
+}
