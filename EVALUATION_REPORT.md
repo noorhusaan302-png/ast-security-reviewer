@@ -2,7 +2,8 @@
 
 ## Two-hour memory test (2026-12-29)
 
-Run on the code of commit ac52bcf, arm64 container, 2 CPUs, 768 MiB, six
+Run on the code of commit e1777c0 (version 1.0.0; the run log shows its hash
+from before the history was rewritten, ac52bcf), arm64 container, 2 CPUs, 768 MiB, six
 concurrent senders, no restart. Command: `python3 evaluation/soak.py IMAGE 120
 DIR`. Raw measurements are in `evaluation/soak-2h/`.
 

@@ -13,7 +13,7 @@ filesystems and direct internet exposure are not supported.
 mvn -B verify
 sh evaluation/container_test.sh          # builds the image and checks the running container
 export GITHUB_WEBHOOK_SECRET=...         # from your secret store, never from a committed file
-REVIEWER_VERSION=1.0.0 docker compose up -d --build
+REVIEWER_VERSION=1.2.0 docker compose up -d --build
 curl -fsS http://127.0.0.1:8080/readyz
 ```
 
@@ -21,7 +21,7 @@ To run without a container:
 
 ```sh
 GITHUB_WEBHOOK_SECRET=... REVIEWER_REPLAY_DIR="$PWD/replay-data" \
-  java -XX:+ExitOnOutOfMemoryError -jar target/ast-reviewer-1.0.0.jar --server.address=127.0.0.1
+  java -XX:+ExitOnOutOfMemoryError -jar target/ast-reviewer-1.2.0.jar --server.address=127.0.0.1
 ```
 
 Posting review comments is off unless both `GITHUB_TOKEN` (least privilege,
@@ -83,8 +83,8 @@ or rolled back, rotate the webhook secret.
 Build each release under its own version and keep the previous image:
 
 ```sh
-REVIEWER_VERSION=1.1.0 docker compose up -d --build      # upgrade
-REVIEWER_VERSION=1.0.0 docker compose up -d --no-build   # roll back
+REVIEWER_VERSION=1.3.0 docker compose up -d --build      # upgrade
+REVIEWER_VERSION=1.2.0 docker compose up -d --no-build   # roll back
 curl -fsS http://127.0.0.1:8080/readyz
 ```
 

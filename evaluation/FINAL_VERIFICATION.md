@@ -1,6 +1,6 @@
 # Final verification (2026-12-28)
 
-Code under test: commit `22f658a` on branch `production-readiness-2026-12`.
+Code under test: commit `fb56af1` on branch `production-readiness-2026-12`.
 Nothing was pushed, merged or deployed.
 
 ## Regression

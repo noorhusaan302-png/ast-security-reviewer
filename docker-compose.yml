@@ -9,7 +9,7 @@ services:
 
   ast-reviewer:
     build: .
-    image: ast-reviewer:${REVIEWER_VERSION:-1.0.0}
+    image: ast-reviewer:${REVIEWER_VERSION:-1.2.0}
     ports:
       - "127.0.0.1:8080:8080"
     environment:

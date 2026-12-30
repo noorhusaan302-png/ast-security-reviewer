@@ -68,7 +68,7 @@ You can run the same scan locally:
 
 ```bash
 mvn -q -DskipTests package
-java -cp target/ast-reviewer-1.0.0.jar -Dloader.main=com.reviewer.cli.ScanCli \
+java -cp target/ast-reviewer-1.2.0.jar -Dloader.main=com.reviewer.cli.ScanCli \
   org.springframework.boot.loader.launch.PropertiesLauncher path/to/your/project
 ```
 
@@ -322,8 +322,8 @@ ast-reviewer/
 
 ```bash
 mvn -B verify
-java -jar target/ast-reviewer-1.0.0.jar                  # web service; see below for settings
-java -cp target/ast-reviewer-1.0.0.jar -Dloader.main=com.reviewer.engine.Main \
+java -jar target/ast-reviewer-1.2.0.jar                  # web service; see below for settings
+java -cp target/ast-reviewer-1.2.0.jar -Dloader.main=com.reviewer.engine.Main \
   org.springframework.boot.loader.launch.PropertiesLauncher path/to/File.java
 ```
 
@@ -382,6 +382,18 @@ The tests cover the data-flow rules, the cross-file analyzer and its resource li
 - **Cross-file analyzer:** no full type resolution; reflection, framework wiring and dynamic dispatch are approximated, and it reports when analysis was partial.
 - **Fix validation is syntax only.** It does not compile or test a suggested fix.
 - **One service instance.** The replay store is a local directory.
+
+**Known limits from testing (2026-12-29)**
+
+- **Juliet gap:** on the NIST Juliet SQL injection cases, the rules used by the scanner, action and webhook find 33.1% of real flaws (64.5% precision). The cross-file analyzer used for folder scans in `Main` finds 97.3% (73.5% precision). Do not treat a clean scan or webhook result as evidence that no injection exists.
+- **Container memory growth:** in a two-hour load test the Java process stayed flat, but total container memory rose steadily from about 236 to 257 MiB and had not levelled off at the end. The cause has not been measured. Watch container memory on long-running deployments.
+- **Busy replies:** in the same test, 1.5% of requests (1,199 of 80,976) were answered 503 because all 4 review slots were in use, with 6 concurrent senders. Senders need to retry.
+
+---
+
+## License
+
+Apache License 2.0, see [LICENSE](LICENSE).
 
 ---
 

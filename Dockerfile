@@ -15,7 +15,7 @@ RUN apk upgrade --no-cache && apk add --no-cache ca-certificates libstdc++ zlib
 COPY --from=jre /opt/java/openjdk /opt/java/openjdk
 ENV JAVA_HOME=/opt/java/openjdk PATH=/opt/java/openjdk/bin:$PATH
 WORKDIR /app
-COPY --from=builder /app/target/ast-reviewer-1.0.0.jar app.jar
+COPY --from=builder /app/target/ast-reviewer-1.2.0.jar app.jar
 RUN mkdir -p /var/lib/reviewer/replay && chown -R 10001:10001 /var/lib/reviewer
 
 EXPOSE 8080

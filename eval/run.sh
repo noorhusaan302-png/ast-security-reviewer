@@ -14,7 +14,7 @@
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
-JAR=target/ast-reviewer-1.0.0.jar
+JAR=target/ast-reviewer-1.2.0.jar
 if [ ! -f "$JAR" ] || [ -n "$(find src/main pom.xml -newer "$JAR" -print -quit)" ]; then
   mvn -q -B -DskipTests package
 fi

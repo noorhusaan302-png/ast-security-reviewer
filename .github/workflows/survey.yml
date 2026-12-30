@@ -37,7 +37,7 @@ jobs:
               continue
             fi
             # GITHUB_ACTIONS=false keeps the scanner from printing thousands of PR annotations
-            GITHUB_ACTIONS=false java -cp target/ast-reviewer-1.0.0.jar \
+            GITHUB_ACTIONS=false java -cp target/ast-reviewer-1.2.0.jar \
               -Dloader.main=com.reviewer.cli.ScanCli \
               org.springframework.boot.loader.launch.PropertiesLauncher \
               "repos/$name" --no-fail > "results/$name.txt" 2>&1 || true
