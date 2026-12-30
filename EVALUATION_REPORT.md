@@ -1,5 +1,27 @@
 # Evaluation report
 
+## Two-hour memory test (2026-12-29)
+
+Run on the code of commit ac52bcf, arm64 container, 2 CPUs, 768 MiB, six
+concurrent senders, no restart. Command: `python3 evaluation/soak.py IMAGE 120
+DIR`. Raw measurements are in `evaluation/soak-2h/`.
+
+| Measure | Result |
+| --- | --- |
+| Requests | 80,976 (11.25 per second), 0 unexpected responses |
+| 503 (all review permits busy) | 1,199 (1.5%) |
+| Latency p50 / p95 / p99 | 36 / 47 / 53 ms |
+| Process RSS | 188 MiB at start, 200 MiB at end; growth between 2nd and 4th quarter 0.1 MiB |
+| Heap after forced full collection | 14 to 26 MiB; median growth 0.5 MiB |
+| JVM native memory | about 164 MiB, flat from minute 15 |
+| CPU (median) | 18% |
+
+The pass rule, fixed before the run, was met: the Java process is stable. Total
+container memory (which also counts kernel and file cache) still rose steadily,
+from about 236 to 257 MiB, and was not flat when the run ended. Its cause has
+not been measured. The 503 rate is above the 1% alert level in DEPLOYMENT.md
+under this load.
+
 ## Merged code (2026-12-29)
 
 After merging with the v1.1.0 code line there are two SQL analyzers. Current

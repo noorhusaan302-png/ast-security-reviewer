@@ -1,0 +1,41 @@
+2026-12-29 17:09:57 waiting for $HOME/proxy-done.flag
+2026-12-29 17:09:57 flag found
+2026-12-29 17:09:58 building image from ac52bcf
+sha256:90b2f150abf8c9fc1ef528c0a3dcf9f0a82769e288599bb59d01097fd5e0b2a0
+2026-12-29 17:09:58 soak started
+{
+ "minutes": 120.0,
+ "requests": 80976,
+ "requests_per_second": 11.25,
+ "statuses": {
+  "200": 63721,
+  "400": 4026,
+  "401": 3957,
+  "409": 4029,
+  "413": 4044,
+  "503": 1199
+ },
+ "unexpected": [],
+ "unexpected_total": 0,
+ "latency_seconds": {
+  "p50": 0.036,
+  "p95": 0.047,
+  "p99": 0.053
+ },
+ "rss_mib": {
+  "first": 188.3,
+  "max": 205.0,
+  "last": 200.0,
+  "growth_between_quarters": 0.1
+ },
+ "heap_after_full_gc_mib": {
+  "first": 16.2,
+  "last": 14.0,
+  "growth_between_quarters": 0.5
+ },
+ "cpu_percent_median": 17.810000000000002,
+ "memory_verdict": "stable",
+ "oom_killed": false,
+ "running": true
+}
+2026-12-29 19:10:04 soak finished, exit 0
